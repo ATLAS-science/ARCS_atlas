@@ -1,0 +1,10 @@
+# MOMAC 2016 (3rd MOMAC), held with ARCS 2016
+# source: https://www.vde-verlag.de/proceedings-de/564157007.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Stefan Wildermann {Stefan Wildermann Dblpcexfecc} [organizer]; Michael Glaß {Michael Glaß Dblpfhxgcah} [organizer]
+@session Papers | 
+A Many-Core Solution for the Multi-Objective Challenge in the Field of Dynamic Cycle Accurate Verification | Tobias Strauch {Tobias Strauch Dblpbdxjjbe}
+A Novel NoC-Architecture for Fault Tolerance and Power Saving | Jan Heisswolf {Jan Heisswolf Dblpigxbabab}; Stephanie Friederich {Stephanie Friederich Dblpjdxbbaga}; Leonard Masing {Leonard Masing Dblpiexjjjb}; Andreas Weichslgartner {Andreas Weichslgartner Dblpdexjjef}; Muhammad Aurang Zaib {Muhammad Aurang Zaib Dblpcbgxcaec}; Carsten Stein {Carsten Stein Dblpbghxfghe}; Marco Duden {Marco Duden Dblpbghxfgci}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}
+A Time Predictable Heterogeneous Multicore Processor for Hard Real-time GALS Programs | Zoran Salcic {Zoran Salcic Dblpjjxdccb}; Muhammad Nadeem {Muhammad Nadeem Dblphfxgejfyc}; Bjoern Striebing
+Position Paper: Towards Redundant Communication through Hybrid Application Mapping | Andreas Weichslgartner {Andreas Weichslgartner Dblpdexjjef}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}

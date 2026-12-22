@@ -1,0 +1,239 @@
+{
+ "year": 2016,
+ "source": "https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-March/002717.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Knights Landing Intel Xeon Phi CPU: Path to Parallelism with General Purpose Programming",
+     "authors": [
+      "Avinash Sodani {Avinash Sodani Dblpfjxfgbd}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Massive Parallelism - C++ and OpenMP Parallel Programming Models of Today and Tomorrow",
+     "authors": [
+      "Michael Wong {Michael Wong Dblpggxbeaj}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Heterogeneous Systems Era",
+     "authors": [
+      "John Glossner {C. John Glossner Dblpgxcjohnglossner}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Configurable and In-Memory Accelerators",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Multicore Performance with Configurable Computing Units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Evaluation of a Processing-in-Memory Architecture for the Smart Memory Cube",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network-on-Chip and Secure Computing Architectures",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CASCADE: Congestion Aware Switchable Cycle Adaptive Deflection Router",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Alternating Transmission Scheme for Deflection Routing Based Network-on-Chips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exzess: Hardware-Based RAM Encryption Against Physical Memory Disclosure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware-Assisted Context Management for Accelerator Virtualization: A Case Study with RSA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cache Architectures and Protocols",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Cache Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of a Linked Cache Coherence Protocol for Scalable Manycore Coherence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Mapping of Applications on Heterogeneous Architectures and Real-Time Tasks on Multiprocessors",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generic Algorithmic Scheme for 2D Stencil Applications on Hybrid Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPU-Accelerated BWA-MEM Genomic Mapping Algorithm Using Adaptive Load Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Task Variants with Different Scratchpad Memory Consumption in Multi-Task Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feedback-Based Admission Control for Hard Real-Time Task Allocation Under Dynamic Workload on Many-Core Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Timing, Tracing, and Performance Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data Age Diminution in the Logical Execution Time Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate Sample Time Reconstruction for Sensor Data Synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DiaSys: On-Chip Trace Analysis for Multi-processor System-on-Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Intel's Haswell Microarchitecture Using the ECM Model and Microbenchmarks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measurement-Based Probabilistic Timing Analysis for Graphics Processor Units",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Approximate and Energy-Efficient Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing Energy Consumption of Data Transfers Using Runtime Data Type Conversion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balancing High-Performance Parallelization and Accuracy in Canny Edge Detector",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis and Exploitation of CTU-Level Parallelism in the HEVC Mode Decision Process Using Actor-Based Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-Cost Hardware Infrastructure for Runtime Thread Level Energy Accounting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Allocation: From Memories to FPGA Hardware Modules",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducing NoC and Memory Contention for Manycores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Data Structure for Dynamic Two-Dimensional Reconfiguration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Runtime Clustering of Similarly Behaving Agents in Open Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparison of Dependency Measures for the Detection of Mutual Influences in Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Augmenting the Algorithmic Structure of XCS by Means of Interpolation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reliability Aspects in NoCs, Caches, and GPUs",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Estimation of End-to-End Packet Error Rates for NoC Multicasts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protecting Code Regions on Asymmetrically Reliable Caches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Simulation-Based Fault Injection Approach for the Evaluation of Transient Errors in GPGPUs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfjxfgbd": "59/5613",
+  "Dblpggxbeaj": "66/1409",
+  "Dblpgxcjohnglossner": "g/CJohnGlossner"
+ }
+}

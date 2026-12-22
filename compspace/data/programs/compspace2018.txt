@@ -1,0 +1,9 @@
+# CompSpace 2018 (2nd CompSpace), held with ARCS 2018
+# source: https://www.vde-verlag.de/books/454559/arcs-2018.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Verification of the C++-Operating System RODOS in Context of a Small-Satellite | Rainer Gerlich {Rainer Gerlich Dblphexedde}; Ralf Gerlich {Ralf Gerlich Dblphaxcdgb}; Karsten Gordon; Merlin Barschke; Sergio Montenegro {Sergio Montenegro Dblpgjxfhgeyb}; Erik Dilger {Erik Dilger Dblpcfexgaeg}; Frank Flederer {Frank Flederer Dblpbfexecaf}
+The Use of Different Architectures and Streak Observations Algorithms to Detect Space Debris | Gerard Vives Vallduriola; Diego Andrés Suárez Trujillo; Tim Helfers {Tim Helfers Dblpdcxebaa}; Damien Daens; Arthur Scharf; Jens Utzmann; Jean-Noel Pittet; Alessandro Vananti
+Generating SEL and SEU with a class 1 laser setup – extensions and further investigations relating applicability | Hannes Zöllner {Hannes Zöllner Dblpchcxbeda}; Thomas Brömel; Burkart Voß {Burkart Voß Dblpcbxgjfg}
+COMET: a Configuration Memory Tool to Analyze, Visualize and Manipulate FPGAs Bitstream | Ludovica Bozzoli {Ludovica Bozzoli Dblpcagxdaie}; Luca Sterpone {Luca Sterpone Dblpggxdfai}
+The Flying Laptop Satellite as a Low-Threshold Testbed for Computing in Orbit | Phillip Hagel; Jonas Burgdorf; Sebastian Wenzel {Sebastian Wenzel Dblpccjxhfjf}

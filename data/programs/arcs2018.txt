@@ -1,0 +1,35 @@
+# ARCS 2018
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://find.library.upatras.gr/Record/978-3-319-77610-1/TOC (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 23 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Embedded Systems | 
+Trade-Off Between Performance, Fault Tolerance and Energy Consumption in Duplication-Based Taskgraph Scheduling | Patrick Eitschberger {Patrick Eitschberger Dblpbdhxcjaf}; Simon Holmbacka {Simon Holmbacka Dblpcdxbaded}; Jörg Keller {Jörg Keller Dblpkxjorgkellerb}
+Lipsi: Probably the Smallest Processor in the World | Martin Schoeberl {Martin Schoeberl Dblpcjxdaag}
+Superlinear Scalability in Parallel Computing and Multi-robot Systems: Shared Resources, Collaboration, and Network Topology | Heiko Hamann {Heiko Hamann Dblpcgxebee}
+@session Multicore Systems | 
+Closed Loop Controller for Multicore Real-Time Systems | Johannes Freitag {Johannes Freitag Dblpbhdxicag}; Sascha Uhrig {Sascha Uhrig Dblpcaxfffd}
+Optimization of the GNU OpenMP Synchronization Barrier in MPSoC | Maxime France-Pillois {Maxime France-Pillois Dblpcbhxcgch}; Jérôme Martin {Jérôme Martin Dblpbcxgihd}; Frédéric Rousseau {Frédéric Rousseau Dblpbexbbc}
+@session Analysis and Optimization | 
+Ampehre: An Open Source Measurement Framework for Heterogeneous Compute Nodes | Achim Lösch {Achim Lösch Dblpbehxhjif}; Alex Wiens {Alex Wiens Dblpbgdxaceh}; Marco Platzner {Marco Platzner Dblpgixdhci}
+A Hybrid Approach for Runtime Analysis Using a Cycle and Instruction Accurate Model | Sebastian Rachuj {Sebastian Rachuj Dblpcbhxcgcg}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; André Kaup {André Kaup Dblpaaxgdcj}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+@session On-Chip and Off-Chip Networks | 
+A CAM-Free Exascalable HPC Router for Low-Energy Communications | Caroline Concatto {Caroline Concatto Dblphbxgeab}; Jose Antonio Pascual {Jose Antonio Pascual Dblphhxghgh}; Javier Navaridas {Javier Navaridas Dblpggxfgga}; Joshua Lant {Joshua Lant Dblpcacxicha}; Andrew Attwood {Andrew Attwood Dblpgfxbbafc}; Mikel Luján {Mikel Luján Dblpdcxdbac}; John Goodacre {John Goodacre Dblpbixehacyb}
+Lightweight Hardware Synchronization for Avoiding Buffer Overflows in Network-on-Chips | Martin Frieb {Martin Frieb Dblpbiexabcd}; Alexander Stegmeier {Alexander Stegmeier Dblpbiexaedd}; Jörg Mische {Jörg Mische Dblpaexgff}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Network Optimization for Safety-Critical Systems Using Software-Defined Networks | Cora Lisa Perner {Cora Lisa Perner Dblpcidxhdcg}
+CaCAO: Complex and Compositional Atomic Operations for NoC-Based Manycore Platforms | Sven Rheindt {Sven Rheindt Dblpcbbxcigc}; Andreas Schenk {Andreas Schenk Dblpfcxbbei}; Akshay Srivatsa {Akshay Srivatsa Dblpcbbxcjad}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+@session Memory Models and Systems | 
+Redundant Execution on Heterogeneous Multi-cores Utilizing Transactional Memory | Rico Amslinger {Rico Amslinger Dblpcbhxcgbg}; Sebastian Weis {Sebastian Weis Dblpbhxjdhi}; Christian Piatka {Christian Piatka Dblpcbhxcgcb}; Florian Haas {Florian Haas Dblpbfhxjabb}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Improving the Performance of STT-MRAM LLC Through Enhanced Cache Replacement Policy | Pierre-Yves Péneau {Pierre-Yves Péneau Dblpbjbxdbed}; David Novo {David Novo Dblpihxedfa}; Florent Bruguier {Florent Bruguier Dblpdcxbadbd}; Lionel Torres {Lionel Torres Dblpgexgjge}; Gilles Sassatelli {Gilles Sassatelli Dblpiixfabe}; Abdoulaye Gamatié {Abdoulaye Gamatié Dblpgxabdoulayegamatie}
+On Automated Feedback-Driven Data Placement in Multi-tiered Memory | T. Chad Effler {T. Chad Effler Dblpcbhxcgdb}; Adam P. Howard {Adam P. Howard Dblpcbhxcgda}; Tong Zhou {Tong Zhou Dblpdaxjhyh}; Michael R. Jantz {Michael R. Jantz Dblpeixhjig}; Kshitij A. Doshi {Kshitij A. Doshi Dblpjixdehi}; Prasad A. Kulkarni {Prasad A. Kulkarni Dblpfhxhjdf}
+Operational Characterization of Weak Memory Consistency Models | Maximilian Senftleben {Maximilian Senftleben Dblpbfhxgggg}; Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}
+@session Energy Efficient Systems | 
+A Tightly Coupled Heterogeneous Core with Highly Efficient Low-Power Mode | Yasumasa Chidai {Yasumasa Chidai Dblpcbhxcgci}; Kojiro Izuoka {Kojiro Izuoka Dblpcbhxcgce}; Ryota Shioya {Ryota Shioya Dblpjgxeaeb}; Masahiro Goshima {Masahiro Goshima Dblpbhxedie}; Hideki Ando {Hideki Ando Dblpdhxddha}
+Performance-Energy Trade-off in CMPs with Per-Core DVFS | Solomon Abera {Solomon Abera Dblpbjfxidbc}; M. Balakrishnan {M. Balakrishnan Dblpcexeich}; Anshul Kumar {Anshul Kumar Dblpajxfbag}
+Towards Fine-Grained DVFS in Embedded Multi-core CPUs | Giuseppe Massari {Giuseppe Massari Dblpbcaxchgc}; Federico Terraneo {Federico Terraneo Dblpbcdxhhgf}; Michele Zanella {Michele Zanella Dblpbhjxfbhg}; Davide Zoni {Davide Zoni Dblpfdxbajch}
+@session Partial Reconfiguration | 
+Evaluating Auto-adaptation Methods for Fine-Grained Adaptable Processors | Joost Hoozemans {Joost Hoozemans Dblpbhdxijge}; Jeroen van Straten {Jeroen van Straten Dblpbhfxegaj}; Zaid Al-Ars {Zaid Al-Ars Dblpdaxeebc}; Stephan Wong {Stephan Wong Dblpbcxebec}
+HLS Enabled Partially Reconfigurable Module Implementation | Nicolae Bogdan Grigore {Nicolae Bogdan Grigore Dblpbgjxcdej}; Charalampos Kritikakis {Charalampos Kritikakis Dblpcbhxcgcc}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
+Hardware Acceleration in Genode OS Using Dynamic Partial Reconfiguration | Alexander Dörflinger {Alexander Dörflinger Dblpcagxcjea}; Mark Albers {Mark Albers Dblpcbhxcgbh}; Björn Fiethe {Björn Fiethe Dblphexdbj}; Harald Michalik {Harald Michalik Dblpcixbaij}
+@session Large Scale Computing | 
+Do Iterative Solvers Benefit from Approximate Computing? An Evaluation Study Considering Orthogonal Approximation Methods | Michael Bromberger {Michael Bromberger Dblpbdexcjif}; Markus Hoffmann {Markus Hoffmann Dblpgfxgfj}; Robin Rehrmann {Robin Rehrmann Dblpbbgxehcb}
+A Flexible FPGA-Based Inference Architecture for Pruned Deep Neural Networks | Thorbjörn Posewsky {Thorbjörn Posewsky Dblpbjfxbjgd}; Daniel Ziener {Daniel Ziener Dblpiixdaag}

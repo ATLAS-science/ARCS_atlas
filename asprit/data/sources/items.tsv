@@ -1,0 +1,14 @@
+# One row per programme item of ASPRIT. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Papers		https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	paper	QoS-based Testing and Selection of Semantic Services	Jan Schäfer#49/4495-1;Reinhold Kröger#53/2903;Simone Meixler#76/9714;Uwe Brinkschulte#05/3396	https://dblp.org/rec/conf/arcs/SchaferKMB11
+2012	paper	Adaptive Content Distribution Network for Live and On-Demand Streaming	Yuta Miyauchi#53/9524;Noriko Matsumoto#73/4439;Norihiko Yoshida#38/6862;Yuko Kamiya#72/3115;Toshihiko Shimokawa#08/5982	https://dblp.org/rec/conf/arcs/MiyauchiMYKS11
+2012	paper	An Anonymous Efficient Private Set Intersection Protocol for Wireless Sensor Networks	George Moldovan#63/11004;Anda Ignat#45/11004	https://dblp.org/rec/conf/arcs/MoldovanI11
+2012	paper	A Mobile Sink-initiated Proactive Routing Protocol for Deadline-Aware Data Aggregation Method in Energy-Efficient Wireless Sensor Networks	Tatsuya Abe#62/6594-2;Yutaka Arakawa#02/6139;Shigeaki Tagashira#77/5669;Akira Fukuda#21/6702	https://dblp.org/rec/conf/arcs/AbeATF11
+2012	paper	Cellular Location Determination - Reliability and Trustworthiness of GSM Location Data	Richard M. Zahoransky#49/11004;Klaus Rechert#80/343;Konrad Meier#42/3436;Dennis Wehrle#81/8291;Dirk von Suchodoletz#69/4991	https://dblp.org/rec/conf/arcs/ZahoranskyRMWS11
+2012	paper	Physiological Data in Future Livinig Environments	Matthias Pfeiffer#74/11004;Claudia Stockhausen#24/11004;Katharina Reitz#50/11004;Detlef Krömker#20/1106	https://dblp.org/rec/conf/arcs/PfeifferSRK11
+2012	paper	Goal-Snapping: An Empirical Evaluation of Object Snapping in Tangible and Multi-Touch Interfaces	Sebastian Schmitt#23/11004;Johannes Luderschmidt#22/10433;Nadia Haubner#86/11004;Simon Lehmann#26/7572;Ralf Dörner#95/6516;Ulrich Schwanecke#93/4027	https://dblp.org/rec/conf/arcs/SchmittLHLDS11
+2012	paper	A Robust Generation Technique of Common Information Based on Characteristic of Multipath Fading Channel by Shaking Handheld Devices	Tomohiro Iwamoto#72/11004;Shigeaki Tagashira#77/5669;Yutaka Arakawa#02/6139;Akira Fukuda#21/6702	https://dblp.org/rec/conf/arcs/IwamotoTAF11
+2012	paper	Towards Integration of User Interaction and Context Event Processing in Intelligent Living Environments	Simon Lehmann#26/7572;Jan Schäfer#49/4495;Ralf Dörner#95/6516;Ulrich Schwanecke#93/4027	https://dblp.org/rec/conf/arcs/LehmannSDS11
+2012	paper	Perception-influenced Animation	Daniel Schiffner#57/11004;Detlef Krömker#20/1106	https://dblp.org/rec/conf/arcs/SchiffnerK11
+2012	paper	Towards a Top-View Detection of Body Parts in an Interactive Tabletop Environment	Nadia Haubner#86/11004;Ulrich Schwanecke#93/4027;Ralf Dörner#95/6516;Simon Lehmann#26/7572;Johannes Luderschmidt#22/10433	https://dblp.org/rec/conf/arcs/HaubnerSDLL11

@@ -1,0 +1,33 @@
+# ARCS 1992
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Declarative Computing: A Technology Driver | Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+CAST: A Processor Architecture for the Efficient Execution of Functional Programs | Claus Aßmann {Claus Aßmann Dblphcxggae}
+π-Red+ - ein codeausführendes Reduktionssystem zur Transformation von Programmen eines angewandten λ-Kalküls | Dietmar Gärtner {Dietmar Gärtner Dblpecxbcdh}
+Schnelle Ein-/Ausgabe für RISC Mikroprozessoren | Clemens Hardewig {Clemens Hardewig Dblphbxgidi}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Der assoziative Universalprozessor AM3: Architektur, Befehlssatz und objekt-orientiertes Programmierinterface | Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}; Mario Schulz {Mario Schulz Dblpghxcjda}
+Architectural Considerations for Integrating Video in a Workstation | Katrin Braun {Katrin Braun Dblpaixgjbf}
+Ein Hardware-Monitor zur Durchsetzung von Zugriffsschutz in objektorientierten Systemen | Karol Czaja {Karol Czaja Dblpeexffig}; Jörg Kaiser {Jörg Kaiser Dblpcgxfddj}; Uwe Kleinhans {Uwe Kleinhans Dblpahxfgha}
+Autonome Replikationssteuerung für Verteilte Systeme | Franz Vojik {Franz Vojik Dblpddxbhba}; Uwe M. Borghoff {Uwe M. Borghoff Dblpbxumborghoff}
+Architekturansätze zur Unterstützung heterogener Datenbanken | Karl-Ludwig Butsch {Karl-Ludwig Butsch Dblpgbxdeci}; Erhard Rahm {Erhard Rahm Dblprxerahm}
+Einbindung einer intelligenten Massenspeicher-Schnittstelle in Unix | Karl-Ragmar Riemschneider {Karl-Ragmar Riemschneider Dblpbedxaeeb}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Architectural Implications of Optical Computing | Miles Murdocca {Miles Murdocca Dblpdhxbgac}
+Realisierung eines 8-bit-parallelen optoelektronischen Backplanes mit kreisförmigen Lichtleiterplatten | J. Jiang {J. Jiang Dblpcexcdb}
+Anwendbarkeitsanalyse eines rechnerinternen Bussystems mit optisch parallelen Streifenleitern (OPSP) | Udo Kraemer {Udo Kraemer Dblpfhxghhf}
+Architekturkonzepte für massiv-parallele, opto-elektronische Rechnersysteme | Dietmar Fey {Dietmar Fey Dblpajxehch}; Konrad Zürl {Konrad Zürl Dblpaaxdjff}; A. Hetzner {A. Hetzner Dblpgdxbjdi}
+Parallelrechnernetzwerke mit zyklischer Topologieumschaltung | Thomas Beth {Thomas Beth Dblpbxthomasbeth}; Volker Hatz {Volker Hatz Dblpcjxbhbj}; Stephan Teiwes {Stephan Teiwes Dblpidxdeci}
+Communication Performance of Advanced Transputer Networks for Universal Message--Passing | Axel Klein {Axel Klein Dblpbgxgbeh}
+Fehlerbehebung, Sicherung und Nebenläufigkeit in Verteilten Systemen | Ralf Schumann {Ralf Schumann Dblpfdxebfb}
+Performance Parameters for Parallel Machines | Hermann Mierendorff {Hermann Mierendorff Dblpibxbjah}; Helmut Schwamborn {Helmut Schwamborn Dblpfjxdccb}
+Intelligent Networks: Evolution and Future Trends | Thomas Magedanz {Thomas Magedanz Dblpehxcdei}
+Flexibles Design von Hochleistungsprotokollen mittels höherer Petri-Netze | Christian Engel {Christian Engel Dblphaxbhjjyb}; Bernd Heinrichs {Bernd Heinrichs Dblpbfxbjed}
+Portabilität zu welchem Preis? Experimentelle Untersuchungen an einer Linda-Implementierung | Jean-Daniel Pouget {Jean-Daniel Pouget Dblpfcxdhic}; Helmar Burkhart {Helmar Burkhart Dblpbixdgga}
+Schrittweise Verfeinerung von Konzepten - Konstruktion Verteilter Systeme am Beispiel OlDiLa und Mach | Uwe Baumgarten {Uwe Baumgarten Dblpbdxbbjg}
+Rechnerstrukturen und Steuergeräte-Netzwerke im Kraftfahrzeug | Detlef Kaminski {Detlef Kaminski Dblpbbxjji}
+Eine dienstbasierte Sicherheitsarchitektur für Verteilte Systeme | Matthias Käding {Matthias Käding Dblpifxgjea}
+Clans & Chiefs | Jochen Liedtke {Jochen Liedtke Dblpahxbfig}
+Security in a Persistent Distributed Operating System | James Leslie Keedy {James Leslie Keedy Dblpijxbbaa}; Karin Vosseberg {Karin Vosseberg Dblpdexghb}
+Developing a Processing Node Architecture for a Parallel Computer | Sabine Canditt {Sabine Canditt Dblpdbxgedi}; Franz Hutner {Franz Hutner Dblpjgxcjaa}; Winfried Glaeser {Winfried Glaeser Dblpbcxbdbj}
+Implementing Locks in Distributed-Memory Multiprocessors | E. Ammann {E. Ammann Dblpbfxfhg}
+UNIX-basierte Betriebssysteme für Multiprozessoren mit globalem Speicher | Hermann Jung {Hermann Jung Dblpjhxehjjyc}
+Autonomes mehrstufiges Busverbindungsnetz für einen Multirechner | Andreas Penningsfeld {Andreas Penningsfeld Dblpadxdhbg}

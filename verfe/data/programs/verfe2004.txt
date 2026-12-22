@@ -1,0 +1,18 @@
+# VERFE 2004, held with ARCS 2004
+# source: https://dl.gi.de/handle/20.500.12116/29355; https://dblp.org/rec/conf/arcs/Reitenspiess04; https://dblp.org/rec/conf/arcs/BelliBN04; https://dblp.org/rec/conf/arcs/Grams04; https://dblp.org/rec/conf/arcs/SchottnerFGS04; https://dblp.org/rec/conf/arcs/Lisner04; https://dblp.org/rec/conf/arcs/Trikaliotis04; https://dblp.org/rec/conf/arcs/MorozovGSS04; https://dblp.org/rec/conf/arcs/SogomonyanMOG04; https://dblp.org/rec/conf/arcs/KochsP04; https://dblp.org/rec/conf/arcs/ArnaoutGWZ04; https://dblp.org/rec/conf/arcs/PatariczaG04; https://dblp.org/rec/conf/arcs/Tschache04 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid} [organizer]; Erik Maehle {Erik Maehle Dblpfhxehef} [organizer]
+@session Papers | 
+High-Availability and Standards - The Wag to Go! | Manfred Reitenspieß {Manfred Reitenspieß Dblpiaxbdaf}
+Finite-State Modeling, Analysis and Testing of System Vulnerabilities | Fevzi Belli {Fevzi Belli Dblphexedcb}; Christof J. Budnik {Christof J. Budnik Dblpajxhaag}; Nimal Nissanke {Nimal Nissanke Dblpbdxbidd}
+Root Cause Analysis as a Guide to SRE Methods | Timm Grams {Timm Grams Dblphhxbgbe}
+Fault Tolerance in a DSM Cluster Operating System | Michael Schöttner {Michael Schöttner Dblpsxmschottner}; Stefan Frenz {Stefan Frenz Dblpaaxggif}; Ralph Göckelmann {Ralph Göckelmann Dblphexbiei}; Peter Schulthess {Peter Schulthess Dblpsxpeterschulthess}
+A Flexible Slotting Scheme for TDMA-Based Protocols | Jens Chr. Lisner {Jens Chr. Lisner Dblpjbxghjh}
+Utilizing Fault Tolerance for Achieving QoS in Ad-hoc Networks | Spiro Trikaliotis {Spiro Trikaliotis Dblpegxcfci}
+Complementary Circuits for On-Line Detection for 1-out-of-3 Codes | Andrej A. Morosov {Andrej A. Morosov Dblpjgxebad}; Michael Gössel {Michael Gössel Dblphaxddah}; Valerij V. Saposhnikov {Valerij V. Saposhnikov Dblpddcxcedj}; Vladimir V. Saposhnikov {Vladimir V. Saposhnikov Dblpgaxdiea}
+Self-checking Carry-selectAdder with Sum-bit Duplication | Egor S. Sogomonyan {Egor S. Sogomonyan Dblpeaxfbad}; Daniel Marienfeld {Daniel Marienfeld Dblpfgxeeeb}; Vitalij Ocheretnij {Vitalij Ocheretnij Dblpcixdihg}; Michael Gössel {Michael Gössel Dblphaxddah}
+A Framework for Dependability Evaluation of Mechatronic Units | Hans-Dieter Kochs {Hans-Dieter Kochs Dblpebxdidj}; Jörg Petersen {Jörg Petersen Dblpbgxeahb}
+Reliability Considerations forMechatronic Systems on the Basis of a State Model | Talal Arnaout {Talal Arnaout Dblpgjxcbj}; Peter Göhner {Peter Göhner Dblpjixfeci}; Hans-Joachim Wunderlich {Hans-Joachim Wunderlich Dblpacxbcjh}; Eduard Zimmer {Eduard Zimmer Dblpecxcgca}
+Towards Unified Dependability Modeling and Analysis | András Pataricza {András Pataricza Dblpbjxgccb}; Ferenc Györ {Ferenc Györ Dblpifxcgdf}
+Deriving Dependability Measures of Measurements Recorded in a Matrix | Oliver Tschäche {Oliver Tschäche Dblpidxegib}

@@ -1,0 +1,12 @@
+# FORMUS3IC 2016 (1st FORMUS3IC), held with ARCS 2016
+# source: https://www.vde-verlag.de/proceedings-de/564157001.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dietmar Fey {Dietmar Fey Dblpajxehch} [organizer]; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg} [organizer]
+@session Papers | 
+Fault-tolerant FCC Architecture for future UAV systems based on COTS SoC | Sebastian Hiergeist {Sebastian Hiergeist Dblpcbhxgjic}; Florian Holzapfel {Florian Holzapfel Dblpiaxibia}
+Distributed Multi-Core Development in the Automotive Domain – A Practical Comparison of ASAM MDX vs. AUTOSAR vs. AMALTHEA | Andreas Sailer {Andreas Sailer Dblpbfdxbcbe}; Stefan Schmidhuber {Stefan Schmidhuber Dblpbfbxefbc}; Maximilian Hempe; Michael Deubzer {Michael Deubzer Dblpbfbxefae}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+How to Speed up Embedded Multi-core Systems Using Locality Conscious Array Distribution for Loop Parallelization | Niklas Hehenkamp {Niklas Hehenkamp Dblpccbxfjbi}; Remko van Wagensveld {Remko van Wagensveld Dblpccbxfjdd}; Dominik Schönwetter; Christian Facchi {Christian Facchi Dblpajxgifi}; Ulrich Margull {Ulrich Margull Dblpbdxfihe}; Dietmar Fey {Dietmar Fey Dblpajxehch}; Ralph Mader {Ralph Mader Dblpbcjxhfhf}
+Certification of Microcontroller based Safety-Critical Avionics | Andreas Schwierz {Andreas Schwierz Dblpbcaxfcdd}; Florian Holzapfel {Florian Holzapfel Dblpiaxibia}
+I/O Subsystem Interference and Possible Mitigation or Avoidance | Georg Seifert {Georg Seifert Dblpcagxbbhg}
+Models for Dependable Heterogeneous Multi- and Many-Core System Software Design Revisited | Tobias Wägemann {Tobias Wägemann Dblpbgjxjgci}; Tobias Langer {Tobias Langer Dblpchbxgbbd}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}; Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Friedhelm Stappert {Friedhelm Stappert Dblpbaxfhai}; Ramin Tavakoli Kolagari {Ramin Tavakoli Kolagari Dblpgbxeebd}

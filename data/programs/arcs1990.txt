@@ -1,0 +1,37 @@
+# ARCS 1990
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Neuronale Netze - Soft - und Hardwarelösungen hochdimensionaler Approximationsprobleme | Wolfram Büttner {Wolfram Büttner Dblpgaxeiah}
+A Knowledge Crunching System | Hans Benker {Hans Benker Dblpbixfgjc}; Michel Dorochevsky {Michel Dorochevsky Dblpdfxdhef}; Jacques Noyé {Jacques Noyé Dblpnxjacquesnoye}; Alan P. Sexton {Alan P. Sexton Dblpsxapsexton}
+COLIBRI: Ein RISC-LISP-System | Christian Hafer {Christian Hafer Dblpgexejdg}; Josef Plankl {Josef Plankl Dblpbgxfia}; F. J. Schmitt {F. J. Schmitt Dblpbgxbaai}
+Ein Assoziativspeicherfeld hoher Kapazität im Slice-Prozessor AM3 | M. Darianian {M. Darianian Dblpbdxbab}; Ch. Schönfeld {Ch. Schönfeld Dblpigxccdg}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Xputers: An Open Family of Non-Von Neumann Architectures | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Alexander G. Hirschbiel {Alexander G. Hirschbiel Dblpeixecec}; Michael Weber {Michael Weber Dblpacxeceiyi}
+Designüberlegegungen und Konzept eines konfigurierbaren lokalen Busses für Spezialprozessoren | K. Braun {K. Braun Dblpdixgb}; Erwin M. Thurner {Erwin M. Thurner Dblpbbxgdhd}
+FLIP-FLOP: Ein Stack-orientiertes Multiprozessorsystem | Peter Grabienski {Peter Grabienski Dblpbixbeaf}
+Serialization in the Vectorizing PASCAL-XT Compiler | Guillermo Raebel {Guillermo Raebel Dblpicxcgbc}
+Ein Coprocessor Communication System als Basis für modulare Workstations | T. H. Jensen {T. H. Jensen Dblpbgxbjce}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Eine objektorientierte Architektur für paralleles LISP | Florian Höpfl {Florian Höpfl Dblpajxffef}; M. Trent {M. Trent Dblphfxgagi}; J. Schirrmacher {J. Schirrmacher Dblphexfdj}
+Nutzung neuer Speicherarchitekturen in Hochleistungs-Transaktionssystemen | Theo Härder {Theo Härder Dblphxtheoharder}; Erhard Rahm {Erhard Rahm Dblprxerahm}
+Parallelrechner aus wissenschaftlicher und kommerzieller Sicht | Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}
+Erweiterbarkeit und Layouts des Cube Connected Cycles-Netzwerkes | Michael Franzen {Michael Franzen Dblpagxfheh}
+Ein leistungsfähiges Kommunikationssystem für Multiprozessor-Systeme | Jochen Gries {Jochen Gries Dblpddxbgeg}; Axel Hahlweg {Axel Hahlweg Dblpidxbcij}; Ralf Harneit {Ralf Harneit Dblpbaxfcfh}; Axel Kern {Axel Kern Dblpggxcehf}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Entwicklung eines Parallelrechner-Modells ausgehend vom Entwurf paralleler Programme | Michael Friedrich {Michael Friedrich Dblpcaxggdgyb}
+Parallelrechner und physikalische Experimente | Friedrich Hertweck {Friedrich Hertweck Dblphbxchfh}
+Die Architektur einer parallelen Ausbildungsmaschine | Helfried Broer {Helfried Broer Dblpcixbbe}; Dirk Emde {Dirk Emde Dblpecxdicd}
+Leistungsbewertung der Parallelrechner von Cray, IBM, Alliant und Convex | Wolfgang Gentzsch {Wolfgang Gentzsch Dblpfgxdah}
+Generierung und analytische Auswertung stochastischer Petri-Netz-Modelle zur Bewertung komplexer Rechensysteme | Roland Lepold {Roland Lepold Dblphgxha}; Guenter Klas {Guenter Klas Dblpigxgihh}
+Lastmodellierung mit stochastischen Graphen zur Verbesserung paralleler Programme auf Multiprozessoren mit Fallstudie | Franz Sötz {Franz Sötz Dblpcaxdgb}; Gerhard Werner {Gerhard Werner Dblpfexgib}
+LAPAS: A Performance Evaluation Tool for Large Parallel Systems | Hermann Mierendorff {Hermann Mierendorff Dblpibxbjah}; R. Schwarzwald {R. Schwarzwald Dblpfhxehaf}
+Evaluierung von Architekturparametern verschiedener Rechnerstrukturen mit Hilfe von CAE-Workstations | Thomas Bemmerl {Thomas Bemmerl Dblpaaxcehh}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}; Peter Luksch {Peter Luksch Dblplxpeterlukschb}
+Performance Evaluation for High-Performance Interconnection Networks | Erwin Reyzl {Erwin Reyzl Dblpbixdhcg}; Horst Eckardt {Horst Eckardt Dblpjbxfagd}
+Analyse eines LAN Netzverkehrs im Hinblick auf Modellierbarkeit von Protokollabläufen | Werner Kremer {Werner Kremer Dblpbaxcaha}
+OSI-Internetzwerkprotokoll auf Transputer-Netzwerken | Martina Zitterbart {Martina Zitterbart Dblpzxmzitterbart}
+Ein Transputer-System mit hybrider Kopplung als Kommunikationswerk für HSLAN-Anwendungen | Roya Ulrich {Roya Ulrich Dblpedxhah}; Heinrich Dietsch {Heinrich Dietsch Dblpghxgaja}
+Einige Thesen zur zukünftigen Entwicklung verteilter Systemarchitekturen | Jürgen Nehmer {Jürgen Nehmer Dblpnxjurgennehmer}
+The Architecture of the BIRLIX Operating System | Hermann Härtig {Hermann Härtig Dblphxhhartig}; Winfried E. Kühnhauser {Winfried E. Kühnhauser Dblpkxwinfriedekuhnhauser}; Oliver C. Kowalski {Oliver C. Kowalski Dblpaexdagd}; Wolfgang Lux {Wolfgang Lux Dblphdxgbif}; W. Reck {W. Reck Dblpahxghdh}; Hermann Streich {Hermann Streich Dblpadxcbjj}; Gerhard Goos {Gerhard Goos Dblpgxgerhardgoos}
+A Virtually Shared Memory Model with Customized Coherency | Lothar Borrmann {Lothar Borrmann Dblpjcxbeac}
+A Priority-Driven, Consistency-Preserving Strategy for the Relocation Problem of Replicated Files | Uwe M. Borghoff {Uwe M. Borghoff Dblpbxumborghoff}
+Integration von Multiprozessorarchitektur, Systemsoftware und Werkzeugumgebung | Thomas Bemmerl {Thomas Bemmerl Dblpaaxcehh}
+Gesicherte Zeitbezüge beim Monitoring von Multiprozessoren | Richard Hofmann {Richard Hofmann Dblpjgxgbd}
+The Decentralized Non-Blocking RelaX Commit Protocol | Ralf Schumann {Ralf Schumann Dblpfdxebfb}; Reinhold Kröger {Reinhold Kröger Dblpfdxcjad}; Michael Mock {Michael Mock Dblpgexffcd}
+Verteilte Systeme - Eine noch zu nutzende Chance | Peter Paul Spies {Peter Paul Spies Dblpsxpeterpaulspies}

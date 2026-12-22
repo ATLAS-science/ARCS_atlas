@@ -1,0 +1,6 @@
+# VERFE 2024, held with ARCS 2024
+# source: https://doi.org/10.1007/978-3-031-66146-4; https://dblp.org/rec/conf/arcs/Sobe24; https://dblp.org/rec/conf/arcs/BehrensG24 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Software-Based Erasure-Tolerant Coding with Buffering and Compression | Peter Sobe {Peter Sobe Dblpcixbcej}
+Determination of Optimal H-Matrices for 2-Bit Error Correcting Codes | Alexander Benedict Behrens {Alexander Benedict Behrens Dblpdicxebic}; Michael Gössel {Michael Gössel Dblphaxddah}

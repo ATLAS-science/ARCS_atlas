@@ -1,0 +1,172 @@
+{
+ "year": 2018,
+ "source": "https://find.library.upatras.gr/Record/978-3-319-77610-1/TOC",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Embedded Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trade-Off Between Performance, Fault Tolerance and Energy Consumption in Duplication-Based Taskgraph Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lipsi: Probably the Smallest Processor in the World",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Superlinear Scalability in Parallel Computing and Multi-robot Systems: Shared Resources, Collaboration, and Network Topology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multicore Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Closed Loop Controller for Multicore Real-Time Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of the GNU OpenMP Synchronization Barrier in MPSoC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analysis and Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ampehre: An Open Source Measurement Framework for Heterogeneous Compute Nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hybrid Approach for Runtime Analysis Using a Cycle and Instruction Accurate Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "On-Chip and Off-Chip Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A CAM-Free Exascalable HPC Router for Low-Energy Communications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight Hardware Synchronization for Avoiding Buffer Overflows in Network-on-Chips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Optimization for Safety-Critical Systems Using Software-Defined Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CaCAO: Complex and Compositional Atomic Operations for NoC-Based Manycore Platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Models and Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Redundant Execution on Heterogeneous Multi-cores Utilizing Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the Performance of STT-MRAM LLC Through Enhanced Cache Replacement Policy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Automated Feedback-Driven Data Placement in Multi-tiered Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Operational Characterization of Weak Memory Consistency Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy Efficient Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Tightly Coupled Heterogeneous Core with Highly Efficient Low-Power Mode",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance-Energy Trade-off in CMPs with Per-Core DVFS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Fine-Grained DVFS in Embedded Multi-core CPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Partial Reconfiguration",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating Auto-adaptation Methods for Fine-Grained Adaptable Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HLS Enabled Partially Reconfigurable Module Implementation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Acceleration in Genode OS Using Dynamic Partial Reconfiguration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Large Scale Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Do Iterative Solvers Benefit from Approximate Computing? An Evaluation Study Considering Orthogonal Approximation Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Flexible FPGA-Based Inference Architecture for Pruned Deep Neural Networks",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

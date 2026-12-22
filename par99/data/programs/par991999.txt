@@ -1,0 +1,13 @@
+# ARCS'99 Parallel Systems Workshop 1999, held with ARCS 1999
+# source: https://dblp.org/db/conf/arcs/arcs1999-2.html; https://dblp.org/rec/conf/arcs/EbnerEGHW99; https://dblp.org/rec/conf/arcs/GreweOP99; https://dblp.org/rec/conf/arcs/FinkZZ99; https://dblp.org/rec/conf/arcs/SchindlerR99; https://dblp.org/rec/conf/arcs/TrinitisE99; https://dblp.org/rec/conf/arcs/RehfingerBZ99; https://dblp.org/rec/conf/arcs/MooreKKW99; https://dblp.org/rec/conf/arcs/RehbergS99; https://dblp.org/rec/conf/arcs/AmmeBLZ99 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+A Framework for Recording and Visualizing Event Traces in Parallel Systems with Load Balancing | Ralf Ebner {Ralf Ebner Dblphdxbceeyb}; Thomas Erlebach {Thomas Erlebach Dblpexthomaserlebach}; Claudia Gold {Claudia Gold Dblpehxcegc}; Clemens Harlfinger {Clemens Harlfinger Dblpadxdggc}; Roland Wismüller {Roland Wismüller Dblphdxbdid}
+Programmierumgebung für Mobile Agenten in heterogenen Workstation-Clustern | Claus Grewe {Claus Grewe Dblpfhxfbhi}; Wolfgang Obelöer {Wolfgang Obelöer Dblpiaxeigj}; Holger Pals {Holger Pals Dblpihxcdbf}
+Amica: einfache, uniforme Nutzung heterogener, verteilter, dynamischer Ressourcen | Torsten Fink {Torsten Fink Dblpfxtorstenfink}; Thomas Zimmermann {Thomas Zimmermann Dblpbjxdgcc}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}
+Multiple devices under MPICH | Sven Schindler {Sven Schindler Dblpdfxde}; Wolfgang Rehm {Wolfgang Rehm Dblpbdxdijh}
+Parallel Computation of High Voltage Apparatus on Different Architectures | Carsten Trinitis {Carsten Trinitis Dblpefxbcec}; Michael Eberl {Michael Eberl Dblpdaxdbei}
+Parallelizing the Search for Good Linear Codes | Thomas Rehfinger {Thomas Rehfinger Dblpaaxjga}; N. Suresh Babu {N. Suresh Babu Dblpfdxcaff}; Karl-Heinz Zimmermann {Karl-Heinz Zimmermann Dblpafxfddi}
+Hybrides Scheduling | Ronald Charles Moore {Ronald Charles Moore Dblpfaxeiee}; Melanie Klang {Melanie Klang Dblphdxcaa}; Bernd Klauer {Bernd Klauer Dblpdexcicj}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Almost Optimal Schedules with a Simple Protocol | Ulrich Rehberg {Ulrich Rehberg Dblpjgxhib}; Klaus Schröder {Klaus Schröder Dblpicxdebe}
+Mapping List Algorithms on Parallel Systems | Wolfram Amme {Wolfram Amme Dblpfaxchfh}; Peter Braun {Peter Braun Dblpjaxbgdiyb}; Welf Löwe {Welf Löwe Dblplxwelflowe}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}

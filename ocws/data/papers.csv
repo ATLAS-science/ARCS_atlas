@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,session,Papers,,,,ocws2005.txt
+1,2005,paper,The Bio-Chemical Information Processing Metaphor as a Programming Paradigm for Organic Computing,Peter Dittrich,Papers,,ocws2005.txt
+1,2005,paper,Towards a Framework and a Design Methodology for Autonomous SoC,Gabriel Mihai Lipsa; Andreas Herkersdorf; Wolfgang Rosenstiel; Oliver Bringmann; Walter Stechele,Papers,,ocws2005.txt
+1,2005,paper,"Self-Organizing, Adaptive Data Fusion for 3d Object Tracking",Olaf Kähler; Joachim Denzler,Papers,,ocws2005.txt
+1,2005,paper,Adaptive Object Acquisition,Gabriele Peters; Claus-Peter Alberts; Markus Briese; Sebastian Entian; Christian Gabriel; Zhiqiang Gao; Alexander Klandt; Thomas Leopold; Jan Schultze; Jeremias Spiegel; Jürgen Thyen; Martina Vaupel; Peter Voß; Qing Zhu,Papers,,ocws2005.txt
+1,2005,paper,Marching Pixels: A new Organic Computing Prinicple for Smart CMOS Camera Chips,Dietmar Fey; Daniel Schmidt,Papers,,ocws2005.txt
+1,2005,paper,Organic Architectures for Large-Scale Environment-Aware Sensor Networks,Paul Lukowicz; Erhardt Barth; Jan T. Kim,Papers,,ocws2005.txt
+1,2005,paper,Self-Organization in Sensor Networks using Bio-Inspired Mechanisms,Falko Dressler; Bettina Krüger; Gerhard Fuchs; Reinhard German,Papers,,ocws2005.txt
+2,2007,session,Organizers,,,,ocws2007.txt
+2,2007,talk,Organizing committee,Wolfgang Trumler (organizer); Theo Ungerer (organizer),Organizers,,ocws2007.txt

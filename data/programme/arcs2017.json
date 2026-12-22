@@ -1,0 +1,175 @@
+{
+ "year": 2017,
+ "source": "https://lists.mcs.anl.gov/pipermail/hpc-announce/2017-March/003574.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Exploring New Worlds: The Rosetta/Philae Mission and its Challenges to Computer Architecture",
+     "authors": [
+      "Stephan Ulamec"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "ARM HPC: Supercomputing on a Lower Power Budget",
+     "authors": [
+      "Chris Goodyer"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Parallel Heterogeneous Node Programming: A Work in Progress",
+     "authors": [
+      "Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resilience",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effectiveness of Software-Based Hardening for Radiation-Induced Soft Errors in Real-Time Operating Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault-Tolerant Execution on COTS Multi-core Processors with Hardware Transactional Memory Support",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerators",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "OpenCL-Based 6D-Vision on Heterogeneous System on Chips",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware-Accelerated Radix-Tree Based String Sorting for Big Data Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Java Performance Using GPGPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Low Noise Unikernel for Extrem-Scale Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Approach to Detecting Execution Phases Using Performance Monitoring Counters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive and Scalable Predictive Page Policies for High Core-Count Server CPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Method for Fast Evaluation of Sharing Set Management Strategies in Cache Coherence Protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HBM-Resident Prefetching for Heterogeneous Memory System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallelism and many-core",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reduced Complexity Many-Core: Timing Predictability Due to Message-Passing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Forwarding for Efficient Bandwidth Utilization in Networks-on-Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PLSS: A Scheduler for Multi-core Embedded Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring ILP and TLP on a Polymorphic VLIW Processor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scheduling of Datacompression on Distributed Systems with Time- and Event-Triggered Messages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-partitioned Mixed-Criticality Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power/energy",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DVFS Space Exploration in Power Constrained Processing-in-Memory Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Data Center Resource Over-Provisioning Through Dynamic Load Management for Virtualized Network Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Power Management in a Heterogeneous Processor Architecture",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxbarbaramchapman": "c/BarbaraMChapman"
+ }
+}

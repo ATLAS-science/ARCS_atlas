@@ -1,0 +1,20 @@
+# One row per programme item of GI Workshop Computer Architecture. Read by tools/import_items.py.
+year	kind	title	people	source
+1975	session	Papers		https://dblp.org/db/conf/arcs/arcs1975.html
+1975	paper	Rediscovery of buried ideas from the pioneer age of computers	Konrad Zuse#z/KonradZuse	https://dblp.org/rec/conf/arcs/Zuse75
+1975	paper	Structured design for structured architecture	Guy G. Boulaye#92/30	https://dblp.org/rec/conf/arcs/Boulaye75
+1975	paper	Computer architectures for the interpretation of high-level languages	Richard L. Grimsdale#87/3671	https://dblp.org/rec/conf/arcs/Grimsdale75
+1975	paper	Some aspects of the STARLET project	Wolfgang K. Giloi#24/4174;Helmut K. Berg#40/2097	https://dblp.org/rec/conf/arcs/GiloiB75
+1975	paper	A concept for hardwired main storage management	Klaus J. Berkling#01/786;Werner E. Kluge#34/268	https://dblp.org/rec/conf/arcs/BerklingK75
+1975	paper	A virtual memory organisation based on a multi-activity drum	Sigram Schindler#87/1479	https://dblp.org/rec/conf/arcs/Schindler75
+1975	paper	Content addressing in data bases by special peripheral hardware: a proposal called "Suchrechner"	Hans-Otto Leilich#68/7035;Ingo H. Karlowsky#11/5882;Hans Christoph Zeidler#40/3119	https://dblp.org/rec/conf/arcs/LeilichKZ75
+1975	paper	Multiprocessors and other parallel systems - an introduction and overview	Philip H. Enslow Jr.#48/2768	https://dblp.org/rec/conf/arcs/Enslow75
+1975	paper	STARAN: An associative approach to multiprocessor architecture	Gordon E. Sayre#42/1597	https://dblp.org/rec/conf/arcs/Sayre75
+1975	paper	Design of a hierarchical multiprocessor system for multilevel parallel computation	Heidi Anlauff#31/5063	https://dblp.org/rec/conf/arcs/Anlauff75
+1975	paper	The connection of an associative pipeline with a cache memory	Heinz Schecher#14/1912	https://dblp.org/rec/conf/arcs/Schecher75
+1975	paper	A processor system for multi-processing	Detlef Senger#23/5197	https://dblp.org/rec/conf/arcs/Senger75
+1975	paper	A general purpose array with a broad spectrum of applications	Wolfgang Händler#61/5517;Fridolin Hofmann#55/2107;Hans Jürgen Schneider#05/5495	https://dblp.org/rec/conf/arcs/HandlerHS75
+1975	paper	Magnetic bubbles as a computer technology	Tien Chi Chen#45/6235	https://dblp.org/rec/conf/arcs/Chen75
+1975	paper	On the problem of fast random and sequential data access in shift register memories	Werner E. Kluge#34/268	https://dblp.org/rec/conf/arcs/Kluge75
+1975	paper	On pipeline realisations of dynamic memories	Paul Mies#03/6799;Dieter Schütt#85/582	https://dblp.org/rec/conf/arcs/MiesS75
+1975	paper	A fast access algorithm for cellular dynamic memories	Ulrich Licht#39/43	https://dblp.org/rec/conf/arcs/Licht75

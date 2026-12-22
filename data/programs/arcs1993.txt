@@ -1,0 +1,56 @@
+# ARCS 1993
+# source: https://doi.org/10.1007/978-3-642-78565-8 (read 2026-12-22): 53 papers that dblp lacks (data/sources/extra-arcs.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Strukturen zukünftiger kommerzieller Hochleistungsrechensysteme | Ulrich Lang {Ulrich Lang Dblpbgxdihdyc}
+MMK/X — Using a Network of Workstations as a Supercomputer | Georg Stellner {Georg Stellner Dblphexccdj}
+Technology for TeraFLOPS Architectures | Thomas Bemmerl {Thomas Bemmerl Dblpaaxcehh}
+Der Einfluß der Kommunikationszeiten auf die Effizienz von Parallelrechnern | Jochen Gries {Jochen Gries Dblpddxbgeg}; Axel Kern {Axel Kern Dblpggxcehf}; Hans-Otto Leilich {Hans-Otto Leilich Dblpgixhadf}
+Analysis and application of local/global multistage interconnection architectures | Josef Giglmayr {Josef Giglmayr Dblpbjxfdfj}
+Eine neue HW-Architektur für BS2000-Systeme | M. Köhler
+XCS Cross Coupled System Die Basis für verteilte Anwendungssysteme im BS2000 | H. Boellner
+MANTRA I: An SIMD Processor Array for Neural Computation | Marc A. Viredaz {Marc A. Viredaz Dblpdbxehh}
+Simulation Neuronaler Netze auf SIMD- und MIMD-Parallelrechnern | Andreas Zell {Andreas Zell Dblpafxebjc}; Günter Mamier {Günter Mamier Dblpfexceia}; Niels Mache {Niels Mache Dblpbbxghf}; Michael Vogt {Michael Vogt Dblpegxefch}
+Simulation und Visualisierung künstlicher neuronaler Netze unter Verwendung paralleler Hardware mit NeuroGraph | Peter Wilke {Peter Wilke Dblpbjxbcej}; Ralf Scholz
+Multiprozessor- und Speicher-Architektur des Neurocomputer SYNAPSE-1 | U. Ramacher {U. Ramacher Dblpccxfbje}; W. Raab {W. Raab Dblpbdxgbjh}; J. Anlauf {J. Anlauf Dblphexefhh}; U. Hachmann; J. Beichter {J. Beichter Dblphaxfiad}; N. Brüls {N. Brüls Dblpfjxdaeb}; M. Weßeling; E. Sicheneder; R. Männer {R. Männer Dblpmxrmanner}; J. Gläß; A. Wurz {A. Wurz Dblpjcxdhfh}
+The MANTRA Center for Neuro-Mimetic Systems of the Swiss Federal Institute of Technology of Lausanne | J. D. Nicoud {J. D. Nicoud Dblphdxgjge}
+The PAN System and the WINA Project | G. Palm {G. Palm Dblppxguntherpalm}
+NERVES and ELENA : the Basic Research on Artificial Neural Networks in Europe | M. Verleysen {M. Verleysen Dblpvxmichelverleysen}
+RACE BANK — a Multimedia Broadband Cooperation Project in the Banking Business Sector | Norbert Luttenberger {Norbert Luttenberger Dblplxnorbertluttenberger}; Rainer Oechsle {Rainer Oechsle Dblpoxraineroechsle}; Wolfgang Johannsen {Wolfgang Johannsen Dblpagxcedc}; Matthias Kloidt; Andreas Henrich {Andreas Henrich Dblphxandreashenrich}; Thomas Humer-Hager; Diethelm Bauer
+Architecture of Distributed Multimedia Systems | Lothar Mackert
+An Object-Oriented Character Recognition Engine | B. Klauer {Bernd Klauer Dblpdexcicj}; K. Waldschmidt {Klaus Waldschmidt Dblpcixbabg}; R. Heinrich
+Spool & Print: Service and Management in Distributed Environment | Jean-Marc Bodart
+Replication Algorithms for Highly-Available Systems | Barbara Liskov {Barbara Liskov Dblplxbarbaraliskov}
+REMO Referenzmodell für sichere IT-Systeme - Überblick - | H. Atzmüller
+Sicherheitsmodelle in Theorie und Praxis | Esther Amann; Volker Kessler {Volker Kessler Dblpfgxdejc}
+Das TELES.VISION System Sicherheitsanforderungen und Sicherheitsmoduln | J. Schulze
+Building Persistent Application Systems in Fully Integrated Data Environments: Modularization, Abstraction and Interoperability | Joachim W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt}; Florian Matthes {Florian Matthes Dblpmxflorianmatthes}; Patrick Valduriez {Patrick Valduriez Dblpvxpatrickvalduriez}
+Programming in Persistent Higher-Order Languages | R. C. H. Connor {R. C. H. Connor Dblpcxrchconnor}; R. Morrison {R. Morrison Dblpicxcbid}; M. P. Atkinson {M. P. Atkinson Dblpaxmalcolmpatkinson}; F. Matthes {Florian Matthes Dblpmxflorianmatthes}; J. W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt}
+System Construction in the Tycoon Environment: Architectures, Interfaces and Gateways | Florian Matthes {Florian Matthes Dblpmxflorianmatthes}; Joachim W. Schmidt {Joachim W. Schmidt Dblpsxjoachimwschmidt}
+Fehlertolerantes Koordinieren verteilter autonomer Dienste | Eva Kühn
+An Intrusion Detection Architecture for System Security | Lucas Hui {Lucas Hui Dblpbeexieej}; Siu-Leung Chung {Siu Leung Chung Dblphgxdjd}; Kwok-Yan Lam {Kwok-Yan Lam Dblpbaxbjjd}
+Entwurf sicherer verteilter Systeme: Formalisierte Sicherheitspolitiken und abstrakte Implementierung | Claudia Eckert {C. Eckert Dblpexclaudiaeckert}
+Industrial Needs For Time-Critical Wireless Communication & Wireless Data Transmission And Application Layer Support For Time-Critical Communication | Ivan Izikowitz {Ivan Izikowitz Dblpjexbbjd}; Michael Solvie {Michael Solvie Dblpgexebhe}
+Ein Konzept zum rechnergestützten Entwurf von Steuerungssoftware | H. Wolf
+Architectural Aspects of Future Private Communication Systems | Dieter Wybranietz {Dieter Wybranietz Dblphhxeega}
+Design and Assessment of a Parallel High Performance Transport System | Georg Carle {Georg Carle Dblpcxgeorgcarle}; Martin Siegel {Martin Siegel Dblpajxbafi}
+Design Optimisation in Multichannel Lightwave Networks With Grouping Property | S. Z. Guo; B. Quatember {B. Quatember Dblpcjxcjdb}
+Adaptive QOS driven Communication Architecture | Bernd Heinrichs {Bernd Heinrichs Dblpbfxbjed}; Wilko Reinhardt {Wilko Reinhardt Dblpcexcgcj}
+The EuroBridge Platform - Support Of An EnhancedMultimedia Mail Service | Kai Jakobs {Kai Jakobs Dblpaaxcfbc}; Klaus Lenßen {Klaus Lenßen Dblpbgxcghh}
+Efficient and Order-Preserving Shifting of Data Streams | Rainer Oechsle {Rainer Oechsle Dblpoxraineroechsle}; Hong Linh Truong {Hong Linh Truong Dblpeixgajiyc}
+Design and Implementation of Distributed C++ | Markus U. Mock {Markus U. Mock Dblpefxdchb}; Alexander B. Schill {Alexander B. Schill Dblpfbxdjej}
+Managing Failures in Distributed Systems | Kwok-Yan Lam {Kwok-Yan Lam Dblpbaxbjjd}; Siu Leung Chung {Siu Leung Chung Dblphgxdjd}
+Konzeptionell strukturierte Verteilte Systeme | P. P. Spies {Peter Paul Spies Dblpsxpeterpaulspies}; C. Eckert {C. Eckert Dblpexclaudiaeckert}; D. Marek; H.-M. Windisch {H.-M. Windisch Dblphjxfabb}
+Schwerpunktprogramm Informatikforschung des Schweizer Nationalfonds: Massive parallele Systeme | Helmar Burkhart {Helmar Burkhart Dblpbixdgga}
+Tupelorientiertes Programmieren am Beispiel von YAPPE | Jean-Daniel Pouget {Jean-Daniel Pouget Dblpfcxdhic}; Helmar Burkhart {Helmar Burkhart Dblpbixdgga}
+High Performance Computing Applications for Industrial Embedded Systems | Joachim K. Irion
+Automatic Parallelization for Distributed-Memory Systems: Experiences and Current Research | Hans P. Zima {Hans P. Zima Dblpghxfcff}; Peter Brezany {Peter Brezany Dblpaexfbcg}; Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}; Jan Hulman {Jan Hulman Dblphjxeifc}
+Ziele und Aufbau des Sonderforschungsbereichs „Multiprozessor- und Netzwerkkonfigurationen“der Universität Erlangen-Nürnberg | H. Wedekind {H. Wedekind Dblpwxhwedekind}
+Das Querschnittsprojekt „MEMSY“ Ein Modulares Erweiterbares Multiprozessor SYstem | F. Hofmann {F. Hofmann Dblpffxcbah}
+Das Querschnittsprojekt “HEDAS”Heterogene, durchgängige Anwendungssysteme | Thomas Ruf {Thomas Ruf Dblprxthomasruf}
+A Formalization of a Hierarchical Model for RISC Processors | Sofiène Tahar {Sofiène Tahar Dblpjixcafj}; Ramayya Kumar {Ramayya Kumar Dblpchxggji}
+Ein neuer Ansatz für den integrierten Entwurf komplexer heterogener Systeme | Stefan Kahlert {Stefan Kahlert Dblpcixcdfb}; Dieter Monjau {Dieter Monjau Dblpeaxebha}
+Software-Roboter Aufzeichnen und Wiedergeben von Benutzereingaben bei interaktiven Programmen | Bernd Waldbauer {Bernd Waldbauer Dblpbecxhchh}
+Methods and Tools for the Use of Parallel Computer Architectures | A. Bode {A. Bode Dblpbxabode}
+HOPSA — a High-level Programming Language for Parallel Computations | Manfred Broy {Manfred Broy Dblpbxmanfredbroy}; Claus Dendorfer {Claus Dendorfer Dblpaexgiah}; Ketil Stølen {Ketil Stølen Dblpfixbhfj}
+HEUROPA Heuristic Optimization of Parallel Computations | Christian B. Suttner {Christian B. Suttner Dblphcxbgej}; Christoph Goller {Christoph Goller Dblpiaxchbc}
+UPAS — Universally Programmable Architecture and Basic Software | Thomas Ludwig

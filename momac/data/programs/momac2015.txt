@@ -1,0 +1,9 @@
+# MOMAC 2015 (2nd MOMAC), held with ARCS 2015
+# source: https://www.vde-verlag.de/proceedings-de/563657005.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Stefan Wildermann {Stefan Wildermann Dblpcexfecc} [organizer]; Michael Glaß {Michael Glaß Dblpfhxgcah} [organizer]
+@session Papers | 
+Multi-Objective Aware Communication Optimization for Resource-Restricted Embedded Systems | Olaf Neugebauer {Olaf Neugebauer Dblpgixbageg}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}; Michael Engel {Michael Engel Dblpejxiih}
+Position Paper: Real-Time Task Migration on Many-Core Processors | Peter Munk {Peter Munk Dblpbfgxffgf}; Björn Saballus {Björn Saballus Dblpaixhahg}; Jan Richling {Jan Richling Dblpcgxfjbc}; Hans-Ulrich Heiß {Hans-Ulrich Heiß Dblpdexbhd}
+Position Paper: Towards Hardware-Assisted Decentralized Mapping of Applications for Heterogeneous NoC Architectures | Andreas Weichslgartner {Andreas Weichslgartner Dblpdexjjef}; Jan Heisswolf {Jan Heisswolf Dblpigxbabab}; Aurang Zaib {Aurang Zaib Dblpigxbbagb}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}

@@ -1,0 +1,158 @@
+{
+ "year": 2022,
+ "source": "https://arcs-conference.org/history/arcs-2022",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "SpMV: An embarrassing kernel for modern compute devices",
+     "authors": [
+      "Georgios I. Goumas {Georgios I. Goumas Dblphexdceg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Low-level Fun with Parallel Runtime Systems",
+     "authors": [
+      "Michael Klemm {Michael Klemm Dblpaexfcca}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Energy Efficiency",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Energy Efficient Frequency Scaling on GPUs in Heterogeneous HPC Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dual-IS: Instruction Set Modality for Efficient Instruction Level Parallelism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pasithea-1: An Energy-Efficient Self-contained CGRA with RISC-Like ISA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applied Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Orchestrated Co-scheduling, Resource Partitioning, and Power Capping on CPU-GPU Heterogeneous Systems via Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Based Dynamic Deep Learning Acceleration for Real-Time Video Analytics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Advanced Computing Techniques",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effects of Approximate Computing on Workload Characteristics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QPU-System Co-design for Quantum HPC Accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware and Software System Security",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Protected Functions: User Space Privileged Function Calls",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Look Up Table Content as Signatures to Identify IP Cores in Modern FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardware Isolation Support for Low-Cost SoC-FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reliable and Fault-tolerant Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Memristor Based FPGAs: Understanding the Effect of Configuration Memory Faults",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Reliability of Real-Time Operating System on Embedded Soft Processor for Space Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NDNET: A Unified Framework for Anomaly and Novelty Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Organic Computing to Improve the Dependability of an Automotive Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Context Aware and Self-improving Monitoring System for Field Vegetables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-model-Based Reinforcement Learning in Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Reinforcement Learning with a Classifier System - First Steps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GAE-LCT: A Run-Time GA-Based Classifier Evolution Method for Hardware LCT Controlled SoC Performance-Power Optimization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphexdceg": "74/3246",
+  "Dblpaexfcca": "04/5220"
+ }
+}

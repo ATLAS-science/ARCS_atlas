@@ -1,0 +1,46 @@
+# ARCS 2016
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://lists.mcs.anl.gov/pipermail/hpc-announce/2016-March/002717.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Knights Landing Intel Xeon Phi CPU: Path to Parallelism with General Purpose Programming | Avinash Sodani {Avinash Sodani Dblpfjxfgbd}
+@keynote Massive Parallelism - C++ and OpenMP Parallel Programming Models of Today and Tomorrow | Michael Wong {Michael Wong Dblpggxbeaj}
+@keynote Heterogeneous Systems Era | John Glossner {C. John Glossner Dblpgxcjohnglossner}
+@session Configurable and In-Memory Accelerators | 
+Towards Multicore Performance with Configurable Computing Units | Anita Tino {Anita Tino Dblpcjxjhja}; Kaamran Raahemifar {Kaamran Raahemifar Dblpchxddi}
+Design and Evaluation of a Processing-in-Memory Architecture for the Smart Memory Cube | Erfan Azarkhish {Erfan Azarkhish Dblpbddxjbcg}; Davide Rossi {Davide Rossi Dblpedxcibfyb}; Igor Loi {Igor Loi Dblphbxijh}; Luca Benini {Luca Benini Dblpbxlucabenini}
+@session Network-on-Chip and Secure Computing Architectures | 
+CASCADE: Congestion Aware Switchable Cycle Adaptive Deflection Router | Gnaneswara Rao Jonna {Gnaneswara Rao Jonna Dblpbeexeegj}; Vamana Murthi Thuniki {Vamana Murthi Thuniki Dblpbhhxhfbc}; Madhu Mutyam {Madhu Mutyam Dblpmxmadhumutyam}
+An Alternating Transmission Scheme for Deflection Routing Based Network-on-Chips | Armin Runge {Armin Runge Dblpbcaxbhea}; Reiner Kolla {Reiner Kolla Dblpebxebbi}
+Exzess: Hardware-Based RAM Encryption Against Physical Memory Disclosure | Alexander Würstlein {Alexander Würstlein Dblpbhhxhdjf}; Michael Gernoth {Michael Gernoth Dblpdexbbagd}; Johannes Götzfried {Johannes Götzfried Dblpbehxbhjj}; Tilo Müller {Tilo Müller Dblpaixhjgi}
+Hardware-Assisted Context Management for Accelerator Virtualization: A Case Study with RSA | Ying Gao {Ying Gao Dblpbfxbdaayb}; Timothy Sherwood {Timothy Sherwood Dblpcdxdhhi}
+@session Cache Architectures and Protocols | 
+Adaptive Cache Structures | Carsten Tradowsky {Carsten Tradowsky Dblpgbxbahhe}; Enrique Cordero {Enrique Cordero Dblpbcfxcfae}; Christoph Orsinger {Christoph Orsinger Dblpbhhxdcga}; Malte Vesper {Malte Vesper Dblpbeexcejg}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}
+Optimization of a Linked Cache Coherence Protocol for Scalable Manycore Coherence | Ricardo Fernández-Pascual {Ricardo Fernández-Pascual Dblphdxghhj}; Alberto Ros {Alberto Ros Dblpicxdffg}; Manuel E. Acacio {Manuel E. Acacio Dblpbfxfjaf}
+@session Mapping of Applications on Heterogeneous Architectures and Real-Time Tasks on Multiprocessors | 
+Generic Algorithmic Scheme for 2D Stencil Applications on Hybrid Machines | Stéphane Vialle {Stéphane Vialle Dblpdjxeaef}; Sylvain Contassot-Vivier {Sylvain Contassot-Vivier Dblphixghe}; Patrick P. Mercier {Patrick P. Mercier Dblpcdxfjdh}
+GPU-Accelerated BWA-MEM Genomic Mapping Algorithm Using Adaptive Load Balancing | Ernst Joachim Houtgast {Ernst Joachim Houtgast Dblphixiaab}; Vlad Mihai Sima {Vlad Mihai Sima Dblpbdxbh}; Koen Bertels {Koen Bertels Dblpiexcbji}; Zaid Al-Ars {Zaid Al-Ars Dblpdaxeebc}
+Task Variants with Different Scratchpad Memory Consumption in Multi-Task Environments | Martin Böhnert {Martin Böhnert Dblpedxbbdjc}; Christoph Scholl {Christoph Scholl Dblpsxchristophscholl}
+Feedback-Based Admission Control for Hard Real-Time Task Allocation Under Dynamic Workload on Many-Core Systems | Piotr Dziurzanski {Piotr Dziurzanski Dblpbaxbcfb}; Amit Kumar Singh {Amit Kumar Singh Dblpbaxhgehyc}; Leandro Soares Indrusiak {Leandro Soares Indrusiak Dblpixlsindrusiak}
+@session Timing, Tracing, and Performance Modeling | 
+Data Age Diminution in the Logical Execution Time Model | Christian Bradatsch {Christian Bradatsch Dblpjgxbaied}; Florian Kluge {Florian Kluge Dblpecxedai}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Accurate Sample Time Reconstruction for Sensor Data Synchronization | Sebastian Stieber {Sebastian Stieber Dblpbecxhjgd}; Rainer Dorsch {Rainer Dorsch Dblpeixfjjh}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}
+DiaSys: On-Chip Trace Analysis for Multi-processor System-on-Chip | Philipp Wagner {Philipp Wagner Dblpcaxghhbyb}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Analysis of Intel's Haswell Microarchitecture Using the ECM Model and Microbenchmarks | Johannes Hofmann {Johannes Hofmann Dblpbbhxiifbyb}; Dietmar Fey {Dietmar Fey Dblpajxehch}; Jan Eitzinger {Jan Eitzinger Dblpbgdxcbij}; Georg Hager {Georg Hager Dblpidxgcac}; Gerhard Wellein {Gerhard Wellein Dblpaaxdhba}
+Measurement-Based Probabilistic Timing Analysis for Graphics Processor Units | Kostiantyn Berezovskyi {Kostiantyn Berezovskyi Dblpbbixaiad}; Fabrice Guet {Fabrice Guet Dblpbhhxheci}; Luca Santinelli {Luca Santinelli Dblpgfxhhjb}; Konstantinos Bletsas {Konstantinos Bletsas Dblpagxchia}; Eduardo Tovar {Eduardo Tovar Dblptxeduardotovar}
+@session Approximate and Energy-Efficient Computing | 
+Reducing Energy Consumption of Data Transfers Using Runtime Data Type Conversion | Michael Bromberger {Michael Bromberger Dblpbdexcjif}; Vincent Heuveline {Vincent Heuveline Dblpchxbbeb}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+Balancing High-Performance Parallelization and Accuracy in Canny Edge Detector | Valery Kritchallo {Valery Kritchallo Dblpbhhxhbbe}; Billy Braithwaite {Billy Braithwaite Dblpbddxighb}; Erik Vermij {Erik Vermij Dblpbegxcide}; Koen Bertels {Koen Bertels Dblpiexcbji}; Zaid Al-Ars {Zaid Al-Ars Dblpdaxeebc}
+Analysis and Exploitation of CTU-Level Parallelism in the HEVC Mode Decision Process Using Actor-Based Modeling | Rafael Rosales {Rafael Rosales Dblpijxbaefj}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}; Michael Glaß {Michael Glaß Dblpfhxgcah}; André Kaup {André Kaup Dblpaaxgdcj}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Low-Cost Hardware Infrastructure for Runtime Thread Level Energy Accounting | Marius Marcu {Marius Marcu Dblpacxbiheyb}; Oana Boncalo {Oana Boncalo Dblpgixdide}; Madalin Ghenea {Madalin Ghenea Dblpbhhxhbae}; Alexandru Amaricai {Alexandru Amaricai Dblpjcxffda}; Jan Weinstock {Jan Weinstock Dblpjixcafi}; Rainer Leupers {Rainer Leupers Dblpbexgdag}; Zheng Wang {Zheng Wang Dblpwxzhengwangch}; Giorgis Georgakoudis {Giorgis Georgakoudis Dblpbbfxfjeg}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}; Cosmin Cernazanu-Glavan {Cosmin Cernazanu-Glavan Dblphbxidab}; Lucian Bara {Lucian Bara Dblpbghxcfbi}; Marian Ionascu {Marian Ionascu Dblpcaixieij}
+@session Allocation: From Memories to FPGA Hardware Modules | 
+Reducing NoC and Memory Contention for Manycores | Vishwanathan Chandru {Vishwanathan Chandru Dblpbhhxheic}; Frank Mueller {Frank Mueller Dblpegxcjddyb}
+An Efficient Data Structure for Dynamic Two-Dimensional Reconfiguration | Sándor P. Fekete {Sándor P. Fekete Dblpfxsandorpfekete}; Jan-Marc Reinhardt {Jan-Marc Reinhardt Dblpbcexjdce}; Christian Scheffer {Christian Scheffer Dblpaixbaiha}
+@session Organic Computing Systems | 
+Runtime Clustering of Similarly Behaving Agents in Open Organic Computing Systems | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Richard Scharrer {Richard Scharrer Dblpbhhxhdei}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Sarah Edenhofer {Sarah Edenhofer Dblpbcgxbaad}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Comparison of Dependency Measures for the Detection of Mutual Influences in Organic Computing Systems | Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Rainer Hihn {Rainer Hihn Dblpbhhxhdej}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Augmenting the Algorithmic Structure of XCS by Means of Interpolation | Anthony Stein {Anthony Stein Dblpbegxficf}; Dominik Rauh {Dominik Rauh Dblpbhhxhcfc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+@session Reliability Aspects in NoCs, Caches, and GPUs | 
+Estimation of End-to-End Packet Error Rates for NoC Multicasts | Michael Vonbun {Michael Vonbun Dblpbdgxdidg}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Protecting Code Regions on Asymmetrically Reliable Caches | Sanem Arslan {Sanem Arslan Dblpbgjxbagd}; Haluk Rahmi Topcuoglu {Haluk Rahmi Topcuoglu Dblptxhaluktopcuoglu}; Mahmut Taylan Kandemir {Mahmut Taylan Kandemir Dblpkxmahmuttkandemir}; Oguz Tosun {Oguz Tosun Dblpajxjdhi}
+A New Simulation-Based Fault Injection Approach for the Evaluation of Transient Errors in GPGPUs | Sarah Azimi {Sarah Azimi Dblpbgjxjcfb}; Boyang Du {Boyang Du Dblpiaxgaj}; Luca Sterpone {Luca Sterpone Dblpggxdfai}

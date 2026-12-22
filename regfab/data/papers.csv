@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,session,Papers,,,,regfab2011.txt
+1,2011,paper,SYNAPTIC Project: Regularity Applied to Enhance Manufacturability and Yield at Several Abstraction Levels,Martin Elhøj; André Inácio Reis; Renato P. Ribas; Fabrizio Ferrandi; Christian Pilato; Francesc Moll; Miguel Miranda; Petr Dobrovolný; Nigel Woolaway; Arnaud Grasset; Philippe Bonnot; Giuseppe Desoli; Davide Pandini,Papers,,regfab2011.txt
+1,2011,paper,Compact and Testable Circuits for Regular Functions,Anna Bernasconi; Valentina Ciriani,Papers,,regfab2011.txt
+1,2011,paper,Variability Aware Sub-Wavelength Lithography Characterization for Robust SRAM Design,Petr Dobrovolný; Miguel Miranda; Paul Zuber,Papers,,regfab2011.txt
+1,2011,paper,Definition of a Regular and Configurable SIMD Architecture for Image Processing Accelerators,Arnaud Grasset; Christophe Clienti; Philippe Bonnot,Papers,,regfab2011.txt
+1,2011,paper,Design Guidelines towards Compact Litho-Friendly Regular cells,Sergio Gómez; Francesc Moll; Antonio Rubio; Martin Elhøj; Guilherme Schlinker; Nigel Woolaway,Papers,,regfab2011.txt
+1,2011,paper,Evaluating Static CMOS Complex Cells in Technology Mapping,Christian Pilato; Fabrizio Ferrandi; Davide Pandini,Papers,,regfab2011.txt
+1,2011,paper,Constructive AIG optimization through functional composition,Thiago Figueiro; Renato P. Ribas; André Inácio Reis,Papers,,regfab2011.txt
+1,2011,paper,Transistor Sizing Analysis of Regular Fabrics,Felipe S. Marranghello; Vinícius Dal Bem; André Inácio Reis; Renato P. Ribas; Francesc Moll,Papers,,regfab2011.txt

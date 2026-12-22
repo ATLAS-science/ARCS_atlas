@@ -1,0 +1,23 @@
+# Settings of the Organic Computing Workshop atlas. It has no repository of its own: it lives in the folder ocws/ of the ARCS atlas,
+# and its page is docs/ocws/ (build: ATLAS_SUB=ocws).
+id: ocws
+short: "Organic Computing Workshop"
+name: "Workshop on Organic Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/ocws/
+intro: >-
+  Every circle is a person who took part in Organic Computing Workshop, the Workshop on Organic Computing:
+  a workshop on organic computing: computers that organize, protect and repair themselves, as living beings do.
+  It met with ARCS in 2005 and 2007.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2007 and the organizers of 2005.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

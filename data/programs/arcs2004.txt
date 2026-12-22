@@ -1,0 +1,27 @@
+# ARCS 2004
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@keynote Autonomic Computing Initiative | Andreas Maier {Andreas Maier Dblpcexgdajyf}
+@keynote Multithreading for Low-Cost, Low-Power Applications | Erik Norden {Erik Norden Dblphbxejaf}
+The SDVM: A Self Distributing Virtual Machine for Computer Clusters | Jan Haase {Jan Haase Dblpihxbcbjyb}; Frank Eschmann {Frank Eschmann Dblphixgjch}; Bernd Klauer {Bernd Klauer Dblpdexcicj}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Heterogenous Data Fusion via a Probabilistic Latent-Variable Model | Kai Yu {Kai Yu Dblpyxkaiyu}; Volker Tresp {Volker Tresp Dblptxvolkertresp}
+Self-Stabilizing Microprocessor - Analyzing and Overcoming Soft-Errors (Extended Abstract) | Shlomi Dolev {Shlomi Dolev Dblpdxshlomidolev}; Yinnon A. Haviv {Yinnon A. Haviv Dblpebxedgd}
+Enforcement of Architectural Safety Guards to Deter Malicious Code Attacks through Buffer Overflow Vulnerabilities | Lynn Choi {Lynn Choi Dblpgfxejfe}; Yong Shin {Yong Shin Dblpjgxcabi}
+Latent Semantic Indexing in Peer-to-Peer Networks | Xuezheng Liu {Xuezheng Liu Dblpifxggaa}; Ming Chen {Ming Chen Dblpjjxdbbye}; Guangwen Yang {Guangwen Yang Dblpghxdaabyc}
+A Taxonomy for Resource Discovery | Koen Vanthournout {Koen Vanthournout Dblpfbxcghi}; Geert Deconinck {Geert Deconinck Dblpdxgeertdeconinck}; Ronnie Belmans {Ronnie Belmans Dblphgxddbd}
+Oasis: An Architecture for Simplified Data Management and Disconnected Operation | Anthony LaMarca {Anthony LaMarca Dblpagxbafe}; Maya Rodrig {Maya Rodrig Dblpfbxceea}
+Towards a General Approach to Mobile Profile Based Distributed Grouping | Christian Seitz {Christian Seitz Dblpedxcgcf}; Michael Berger {Michael Berger Dblphjxgegiyb}
+A Dynamic Scheduling and Placement Algorithm for Reconfigurable Hardware | Ali Ahmadinia {Ali Ahmadinia Dblphaxfai}; Christophe Bobda {Christophe Bobda Dblpbxchristophebobda}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Definition of a Configurable Architecture for Implementation of Global Cellular Automaton | Christian Wiegand {Christian Wiegand Dblphfxgefe}; Christian Siemers {Christian Siemers Dblpbfxdbbh}; Harald Richter {Harald Richter Dblpjjxbigayb}
+RECAST: An Evaluation Framework for Coarse-Grain Reconfigurable Architectures | Jens Braunes {Jens Braunes Dblpgaxeccj}; Steffen Köhler {Steffen Köhler Dblpbcxcfhi}; Rainer G. Spallek {Rainer G. Spallek Dblpgexghdf}
+Component-Based Hardware-Software Co-design | Péter Arató {Péter Arató Dblpbaxeid}; Zoltán Ádám Mann {Zoltán Ádám Mann Dblpbgxcjgc}; András Orbán {András Orbán Dblphcxcfdj}
+Cryptonite - A Programmable Crypto Processor Architecture for High-Bandwidth Applications | Rainer Buchty {Rainer Buchty Dblpfbxgegd}; Nevin Heintze {Nevin Heintze Dblphxnevinheintze}; Dino Oliva {Dino Oliva Dblpbhxghde}
+STAFF: State Transition Applied Fast Flash Translation Layer | Tae-Sun Chung {Tae-Sun Chung Dblpdixecdc}; Stein Park {Stein Park Dblpejxcjfe}; Myung-Jin Jung {Myung-Jin Jung Dblpafxfdab}; Bumsoo Kim {Bumsoo Kim Dblpehxgffdyh}
+Simultaneously Exploiting Dynamic Voltage Scaling, Execution Time Variations, and Multiple Methods in Energy-Aware Hard Real-Time Scheduling | Markus Ramsauer {Markus Ramsauer Dblpafxehge}
+Application Characterization for Wireless Network Power Management | Andreas Weissel {Andreas Weissel Dblpgaxgafh}; Matthias Faerber {Matthias Faerber Dblpicxbeagyb}; Frank Bellosa {Frank Bellosa Dblpbxfrankbellosa}
+Frame of Interest Approach on Quality of Prediction for Agent-Based Network Monitoring | Stefan Schulz {Stefan Schulz Dblpjbxdaca}; Michael Schulz {Michael Schulz Dblpehxbiad}; Andreas Tanner {Andreas Tanner Dblpggxdjgf}
+Bluetooth Scatternet Formation - State of the Art and a New Approach | Markus Augel {Markus Augel Dblpcexbge}; Rudi Knorr {Rudi Knorr Dblpkxrudiknorr}
+A Note on Certificate Path Verification in Next Generation Mobile Communications | Matthias Enzmann {Matthias Enzmann Dblpbaxcbfc}; Elli Giessler {Elli Giessler Dblpegxfhde}; Michael Haisch {Michael Haisch Dblpadxjgj}; Brian Hunter {Brian Hunter Dblpdbxedj}; Mohammad Ilyas {Mohammad Ilyas Dblpecxedhc}; Markus Schneider {Markus Schneider Dblpsxmarkusschneiderc}
+The Value of Handhelds in Smart Environments | Frank Siegemund {Frank Siegemund Dblpfjxcgah}; Christian Floerkemeier {Christian Floerkemeier Dblpbdxbcef}; Harald Vogt {Harald Vogt Dblpabxbhhd}
+Extending the MVC Design Pattern towards a Task-Oriented Development Approach for Pervasive Computing Applications | Patrick Sauter {Patrick Sauter Dblpdbfxbabgyb}; Gabriel Vögler {Gabriel Vögler Dblpbaxgfde}; Günther Specht {Günther Specht Dblpsxguntherspecht}; Thomas Flor {Thomas Flor Dblpabxgajc}
+Adaptive Workload Balancing for Storage Management Applications in Multi Node Environments | Jens-Peter Akelbein {Jens-Peter Akelbein Dblpajxgjeb}; Ute Schröfel {Ute Schröfel Dblphhxgdgf}

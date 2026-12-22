@@ -1,0 +1,65 @@
+# ARCS 2026
+# source: https://easychair.org/smart-program/ARCS2026/ (read 2026-12-22): 44 papers that dblp lacks (data/sources/extra-arcs.tsv)
+# programme: https://easychair.org/smart-program/ARCS2026/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 44 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Welcome | André Brinkmann {André Brinkmann Dblpiexcfae}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}
+@session Keynote 1 | Mario Porrmann {Mario Porrmann Dblpdhxeggd}
+@keynote Ubitium: From RISC-V to AI Accelerators | Martin Vorbach {Martin Vorbach Dblpbbxgji}
+@session Keynote 2 | André Brinkmann {André Brinkmann Dblpiexcfae}
+@keynote Vector Evolution: With RISC-V from HPC to AI | Erich Focht {Erich Focht Dblpagxgdje}
+@session Closing | André Brinkmann {André Brinkmann Dblpiexcfae}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}; Mario Porrmann {Mario Porrmann Dblpdhxeggd}
+@session RISC-V and processor architectures | Christian Herglotz {Christian Herglotz Dblpbcaxhagg}
+Leszy: A Dynamically Reconfigurable Superscalar Out-of-Order RISC-V Processor | Marco Tassemeier {Marco Tassemeier Dblpdaexebbd}; Mario Porrmann {Mario Porrmann Dblpdhxeggd}; Julian Lohuis
+Prototyping RISC-V 48-bit Instructions for Improved Code Density | Andreas Hager-Clukas {Andreas Hager-Clukas Dblpdhixjifh}; Frans Skarman {Frans Skarman Dblpchgxdiih}; Stefan Wallentowitz {Stefan Wallentowitz Dblpdexbcfd}
+Benchmarking Highway C++ on RISC-V: Efficiency and Limitations of Portable SIMD Wrappers | Florian Bethge; Marco Vogel; Lena Oden {Lena Oden Dblpbdjxfabd}
+XVI-V: A Scalable and Programmable RISC-V based Multi-Cluster Accelerator for Embedded Systems | Chanon Khongprasongsiri {Chanon Khongprasongsiri Dblpdbhxggac}; Philippe Tanguy {Philippe Tanguy Dblpdhxcgaf}; Kevin Martin {Kevin Martin Dblpjcxgjhd}; Philippe Coussy {Philippe Coussy Dblpeixccjd}
+LIBERO: A Flexible, Lightweight GDB-based Visualization Tool for RISC-V Vector Extensions | Nima Baradaran Hassanzadeh; Jakob Schäffeler {Jakob Schäffeler Dblpdhjxcegc}; Kun Qin {Kun Qin Dblpjdxbgcd}; Carsten Trinitis {Carsten Trinitis Dblpefxbcec}; Martin Schulz {Martin Schulz Dblpahxgffj}
+@session Organic Computing: Foundations | Anthony Stein {Anthony Stein Dblpbegxficf}
+ORCA-Next: A Graph-Based Framework for Controlled Runtime Evolution in Organic Computing | Marco Hüller {Marco Hüller Dblpechxchih}; Roman Küble {Roman Küble Dblpebixhhad}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Evolving Observers for Agnostic Pattern Discovery in Spatiotemporal Fields | Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}
+Awareness Engine: A Cognitive Middleware for Explicit Self-Awareness between Agent and Environment | Zhixin Huang {Zhixin Huang Dblphbxbabhf}; Chandana Priya Nivarthi {Chandana Priya Nivarthi Dblpdbfxiieg}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}
+ADNA-based Organic Computing for Fail-Safe Systems Providing High Dependability: Formal Verification of ADNA Building Blocks | Timotheus Kisselbach; Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}; Thomas Zander {Thomas Zander Dblpcbxbgh}; Margareta Scheffer {Margareta Scheffer Dblpeebxjeha}; Melanie Feist {Melanie Feist Dblpdbjxjfeh}; Mathias Pacher {Mathias Pacher Dblphexfgdd}
+Trust as a First-Class Citizen: A Research Agenda for Trustworthy Organic Computing Systems | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Michael Brand {Michael Brand Dblpebxiiga}
+@session FPGA and custom hardware accelerators | Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}
+FLICS: FPGA-acceLerated Ingestion of documents into Columnar Storage | Tobias Hahn {Tobias Hahn Dblpdbxebjd}; Stefan Wildermann {Stefan Wildermann Dblpcexfecc}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+A Flexible Open-Source Framework for FPGA-based Network-Attached Accelerators using SpinalHDL | Niklas Schelten {Niklas Schelten Dblpchgxcdef}; Steffen Christgau {Steffen Christgau Dblpefxbabac}; Bettina Schnor {Bettina Schnor Dblpbfxecjf}; Anton Schulte {Anton Schulte Dblpchgxcchc}; Hannes Signer {Hannes Signer Dblpebexdgbg}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
+FPGA-Based Energy-Efficient Decision tree ensemble Accelerator | Unai Fernandez-Urroz; Libe Mori {Libe Mori Dblpdgfxfefh}; Unai Garciarena {Unai Garciarena Dblpbidxjcag}; Javier Navaridas {Javier Navaridas Dblpggxfgga}; Jose Antonio Pascual {Jose Antonio Pascual Dblphhxghgh}
+OpenEye: A scalable Open-Source Hardware Accelerator for DNNs | Denis Lebold {Denis Lebold Dblpddjxaieh}; Hendrik Wöhrle {Hendrik Wöhrle Dblpacxbaccf}
+Runtime-Adaptive Cross-Level Techniques for Efficient and Reliable Edge AI | Mahdi Taheri {Mahdi Taheri Dblpchexccea}; Samira Nazari {Samira Nazari Dblpbhixgeag}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}
+@session Networking, DPUs and interconnections | Qazi Arbab Ahmed {Qazi Arbab Ahmed Dblpcdixbiad}
+Bringing a L3 Load Balancer Closer to the Network; Experiments on the Nvidia Bluefield-3 SmartNIC | Max Schrötter {Max Schrötter Dblpcejxadjd}; Sten Heimbrodt {Sten Heimbrodt Dblpebixcfdf}; Bettina Schnor {Bettina Schnor Dblpbfxecjf}
+Adaptive Task Offloading to BlueField-2 DPU using INTadapt | Mohammad Abdullah Amjad; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+Speeding Up Berstein's Formulas for Permutation Networks | Mahnaz Namazi Rizi {Mahnaz Namazi Rizi Dblpdfbxgddd}; Lejla Batina {Lejla Batina Dblpghxbjdj}; Nele Mentens {Nele Mentens Dblpcdxdiha}
+Improving NoC traffic with online reconfiguration | Omar Alymlahi {Omar Alymlahi Dblpeeaxjged}; Marc Grau {Marc Grau Dblpdfjxjfbg}; Sergi Alcaide {Sergi Alcaide Dblpcacxjfbh}; Jaume Abella {Jaume Abella Dblpjhxffee}; José Martínez; José Flich {José Flich Dblpihxbbfi}; Carles Hernández {Carles Hernández Dblphhxhede}
+ScalNEXT: Exploring Smart Network Devices for High-Performance Computing | Mohammad Abdullah Amjad; Dennis-Florian Herr {Dennis-Florian Herr Dblpcdixgcgg}; Martin Kröning {Martin Kröning Dblpdfixecif}; Amir Raoofy {Amir Raoofy Dblpbijxbccj}; Ehab Saleh {Ehab Saleh Dblpdffxbaah}; Jan Sass {Jan Sass Dblpebixidge}; André Brinkmann {André Brinkmann Dblpiexcfae}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}; Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Martin Schulz {Martin Schulz Dblpahxgffj}; Carsten Trinitis {Carsten Trinitis Dblpefxbcec}; Josef Weidendorfer {Josef Weidendorfer Dblpbaxbbfc}
+@session PhD Forum | Marc Hesse {Marc Hesse Dblpbgjxghhd}; Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}
+A Modular Multi-Sensor Fusion Framework for Autonomous Maritime Navigation | Marek Hummel
+Real-Time System Awareness and Adaptation for Autonomous Systems | Tim Nolte {Tim Nolte Dblpecdxjiaa}
+A Comprehensive Study of Communication Bottlenecks and Transmission Strategies in 3D Network-on-Chips for heterogeneous Monolithic 3D SoCs | Max Tzschoppe {Max Tzschoppe Dblpdicxihjh}
+@session Research Group Forum | Marc Hesse {Marc Hesse Dblpbgjxghhd}; Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}
+Towards HW/AI Co-design of Resource-efficient Hardware Accelerators | Farjana Jalil {Farjana Jalil Dblpebbxffee}; Julien Leuering; Qazi Arbab Ahmed {Qazi Arbab Ahmed Dblpcdixbiad}; Wolfram Schenck {Wolfram Schenck Dblpdaxbjeh}; Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}
+@session Dependability in the Era of Hardware-Accelerated AI Systems | Stefan Lankes {Stefan Lankes Dblpfhxebgd}
+Error-Correction Encoding for Covert Channel in Bloom Filter | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Moshe Schwartz
+SPARQ: Spiking Early-Exit Neural Networks for Energy-Efficient Edge AI | Parth Patne {Parth Patne Dblpeagxibhe}; Mahdi Taheri {Mahdi Taheri Dblpchexccea}; Ali Mahani {Ali Mahani Dblpbbjxacfh}; Maksim Jenihhin {Maksim Jenihhin Dblpdixggii}; Reza Mahani {Reza Mahani Dblpedcxfeeg}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}
+Are DNA Molecules Fault-Tolerant? | Fevzi Belli {Fevzi Belli Dblphexedcb}
+@session Organic Computing: Learning and Planning | Stefan Wildermann {Stefan Wildermann Dblpcexfecc}
+From Global Objectives to Local Acceptance: Preference-Aware Centralized Planning in Organic Computing Systems | Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}; Jonas Lange {Jonas Lange Dblpdhcxdceh}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+MARLCoop: A Simulation Environment for Studying Emergent Cooperation in Multi-Agent Systems | Jonas Lange {Jonas Lange Dblpdhcxdceh}; Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}; Luna Kaendler {Luna Kaendler Dblpebixhdji}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Marten Ketelsen
+Modernising Reinforcement Learning–Based Navigation for Embodied Semantic Scene Graph Generation | Roman Küble {Roman Küble Dblpebixhhad}; Marco Hüller {Marco Hüller Dblpechxchih}; Mrunmai Phatak {Mrunmai Phatak Dblpebaxgbhj}; Rainer Lienhart {Rainer Lienhart Dblplxrainerlienhart}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+A Machine Learning-Centric Approach to Opportunistic Sensor Integration in Organic Computing Systems | Peer Kröger {Peer Kröger Dblpkxpeerkroger}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@session Organic Computing: Applications and Experiences | Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Self-Organized Charging Infrastructure for VICON-based Crazyflie Drone Swarms | Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Yannick Nozinsky; Vinzenz Malke {Vinzenz Malke Dblpeefxaaai}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+Uncertainty-Aware Transformer-Based Representation Learning for Vibration-Based Motor Speed Estimation | Tim Nolte {Tim Nolte Dblpecdxjiaa}; Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Michel Spils {Michel Spils Dblpdhcxbgfd}
+Online Team Formation in a Highly Flexible Multi-Robot Production Cell | Christian Lehner {Christian Lehner Dblpeagxgahf}; Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Hella Ponsar {Hella Ponsar Dblpcccxaeea}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+occuFormer: Probabilistic Occupancy Forecasting at Geographically Distributed Electric Vehicle Charging Sites | Mohammad Wazed Ali {Mohammad Wazed Ali Dblpddcxhheb}; Tom Köster; Shang Gao {Shang Gao Dblpcixedf}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+@session AI acceleration and neural networks | Mahdi Taheri {Mahdi Taheri Dblpchexccea}
+High Performance Implementation of Convolutional Neural Networks on Versal AI Engine with STANN-AIEML | Yu Li {Yu Li Dblpdexcjjhyej}; Mario Porrmann {Mario Porrmann Dblpdhxeggd}
+Automated Neural Network Partitioning Across Distributed Heterogeneous Edge Accelerators | Kevin Mika {Kevin Mika Dblpejxbjgd}; Jens Hagemeyer {Jens Hagemeyer Dblphfxgch}; Nils Kucza {Nils Kucza Dblpbggxdaeg}; Florian Porrmann {Florian Porrmann Dblpcfjxcbgd}
+BD-RVE: Block Dictionary Approach for ANN Acceleration Using RISC-V Extension | Ahmad Menbari {Ahmad Menbari Dblpdbjxffib}; Andreas Becher {Andreas Becher Dblpbfdxagfa}; Daniel Ziener {Daniel Ziener Dblpiixdaag}
+ConvLUT: LUT-based FPGA Accelerators for Convolutional Neural Networks | Atousa Jafari {Atousa Jafari Dblpciaxddja}; Gehad Dahami; Marco Platzner {Marco Platzner Dblpgixdhci}
+@session Data structures and software engineering | Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}
+HyperionR - Experiences transforming an optimized Trie index data structure from C to Rust | Johannes Ostermann; Frederic Schimmelpfennig {Frederic Schimmelpfennig Dblpdadxicje}; Markus Maesker; André Brinkmann {André Brinkmann Dblpiexcfae}; Reza Salkhordeh {Reza Salkhordeh Dblpbgaxhhca}
+CDH: Accelerating Topological Mode-Seeking via Parallel Cell-Based Density Hiking | Jan Schneegans {Jan Schneegans Dblpccfxfcgf}; Tobias Lepper; Franz Götz-Hahn {Franz Götz-Hahn Dblpbjjxahdb}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+16-Bit Posits as an Alternative to Single-Precision Floats in Embedded Radar FFTs | Thomas Schlögl {Thomas Schlögl Dblphcxfbie}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Rebooting Microreboot: Architectural Support for Safe, Parallel Recovery in Microservice Systems | Laurent Bindschaedler {Laurent Bindschaedler Dblpbbgxfaeg}
+Extending Contiki-NG with AntHocNet Routing for Mobile Scenarios | Thomas Böhme; Victor Gerling {Victor Gerling Dblpbjjxdjib}; Michael Seufert {Michael Seufert Dblpajxbahgd}; Jörg Hähner {Jörg Hähner Dblpejxefid}

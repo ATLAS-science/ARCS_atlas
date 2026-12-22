@@ -1,0 +1,27 @@
+# ARCS 2009
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@keynote Life on the Treadmill | Krisztián Flautner {Krisztián Flautner Dblpbgxbiei}
+@keynote Key Microarchitectural Innovations for Future Microprocessors | Antonio González {Antonio González Dblpgxantoniogonzalezb}
+@keynote The Challenges of Multicore: Information and Mis-Information | Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Extracting Coarse-Grained Pipelined Parallelism Out of Sequential Applications for Parallel Processor Arrays | Dimitris Syrivelis {Dimitris Syrivelis Dblpejxcgcb}; Spyros Lalis {Spyros Lalis Dblpjfxeiji}
+Parallelization Approaches for Hardware Accelerators - Loop Unrolling Versus Loop Partitioning | Frank Hannig {Frank Hannig Dblpjexbbed}; Hritam Dutta {Hritam Dutta Dblpeexdeei}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Evaluating Sampling Based Hotspot Detection | Qiang Wu {Qiang Wu Dblpihxcfdd}; Oskar Mencer {Oskar Mencer Dblpaixdcf}
+A Reconfigurable Bloom Filter Architecture for BLASTN | Yupeng Chen {Yupeng Chen Dblpdixbief}; Bertil Schmidt {Bertil Schmidt Dblpiaxbhdh}; Douglas L. Maskell {Douglas L. Maskell Dblpgdxgggd}
+SoCWire: A Robust and Fault Tolerant Network-on-Chip Approach for a Dynamic Reconfigurable System-on-Chip in FPGAs | Björn Osterloh {Björn Osterloh Dblpfgxdhbg}; Harald Michalik {Harald Michalik Dblpcixbaij}; Björn Fiethe {Björn Fiethe Dblphexdbj}
+A Light-Weight Approach to Dynamical Runtime Linking Supporting Heterogenous, Parallel, and Reconfigurable Architectures | Rainer Buchty {Rainer Buchty Dblpfbxgegd}; David Kramer {David Kramer Dblpfaxgbdf}; Mario Kicherer {Mario Kicherer Dblpgexgah}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+Ultra-Fast Downloading of Partial Bitstreams through Ethernet | Pierre Bomel {Pierre Bomel Dblpcjxbia}; Jérémie Crenne {Jérémie Crenne Dblpfaxhigd}; Linfeng Ye {Linfeng Ye Dblpjaxdjde}; Jean-Philippe Diguet {Jean-Philippe Diguet Dblpahxejd}; Guy Gogniat {Guy Gogniat Dblpjgxhacj}
+SCOPE - Sensor Mote Configuration and Operation Enhancement | Harun Özturgut {Harun Özturgut Dblpajxcbdc}; Christian Scholz {Christian Scholz Dblpejxcbej}; Thomas Wieland {Thomas Wieland Dblpbgxdcbj}; Christoph Niedermeier {Christoph Niedermeier Dblpfhxgeia}
+Generated Horizontal and Vertical Data Parallel GCA Machines for the N-Body Force Calculation | Johannes Jendrsczok {Johannes Jendrsczok Dblpibxcjef}; Rolf Hoffmann {Rolf Hoffmann Dblpfdxggg}; Thomas Lenck {Thomas Lenck Dblpiexfbeh}
+Hybrid Resource Discovery Mechanism in Ad Hoc Grid Using Structured Overlay | Tariq Abdullah {Tariq Abdullah Dblpefxfggc}; Luc Onana Alima {Luc Onana Alima Dblpgaxdahh}; Vassiliy Sokolov {Vassiliy Sokolov Dblpddxdifg}; David Calomme {David Calomme Dblpjhxfhig}; Koen Bertels {Koen Bertels Dblpiexcbji}
+Marketplace-Oriented Behavior in Semantic Multi-Criteria Decision Making Autonomous Systems | Ghadi Mahmoudi {Ghadi Mahmoudi Dblpjfxdgaj}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Self-organized Parallel Cooperation for Solving Optimization Problems | Sanaz Mostaghim {Sanaz Mostaghim Dblpjixghia}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+Improving Memory Subsystem Performance Using ViVA: Virtual Vector Architecture | Joseph Gebis {Joseph Gebis Dblpejxdjjd}; Leonid Oliker {Leonid Oliker Dblphexbiab}; John Shalf {John Shalf Dblpeaxcbjh}; Samuel Williams {Samuel Williams Dblpfhxec}; Katherine A. Yelick {Katherine A. Yelick Dblpyxkayelick}
+An Enhanced DMA Controller in SIMD Processors for Video Applications | Guillermo Payá-Vayá {Guillermo Payá-Vayá Dblpgexbfea}; Javier Martín-Langerwerf {Javier Martín-Langerwerf Dblpbcxedga}; Sören Moch {Sören Moch Dblpdaxbcgc}; Peter Pirsch {Peter Pirsch Dblppxpeterpirsch}
+Cache Controller Design on Ultra Low Leakage Embedded Processors | Lei Zhao {Lei Zhao Dblpihxhde}; Hui Xu {Hui Xu Dblpjaxdaff}; Naomi Seki {Naomi Seki Dblpafxcadg}; Yoshiki Saito {Yoshiki Saito Dblpfaxbffi}; Yohei Hasegawa {Yohei Hasegawa Dblpfaxfbjb}; Kimiyoshi Usami {Kimiyoshi Usami Dblpjgxehfe}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
+Autonomous DVFS on Supply Islands for Energy-Constrained NoC Communication | Liang Guang {Liang Guang Dblpbjxa}; Ethiopia Nigussie {Ethiopia Nigussie Dblpgaxgbd}; Lauri Koskinen {Lauri Koskinen Dblpcbxfgge}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+Energy Management System as an Embedded Service: Saving Energy Consumption of ICT | Francisco Maciá Pérez {Francisco Maciá Pérez Dblpdfxghig}; Diego Marcos-Jorquera {Diego Marcos-Jorquera Dblpbdxeich}; Virgilio Gilart-Iglesias {Virgilio Gilart-Iglesias Dblpgaxfbhc}
+A Garbage Collection Technique for Embedded Multithreaded Multicore Processors | Sascha Uhrig {Sascha Uhrig Dblpcaxfffd}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Empirical Performance Models for Java Workloads | Pradeep Rao {Pradeep Rao Dblpajxcidi}; Kazuaki J. Murakami {Kazuaki J. Murakami Dblphaxbggd}
+Performance Matching of Hardware Acceleration Engines for Heterogeneous MPSoC Using Modular Performance Analysis | Hritam Dutta {Hritam Dutta Dblpeexdeei}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Evaluating CMPs and Their Memory Architecture | Chris R. Jesshope {Chris R. Jesshope Dblpjixcaca}; Mike Lankamp {Mike Lankamp Dblphcxgach}; Li Zhang {Li Zhang Dblpijxfjjcyde}

@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Papers,,,,compspace2017.txt
+1,2017,paper,Radiation-induced SET on Flash-based FPGAs: Analysis and Filtering Methods,Luca Sterpone; Sarah Azimi,Papers,,compspace2017.txt
+1,2017,paper,The FLIPPER Fault Injection Platform: Experiences and Knowledge from a Ten-year Project,Monica Alderighi; Sergio D'Angelo; Fabio Casini; Gabriele Sorrenti; David Merodio Codinachs; Sara Davin,Papers,,compspace2017.txt
+1,2017,paper,Evaluation of MicroPython as Application Layer Programming Language on CubeSats,Sebastian Plamauer; Martin Langer,Papers,,compspace2017.txt
+1,2017,paper,Computer Architecture of the PPU for Integrated FEEP Propulsion System,Bernhard Seifert; Alexander Reissner; Thomas Hoerbe,Papers,,compspace2017.txt
+1,2017,paper,Hardening Approach for the Scheduler's Kernel Data Structures,Alejandro David Velasco; Bartolomeo Montrucchio; Maurizio Rebaudengo,Papers,,compspace2017.txt
+2,2018,session,Papers,,,,compspace2018.txt
+2,2018,paper,Verification of the C++-Operating System RODOS in Context of a Small-Satellite,Rainer Gerlich; Ralf Gerlich; Karsten Gordon; Merlin Barschke; Sergio Montenegro; Erik Dilger; Frank Flederer,Papers,,compspace2018.txt
+2,2018,paper,The Use of Different Architectures and Streak Observations Algorithms to Detect Space Debris,Gerard Vives Vallduriola; Diego Andrés Suárez Trujillo; Tim Helfers; Damien Daens; Arthur Scharf; Jens Utzmann; Jean-Noel Pittet; Alessandro Vananti,Papers,,compspace2018.txt
+2,2018,paper,Generating SEL and SEU with a class 1 laser setup – extensions and further investigations relating applicability,Hannes Zöllner; Thomas Brömel; Burkart Voß,Papers,,compspace2018.txt
+2,2018,paper,"COMET: a Configuration Memory Tool to Analyze, Visualize and Manipulate FPGAs Bitstream",Ludovica Bozzoli; Luca Sterpone,Papers,,compspace2018.txt
+2,2018,paper,The Flying Laptop Satellite as a Low-Threshold Testbed for Computing in Orbit,Phillip Hagel; Jonas Burgdorf; Sebastian Wenzel,Papers,,compspace2018.txt
+3,2020,session,Papers,,,,compspace2020.txt
+3,2020,paper,On the Evaluation of SEU Effects on AXI Interconnect Within AP-SoCs,Corrado De Sio; Sarah Azimi; Luca Sterpone,Papers,,compspace2020.txt
+3,2020,paper,Satellite Onboard Data Reduction Using a Risc-V Core Inside an RTG4-Based Data Processing Pipeline,Gasper Skvarc Bozic; Thomas Unterlinner; Tanja Eraerds; Sabine Ott; Markus P. Plattner,Papers,,compspace2020.txt

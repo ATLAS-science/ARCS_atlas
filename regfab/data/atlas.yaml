@@ -1,0 +1,23 @@
+# Settings of the Regular Fabrics Workshop atlas. It has no repository of its own: it lives in the folder regfab/ of the ARCS atlas,
+# and its page is docs/regfab/ (build: ATLAS_SUB=regfab).
+id: regfab
+short: "Regular Fabrics Workshop"
+name: "Workshop on Regular Circuits and Layouts"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/regfab/
+intro: >-
+  Every circle is a person who took part in Regular Fabrics Workshop, the Workshop on Regular Circuits and Layouts:
+  a workshop on building chips from regular, repeating patterns, which are easier to make well. Several papers come from the European project SYNAPTIC. The exact name of the workshop is not found yet, so the name here describes its papers.
+  It met with ARCS 2011.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the exact name and the organizers.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

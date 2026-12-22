@@ -1,0 +1,8 @@
+# VERFE 2014 (10th VERFE), held with ARCS 2014
+# source: https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding; https://dblp.org/rec/conf/arcs/MunchPH14; https://dblp.org/rec/conf/arcs/DerinF14; https://dblp.org/rec/conf/arcs/LimJSY14; https://dblp.org/rec/conf/arcs/MatsukawaNKSSOKYY14 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Temporal Separation for Hardware-Based I/O Virtualization for Mixed-Criticality Embedded Real-Time Systems Using PCIe SR-IOV | Daniel Münch {Daniel Münch Dblpbeaxdahc}; Michael Paulitsch {Michael Paulitsch Dblphjxddif}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Towards a Reliability-aware Design Flow for Kahn Process Networks on NoC-based Multiprocessors | Onur Derin {Onur Derin Dblpdaxhafd}; Leandro Fiorin {Leandro Fiorin Dblpigxedbj}
+Unstructured Membership Management for Byzantine Fault Tolerance in Clouds | JongBeom Lim {JongBeom Lim Dblpdfxjfdb}; Daeyong Jung {Daeyong Jung Dblpedxiaha}; Taeweon Suh {Taeweon Suh Dblpgdxghh}; Heon-Chang Yu {Heon-Chang Yu Dblpiaxcgjg}
+A Low-Latency DMR Architecture with Efficient Recovering Scheme Exploiting Simultaneously Copiable SRAM | Go Matsukawa {Go Matsukawa Dblpbedxeigi}; Yohei Nakata {Yohei Nakata Dblpchxidge}; Yuta Kimi {Yuta Kimi Dblpbedxeidc}; Yasuo Sugure {Yasuo Sugure Dblpchxchhd}; Masafumi Shimozawa {Masafumi Shimozawa Dblpbedxeihb}; Shigeru Oho {Shigeru Oho Dblpgcxdgac}; Hiroshi Kawaguchi {Hiroshi Kawaguchi Dblpaaxjef}; Masahiko Yoshimoto {Masahiko Yoshimoto Dblpccxcifg}

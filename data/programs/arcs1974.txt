@@ -1,0 +1,26 @@
+# ARCS 1974
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Perspectives on Computers: What they are and what they do (invited) | Robert R. Johnson {Robert R. Johnson Dblpiexdjii}
+Konzepte der Mikroprogrammierung | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}
+Parallelverarbeitung und modularer Systemaufbau | Viktor Kudielka {Viktor Kudielka Dblpcexdgh}
+Ein Multi- Mini- Prozessor- Konzept mit Hardware- Multitasking | E.-L. Bohnen {E.-L. Bohnen Dblpbcxgjhj}
+Vorschläge für die Organisation einer flexiblen Multiprozessoranlage | Heinz Schecher {Heinz Schecher Dblpbexbjbc}
+Ein Rechnerkonzept mit assoziativem Arbeitsspeicher - Prinzip und Organisation | Hans-Otto Leilich {Hans-Otto Leilich Dblpgixhadf}; Ingo H. Karlowsky {Ingo H. Karlowsky Dblpbbxfiic}; W. Lawrenz {W. Lawrenz Dblpibxdiab}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Ein Rechnerkonzept mit assoziativem Arbeitsspeicher - Speicher- und Namensverwaltung | Ingo H. Karlowsky {Ingo H. Karlowsky Dblpbbxfiic}
+Ein Rechnerkonzept mit assoziativem Arbeitsspeicher - Programmorganisation | W. Lawrenz {W. Lawrenz Dblpibxdiab}
+Higher Level System Interfaces (Invited) | J. K. Iliffe {J. K. Iliffe Dblpijxbdjc}
+Der Einfluss; eines Pufferspeichers auf die Operationsgeschwindigkeit kommerzieller Datenverarbeitungsanlagen | Wolfgang Feißel {Wolfgang Feißel Dblpfixdhjh}
+Leistungsvergleich von zwei Organisationsmethoden für Multi-Befehlsstrom-Prozessoren | G. Regenspurg {G. Regenspurg Dblphixeggj}; Joachim Swoboda {Joachim Swoboda Dblpcjxcffe}; W. Theissen {W. Theissen Dblpadxdeja}
+Steuerung von Ein/Ausgabeschnittstellen in Zusammenarbeit mit mikroprogrammierten Ein/Ausgabeprozessoren | Veit Rensch {Veit Rensch Dblpffxbaih}
+Ein Ansatz zur Standardisierung von Betriebssoftware | Jürgen Nehmer {Jürgen Nehmer Dblpnxjurgennehmer}
+The Power and Efficiency of a Computer System ( invited ) | Leo Hellerman {Leo Hellerman Dblpebxgaje}
+Leistungsmessung bei Realzeitsystemen | A. Ege {A. Ege Dblpjjxcjbf}
+Beschreibung eines synthetischen Jobmix für verschiedene Benmark- Test | H. Schreiber {H. Schreiber Dblphhxefif}; B. Thomas {B. Thomas Dblpajxbeie}; F. Wolf {F. Wolf Dblpabxbiaf}
+Durchführung und Auswertung von CPU- orientierten Bench- marktest | Wolf-Dieter Mell {Wolf-Dieter Mell Dblpbcxdjge}; Peter Sandner {Peter Sandner Dblpbhxfggj}
+Analytic Models for Computer System Performance Analysis (invited) | Richard R. Muntz {Richard R. Muntz Dblpmxrichardrmuntz}
+Analyse von Betriebssystem- Modellen für Rechnersysteme mit Multiprogramming and Paging | Ulrich Herzog {Ulrich Herzog Dblpdaxbbjg}; W. Krämer {W. Krämer Dblpihxgjaj}; Paul Julius Kühn {Paul Julius Kühn Dblpajxffdh}; M. Wizgall {M. Wizgall Dblpagxdbcb}
+Eine Methode zur Untersuchung von Programmen bezüglich eines Betriebssystems mit virtuellem Speicher - Anwendung zur Vorhersage des Programmverhaltens | P. Wolf {P. Wolf Dblpefxdceh}
+Simulation und Rechnung bei der Durchsatzoptimierung für gemessene, technisch-wissenschaftliche Aufgabenprofile | Bernhard Walke {Bernhard Walke Dblpwxbernhardwalke}
+Ein mathematisches Modell zur Bestimmung der Ausnutzung und des Durchsatzes eines Betriebsmittelvergabesystems | Günther Zeisel {Günther Zeisel Dblphjxbdfa}
+Optimalitätsbedingungen für Strategien der Betriebsmittelzuteilung - Eine Beweismethode | Hans-Jürgen Küspert {Hans-Jürgen Küspert Dblpifxecia}

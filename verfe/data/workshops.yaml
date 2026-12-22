@@ -1,0 +1,28 @@
+# All VERFE workshops. host = the bigger conference it was held together with: arcs = ARCS (International Conference on Architecture of Computing Systems).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 1999, dates: "October 4-7, 1999", place: "Jena, Germany", web: "https://www.pik-potsdam.de/~petri/papers.html", program: "verfe1999.txt", checked: true, host: arcs}   #  VERFE
+- {n: 2, year: 2004, dates: "March 23-26, 2004", place: "Augsburg, Germany", web: "https://dl.gi.de/handle/20.500.12116/29355", program: "verfe2004.txt", checked: true, host: arcs}   #  VERFE
+- {n: 3, year: 2006, dates: "March 13-16, 2006", place: "Frankfurt/Main, Germany", web: "https://dblp.org/db/conf/arcs/arcs2006w.html", program: "verfe2006.txt", checked: true, host: arcs}   #  VERFE
+- {n: 4, year: 2011, dates: "February 22-25, 2011", place: "Como, Italy", web: "http://www.vde-verlag.de/buecher/563333/arcs-2011.html", program: "verfe2011.txt", checked: true, host: arcs}   # 7th VERFE
+- {n: 5, year: 2012, dates: "February 28 - March 2, 2012", place: "Munich, Germany", web: "https://dblp.org/db/conf/arcs/arcs2012w.html", program: "verfe2012.txt", checked: true, host: arcs}   # 8th VERFE
+- {n: 6, year: 2013, dates: "February 19-22, 2013", place: "Prague, Czech Republic", web: "http://www.vde-verlag.de/buecher/563492/arcs-2013.html", program: "verfe2013.txt", checked: true, host: arcs}   # 9th VERFE
+- {n: 7, year: 2014, dates: "February 25-28, 2014", place: "Lübeck, Germany", web: "https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding", program: "verfe2014.txt", checked: true, host: arcs}   # 10th VERFE
+- {n: 8, year: 2015, dates: "March 24-27, 2015", place: "Porto, Portugal", web: "https://www.vde-verlag.de/proceedings-de/563657016.html", program: "verfe2015.txt", checked: true, host: arcs}   # 11th VERFE
+- {n: 9, year: 2016, dates: "April 4-7, 2016", place: "Nuremberg, Germany", web: "https://www.vde-verlag.de/proceedings-de/564157020.html", program: "verfe2016.txt", checked: true, host: arcs}   # 12th VERFE
+- {n: 10, year: 2018, dates: "April 9-12, 2018", place: "Braunschweig, Germany", web: "https://www.vde-verlag.de/books/454559/arcs-2018.html", program: "verfe2018.txt", checked: true, host: arcs}   # 14th VERFE
+- {n: 11, year: 2019, dates: "May 20-23, 2019", place: "Copenhagen, Denmark", web: "https://www.vde-verlag.de/books/564957/arcs-2019.html", program: "verfe2019.txt", checked: true, host: arcs}   # 15th VERFE
+- {n: 12, year: 2021, dates: "June 7-8, 2021", place: "online", web: "https://doi.org/10.1007/978-3-030-81682-7", program: "verfe2021.txt", checked: true, host: arcs}   # 16th VERFE
+- {n: 13, year: 2023, dates: "June 13-15, 2023", place: "Athens, Greece", web: "https://doi.org/10.1007/978-3-031-42785-5", program: "verfe2023.txt", checked: true, host: arcs}   #  VERFE
+- {n: 14, year: 2024, dates: "May 14-16, 2024", place: "Potsdam, Germany", web: "https://doi.org/10.1007/978-3-031-66146-4", program: "verfe2024.txt", checked: true, host: arcs}   #  VERFE

@@ -1,0 +1,52 @@
+# One row per programme item of FORMUS3IC. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	talk	Organizing committee	Dietmar Fey [organizer]#09/4727;Jürgen Mottok [organizer]#16/6896	https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	session	Papers		https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	paper	Fault-tolerant FCC Architecture for future UAV systems based on COTS SoC	Sebastian Hiergeist#217/6982;Florian Holzapfel#80/8180	https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	paper	Distributed Multi-Core Development in the Automotive Domain – A Practical Comparison of ASAM MDX vs. AUTOSAR vs. AMALTHEA	Andreas Sailer#153/1214;Stefan Schmidhuber#151/4512;Maximilian Hempe#;Michael Deubzer#151/4504;Jürgen Mottok#16/6896	https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	paper	How to Speed up Embedded Multi-core Systems Using Locality Conscious Array Distribution for Loop Parallelization	Niklas Hehenkamp#221/5918;Remko van Wagensveld#221/5933;Dominik Schönwetter#;Christian Facchi#09/6858;Ulrich Margull#13/5874;Dietmar Fey#09/4727;Ralph Mader#129/7575	https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	paper	Certification of Microcontroller based Safety-Critical Avionics	Andreas Schwierz#120/5233;Florian Holzapfel#80/8180	https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	paper	I/O Subsystem Interference and Possible Mitigation or Avoidance	Georg Seifert#206/1176	https://www.vde-verlag.de/proceedings-de/564157001.html
+2016	paper	Models for Dependable Heterogeneous Multi- and Many-Core System Software Design Revisited	Tobias Wägemann#169/9628;Tobias Langer#271/6113;Jürgen Mottok#16/6896;Lukas Osinski#240/7791;Friedhelm Stappert#10/5708;Ramin Tavakoli Kolagari#61/4413	https://www.vde-verlag.de/proceedings-de/564157001.html
+2017	session	Organizers		https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	talk	Organizing committee	Dietmar Fey [organizer]#09/4727;Jürgen Mottok [organizer]#16/6896	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	session	Papers		https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	Evaluation of a Processor Simulator Exemplified by a Radar Processing Algorithm	Sebastian Rachuj#217/2626;Christian Hartmann#42/5042-3;Dietmar Fey#09/4727	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	Massive Parallelization of Real-World Automotive Real-Time Software by GPGPU	Christoph Hartmann#79/5126;Ulrich Margull#13/5874;Ralph Mader#129/7575;Lothar Michel#;Christos Ebert#	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	A Survey of Parallel Hard-Real Time Scheduling on Task Models and Scheduling Approaches	Tobias Langer#271/6113;Lukas Osinski#240/7791;Jürgen Mottok#16/6896	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	A survey of fault tolerance approaches on different architecture levels	Lukas Osinski#240/7791;Tobias Langer#271/6113;Jürgen Mottok#16/6896	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	Performance and Freedom From Interference - a contradiction in embedded automotive multi-core applications?	Andre Goebel#;Ralph Mader#129/7575;Ovidiu Tripon#	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	A Methodology to Estimate the Energy Consumption and Processing Time for Image Processing Algorithms in Advanced Driver Assistance Systems	Christian Hartmann#42/5042-3;Christian Widerspick#;Dietmar Fey#09/4727	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	Estimation of Time Behavior of Selected Autonomous Driving Algorithms using GPGPU-Sim	Christian Widerspick#;Christian Hartmann#42/5042-3;Dietmar Fey#09/4727	https://www.vde-verlag.de/proceedings-de/564395014.html
+2018	session	Organizers		https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	talk	Organizing committee	Dietmar Fey [organizer]#09/4727;Jürgen Mottok [organizer]#16/6896	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	session	Papers		https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Reverse Engineering the Timing Parameters of the I/O-System in Microcontrollers	Georg Seifert#206/1176;Sebastian Hiergeist#217/6982	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Work-in-Progress: Real-Time Scheduling of Parallel Applications with Gang Scheduling	Tobias Langer#271/6113;Lukas Osinski#240/7791;Michael Schmid#118/7644-2;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Parallel Active Object Pattern	Michael Schmid#118/7644-2;Tobias Langer#271/6113;Lukas Osinski#240/7791;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	PyFI - Fault Injection Platform for Real Hardware	Lukas Osinski#240/7791;Tobias Langer#271/6113;Michael Schmid#118/7644-2;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Latency Measurements for an Emulation Platform on Autonomous Driving Platform NVIDIA Drive PX2	Christian Widerspick#;Wolfgang Bauer#06/3235;Dietmar Fey#09/4727	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2019	session	Organizers		https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	talk	Organizing committee	Dietmar Fey [organizer]#09/4727;Jürgen Mottok [organizer]#16/6896	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	session	Papers		https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Semantic Synergy Exploration in Interface Description Models of Heterogeneous Vehicle Frameworks: Towards Automotive Meta Interface Description Model	Sangita De#242/4077;Michael Niklas#242/4209;Jürgen Mottok#16/6896;Premek Brada#22/6314	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Measuring Safety Critical Latency Sources using Linux Kernel eBPF Tracing	Ludwig Thomeczek#235/1580;Andreas Attenberger#75/10830;Johannes Kolb#162/8565;Václav Matoušek#27/6642;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	On Solving Task Allocation and Schedule Generation for Time-Triggered LET Systems using Constraint Programming	Erjola Lalo#253/7889;Raphael Weber#52/121;Andreas Sailer#153/1214;Jürgen Mottok#16/6896;Christian Siemers#15/3117	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Identification of WCET Analysis Parameters for Asynchronous I/O Processing in MCUs	Georg Seifert#206/1176;Andreas Schwierz#120/5233	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Utilizing PYNQ for Accelerating Image Processing Functions in ADAS Applications	Konrad Häublein#159/1716;Wolfgang Brückner#186/9957;Steffen Vaas#175/4629;Sebastian Rachuj#217/2626;Marc Reichenbach#49/7217;Dietmar Fey#09/4727	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Work in Progress: Security Analysis for Safety-critical Systems: Smart Grid and IoT	Katrin Neubauer#80/8892;Sebastian Fischer#74/3745-2;Rudolf Hackenberg#250/1478	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Towards Key Management Challenges in the Smart Grid	Sebastian Renner#270/3268;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Parallel Programming in Real-Time Systems	Michael Schmid#118/7644-2;Florian Fritz#182/0246;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Control Flow Errors: A Discussion of Different Injection Strategies	Lukas Osinski#240/7791;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Evaluating HSA-Compatible Heterogeneous Systems for ADAS Applications	Wolfgang Bauer#06/3235;Philipp Holzinger#187/8973;Sebastian Rachuj#217/2626;Konrad Häublein#159/1716;Marc Reichenbach#49/7217;Dietmar Fey#09/4727	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Synchronization Techniques for Parallel Redundant Execution of Applications	Christian Nagengast#;Lukas Osinski#240/7791;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Software-Based Triple Modular Redundancy with Fault-Tolerant Replicated Voters	Kerstin Weiherer#;Lukas Osinski#240/7791;Jürgen Mottok#16/6896	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	A Measure of Confidence of Artificial Neural Network Classifiers	Andreas Gschossmann#;Simon Jobst#262/8746;Jürgen Mottok#16/6896;Rudolf Bierl#262/9105	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2020	session	Organizers		https://doi.org/10.1007/978-3-030-52794-5
+2020	talk	Organizing committee	Dietmar Fey [organizer]#09/4727;Jürgen Mottok [organizer]#16/6896	https://doi.org/10.1007/978-3-030-52794-5
+2020	session	Papers		https://doi.org/10.1007/978-3-030-52794-5
+2020	paper	Scalable, Decentralized Battery Management System Based on Self-organizing Nodes	Andrea Reindl#270/3482;Hans Meier#173/6417;Michael Niemetz#56/7357	https://dblp.org/rec/conf/arcs/ReindlMN20
+2020	paper	Security Improvements by Separating the Cryptographic Protocol from the Network Stack onto a Multi-MCU Architecture	Tobias Frauenschläger#270/3618;Sebastian Renner#270/3268;Jürgen Mottok#16/6896	https://dblp.org/rec/conf/arcs/FrauenschlagerR20
+2020	paper	Equally Distributed Bus-Communication Access Rights for Inter MCU Communication Using Multimaster SPI	Manuel Dentgen#270/3700;Sebastian Renner#270/3268;Jürgen Mottok#16/6896	https://dblp.org/rec/conf/arcs/DentgenRM20
+2020	paper	Accelerating Real-Time Applications with Predictable Work-Stealing	Florian Fritz#182/0246;Michael Schmid#118/7644-2;Jürgen Mottok#16/6896	https://dblp.org/rec/conf/arcs/FritzSM20

@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:andre-inacio-reis-dblpcjxbbjh, dblp: "29/1197"}
+  - {id: name:anna-bernasconi-dblpcfxjcj, dblp: "25/929"}
+  - {id: name:antonio-rubio-dblpffxghgh, dblp: "55/6767"}
+  - {id: name:arnaud-grasset-dblpiexgajc, dblp: "84/6092"}
+  - {id: name:christian-pilato-dblpcixcdaf, dblp: "28/2305"}
+  - {id: name:christophe-clienti-dblpghxfbea, dblp: "67/5140"}
+  - {id: name:davide-pandini-dblphaxbdg, dblp: "70/136"}
+  - {id: name:fabrizio-ferrandi-dblpjdxghad, dblp: "93/6703"}
+  - {id: name:felipe-s-marranghello-dblpehxbafae, dblp: "47/10504"}
+  - {id: name:francesc-moll-dblpchxfieg, dblp: "27/5846"}
+  - {id: name:giuseppe-desoli-dblpdexgcjb, dblp: "34/6291"}
+  - {id: name:guilherme-schlinker-dblpbcjxhcga, dblp: "129/7260"}
+  - {id: name:martin-elhoj-dblpbcjxhfhe, dblp: "129/7574"}
+  - {id: name:miguel-miranda-dblpjjxhgeg, dblp: "99/7646"}
+  - {id: name:nigel-woolaway-dblpbcjxhehi, dblp: "129/7478"}
+  - {id: name:paul-zuber-dblpaexgdee, dblp: "04/6344"}
+  - {id: name:petr-dobrovolny-dblpgexcceg, dblp: "64/2246"}
+  - {id: name:philippe-bonnot-dblpiixcaff, dblp: "88/2055"}
+  - {id: name:renato-p-ribas-dblphfxejbg, dblp: "75/4916"}
+  - {id: name:sergio-gomez-dblphfxgdic, dblp: "75/6382"}
+  - {id: name:thiago-figueiro-dblphgxjgbb, dblp: "76/9611"}
+  - {id: name:valentina-ciriani-dblpcxvalentinaciriani, dblp: "c/ValentinaCiriani"}
+  - {id: name:vinicius-dal-bem-dblpjjxicha, dblp: "99/8270"}

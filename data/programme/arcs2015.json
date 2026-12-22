@@ -1,0 +1,140 @@
+{
+ "year": 2015,
+ "source": "https://find.library.upatras.gr/Record/978-3-319-16086-3/Description",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Hardware",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel-Operation-Oriented Optically Reconfigurable Gate Array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SgInt: Safeguarding Interrupts for Hardware-Based I/O Virtualization for Mixed-Criticality Embedded Real-Time Systems Using Non Transparent Bridges",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Design",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploiting Outer Loops Vectorization in High Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Processing-in-Memory: Exploring the Design Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache- and Communication-aware Application Mapping for Shared-cache Multicore Processors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallelizing Convolutional Neural Networks on Intel $$^{\\textregistered }$$ Many Integrated Core Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mobile Ecosystem Driven Dynamic Pipeline Adaptation for Low Power",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FTRFS: A Fault-Tolerant Radiation-Robust Filesystem for Space Use",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CPS-Xen: A Virtual Execution Environment for Cyber-Physical Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Trust and Privacy",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trustworthy Self-optimization in Organic Computing Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Reliability and Endurance Using End-to-End Trust in Distributed Low-Power Sensor Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anonymous-CPABE: Privacy Preserved Content Disclosure for Data Sharing in Cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Real-Time Issues",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Synthesizable Temperature Sensor on FPGA Using DSP-Slices for Reduced Calibration Overhead and Improved Stability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtualized Communication Controllers in Safety-Related Automotive Embedded Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Interface with Task Spawning Support for NoC-Based DSM Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Papers Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Utility-Based Scheduling of (m, k) -Firm Real-Time Task Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MESI-Based Cache Coherence for Hard Real-Time Multicore Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Allocation of Parallel Real-Time Tasks in Distributed Multi-core Architectures Supported by an FTT-SE Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speeding up Static Probabilistic Timing Analysis",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

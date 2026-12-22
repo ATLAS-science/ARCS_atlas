@@ -1,0 +1,24 @@
+# ARCS 2008
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@keynote Grand Challenges of Computer Engineering | Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+@keynote The Impact of Operating Systems on Modern CPU Designs (and Vice Versa) | Chris Schläger {Chris Schläger Dblpcgxfjdc}
+System Level Simulation of Autonomic SoCs with TAPES | Andreas Lankes {Andreas Lankes Dblpjhxdfia}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Johannes Zeppenfeld {Johannes Zeppenfeld Dblpjcxchi}
+Topology-Aware Replica Placement in Fault-Tolerant Embedded Networks | Thilo Streichert {Thilo Streichert Dblpdgxfig}; Michael Glaß {Michael Glaß Dblpfhxgcah}; Rolf Wanka {Rolf Wanka Dblpwxrolfwanka}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Design of Gate Array Circuits Using Evolutionary Algorithms | Peter Bungert {Peter Bungert Dblpfjxffjc}; Sanaz Mostaghim {Sanaz Mostaghim Dblpjixghia}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}; Jürgen Branke {Jürgen Branke Dblphfxdbhb}
+Direct Backtracking: An Advanced Adaptation Algorithm for Pervasive Applications | Stephan Schuhmann {Stephan Schuhmann Dblpjaxbcbd}; Klaus Herrmann {Klaus Herrmann Dblpdexfiyb}; Kurt Rothermel {Kurt Rothermel Dblprxkurtrothermel}
+Intelligent Vehicle Handling: Steering and Body Postures While Cornering | Andreas Riener {Andreas Riener Dblpefxchcg}; Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}; Michael Matscheko {Michael Matscheko Dblpdixfbb}
+A Hardware Packet Re-Sequencer Unit for Network Processors | Michael Meitinger {Michael Meitinger Dblphcxdccc}; Rainer Ohlendorf {Rainer Ohlendorf Dblpchxfajc}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Self-aware Memory: Managing Distributed Memory in an Autonomous Multi-master Environment | Rainer Buchty {Rainer Buchty Dblpfbxgegd}; Oliver Mattes {Oliver Mattes Dblpdaxggge}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+Dynamic Reconfiguration of FlexRay Schedules for Response Time Reduction in Asynchronous Fault-Tolerant Networks | Robert Brendle {Robert Brendle Dblpcixgf}; Thilo Streichert {Thilo Streichert Dblpdgxfig}; Dirk Koch {Dirk Koch Dblpgaxfjjd}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Synthesis of Multi-dimensional High-Speed FIFOs for Out-of-Order Communication | Joachim Keinert {Joachim Keinert Dblpgfxdebj}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+A Novel Routing Architecture for Field-Programmable Gate-Arrays | Alexander Danilin {Alexander Danilin Dblpabxehih}; Martijn T. Bennebroek {Martijn T. Bennebroek Dblpjbxgjgj}; Sergei Sawitzki {Sergei Sawitzki Dblphixche}
+A Predictable Simultaneous Multithreading Scheme for Hard Real-Time | Jonathan Barre {Jonathan Barre Dblphfxbfhg}; Christine Rochange {Christine Rochange Dblpfcxcfjh}; Pascal Sainrat {Pascal Sainrat Dblpaixbccb}
+Soft Real-Time Scheduling on SMT Processors with Explicit Resource Allocation | Carlos Boneti {Carlos Boneti Dblpigxbga}; Francisco J. Cazorla {Francisco J. Cazorla Dblpfcxbgcj}; Roberto Gioiosa {Roberto Gioiosa Dblpdjxccid}; Mateo Valero {Mateo Valero Dblpvxmateovalero}
+A Hardware/Software Codesign of a Co-processor for Real-Time Hyperelliptic Curve Cryptography on a Spartan3 FPGA | Alexander Klimm {Alexander Klimm Dblpibxggec}; Oliver Sander {Oliver Sander Dblpajxcjjc}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Sylvain Subileau {Sylvain Subileau Dblpdbxeibf}
+A Reference Architecture for Self-organizing Service-Oriented Computing | Lei Liu {Lei Liu Dblpcbxchbfyca}; Stefan Thanheiser {Stefan Thanheiser Dblpggxffce}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+Towards Self-organising Smart Camera Systems | Martin Hoffmann {Martin Hoffmann Dblpjjxehgayc}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Using Organic Computing to Control Bunching Effects | Oliver Ribock {Oliver Ribock Dblpfhxgceg}; Urban Richter {Urban Richter Dblpebxbffi}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+A Generic Network Interface Architecture for a Networked Processor Array (NePA) | Seung Eun Lee {Seung Eun Lee Dblpccxeiegyb}; Jun Ho Bahn {Jun Ho Bahn Dblpefxebgj}; Yoon Seok Yang {Yoon Seok Yang Dblpeexeief}; Nader Bagherzadeh {Nader Bagherzadeh Dblpchxgjbj}
+Constructing Optimal XOR-Functions to Minimize Cache Conflict Misses | Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+Potentials of Branch Predictors: From Entropy Viewpoints | Takashi Yokota {Takashi Yokota Dblpjdxcchc}; Kanemitsu Ootsu {Kanemitsu Ootsu Dblpjixbgjd}; Takanobu Baba {Takanobu Baba Dblphhxdcga}

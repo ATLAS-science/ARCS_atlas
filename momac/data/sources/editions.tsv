@@ -1,0 +1,5 @@
+# One row per edition of MOMAC. Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2014	1	arcs	February 25-28, 2014	Lübeck, Germany	https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+2	2015	2	arcs	March 24-27, 2015	Porto, Portugal	https://www.vde-verlag.de/proceedings-de/563657005.html
+3	2016	3	arcs	April 4-7, 2016	Nuremberg, Germany	https://www.vde-verlag.de/proceedings-de/564157007.html

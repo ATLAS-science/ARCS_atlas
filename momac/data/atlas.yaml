@@ -1,0 +1,23 @@
+# Settings of the MOMAC atlas. It has no repository of its own: it lives in the folder momac/ of the ARCS atlas,
+# and its page is docs/momac/ (build: ATLAS_SUB=momac).
+id: momac
+short: "MOMAC"
+name: "Workshop on Multi-Objective Many-Core Design"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/momac/
+intro: >-
+  Every circle is a person who took part in MOMAC, the Workshop on Multi-Objective Many-Core Design:
+  a workshop on chips with very many processors, and on designing them for several goals at once: speed, energy, reliability.
+  It met with ARCS in 2014, 2015 and 2016.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/) and the lists of the publisher (VDE Verlag) and the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

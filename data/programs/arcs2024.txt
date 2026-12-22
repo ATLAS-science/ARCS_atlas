@@ -1,0 +1,38 @@
+# ARCS 2024
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# shown in the atlas of the workshop VERFE: Software-Based Erasure-Tolerant Coding with Buffering and Compression
+# shown in the atlas of the workshop VERFE: Determination of Optimal H-Matrices for 2-Bit Error Correcting Codes
+# programme: https://easychair.org/smart-program/ARCS2024/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 21 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | Dietmar Fey {Dietmar Fey Dblpajxehch}
+@keynote Strategies towards Green HPC – Environmental Analysis and Applied Ecodesign | Lutz Stobbe {Lutz Stobbe Dblpcbcxjcjh}
+@session Keynote 2 | Benno Stabernack {Benno Stabernack Dblpchxchhg}
+@keynote Co-Designing Processor Arrays and their Compiler – "The whole is greater than the sum of the parts" | Frank Hannig {Frank Hannig Dblpjexbbed}
+@session Progress in Neural Networks | Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}
+nAIxt: A Light-Weight Processor Architecture for Efficient Computation of Neuron Models | Kevin Kauth {Kevin Kauth Dblpciexggee}; Christian Lanius {Christian Lanius Dblpceaxdebj}; Tobias Gemmeke {Tobias Gemmeke Dblpfcxbacb}
+An Approach Towards Distributed DNN Training on FPGA Clusters | Philipp Kreowsky {Philipp Kreowsky Dblpchjxjifh}; Justin Knapheide {Justin Knapheide Dblpchgxdije}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
+The Power of Training: How Different Neural Network Setups Influence the Energy Demand | Daniel Geißler {Daniel Geißler Dblpbihxeddc}; Bo Zhou {Bo Zhou Dblpgfxdgciyf}; Mengxi Liu {Mengxi Liu Dblpbejxdbhhye}; Sungho Suh {Sungho Suh Dblpeixbaceh}; Paul Lukowicz {Paul Lukowicz Dblplxpaullukowicz}
+@session Organic Computing I | 
+An Efficient Multi Quantile Regression Network with Ad Hoc Prevention of Quantile Crossing | Jens Decke {Jens Decke Dblpddfxigje}; Arne Jenß {Arne Jenß Dblpdhjxejfc}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}
+Modifiable Artificial DNA - Change Your System's ADNA at Any Time | Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+From Structured to Unstructured: A Comparative Analysis of Computer Vision and Graph Models in Solving Mesh-Based PDEs | Jens Decke {Jens Decke Dblpddfxigje}; Olaf Wünsch {Olaf Wünsch Dblpdegxebed}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}
+@session Organic Computing II | 
+Enhancing Maritime Behaviour Analysis Through Novel Feature Engineering and Digital Shadow Modelling: A Case Study in the Kiel Fjord | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Shang Gao {Shang Gao Dblpcixedf}; Lukas Haschke {Lukas Haschke Dblpchcxeddd}; Dirk Nowotka {Dirk Nowotka Dblpjbxcejf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Synthesizing Training Data for Intelligent Weed Control Systems Using Generative AI | Sourav Modak {Sourav Modak Dblpdhcxaehg}; Anthony Stein {Anthony Stein Dblpbegxficf}
+Towards the Online Reconfiguration of a Dependable Distributed On-Board Computer | Glen te Hofsté {Glen te Hofsté Dblpdicxeejc}; Andreas Lund {Andreas Lund Dblpbhxefcdyb}; Marco Ottavi {Marco Ottavi Dblpiexfgfh}; Daniel Lüdtke {Daniel Lüdtke Dblpbixejg}
+An Organic Computing Approach for CARLA Simulator | Timo Kisselbach {Timo Kisselbach Dblpddfxhjec}; Philipp Wörner {Philipp Wörner Dblpdicxfehf}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+@session Computer Architecture Co-Design I | Mathias Pacher {Mathias Pacher Dblphexfgdd}
+Idle is the New Sleep: Configuration-Aware Alternative to Powering Off FPGA-Based DL Accelerators During Inactivity | Chao Qian {Chao Qian Dblpchcxcchh}; Christopher Cichiwskyj {Christopher Cichiwskyj Dblpbiaxbhbg}; Tianheng Ling {Tianheng Ling Dblpdeaxadig}; Gregor Schiele {Gregor Schiele Dblpjhxefje}
+On-the-Fly CT Image Pre-processing on MPSoC-FPGAs | Daniele Passaretti {Daniele Passaretti Dblpcdcxiacd}; Thilo Pionteck {Thilo Pionteck Dblpfcxifb}
+AccProf: Increasing the Accuracy of Embedded Application Profiling Using FPGAs | Emmanouil Skordalakis {Emmanouil Skordalakis Dblpdgaxiddj}; Andrew Attwood {Andrew Attwood Dblpgfxbbafc}; John Goodacre {John Goodacre Dblpbixehacyb}; Mikel Luján {Mikel Luján Dblpdcxdbac}
+@session Computer Architecture Co-Design II | Stéphane Vialle {Stéphane Vialle Dblpdjxeaef}
+Accelerating WebAssembly Interpreters in Embedded Systems Through Hardware-Assisted Dispatching | Matthias Rupp {Matthias Rupp Dblpehxejei}; Jonathan Schröter {Jonathan Schröter Dblpdicxehfi}; Stefan Wallentowitz {Stefan Wallentowitz Dblpdexbcfd}
+Exploring the ARM Coherent Mesh Network Topology | Philipp Friese {Philipp Friese Dblphcxddha}; Martin Schulz {Martin Schulz Dblpahxgffj}
+Comparison of a Binary Signed-Digit Adder with Conventional Binary Adder Circuits on Layout Level | Johannes Kliemt {Johannes Kliemt Dblpdfcxigje}; Markus Fritscher {Markus Fritscher Dblpcfhxfbdh}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+@session Progress in HPC | Stefan Lankes {Stefan Lankes Dblpfhxebgd}
+Case Studies on the Impact and Challenges of Heterogeneous NUMA Architectures for HPC | Lilia Zaourar {Lilia Zaourar Dblpjexiddh}; Mohamed Benazouz {Mohamed Benazouz Dblpacxjigb}; Ayoub Mouhagir {Ayoub Mouhagir Dblpdajxhgjc}; Carlos Falquez {Carlos Falquez Dblpdajxhhde}; Antoni Portero {Antoni Portero Dblpcaxgaaf}; Nam Ho {Nam Ho Dblpfjxjeag}; Estela Suarez {Estela Suarez Dblpbdjxdjjb}; Polydoros Petrakis {Polydoros Petrakis Dblpbdfxhjeb}; Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}; Francesco Sgherzi {Francesco Sgherzi Dblpcgdxjieb}; Ivan Fernandez {Ivan Fernandez Dblpcfdxebci}; Romain Dolbeau {Romain Dolbeau Dblpdjxejd}; Dirk Pleiter {Dirk Pleiter Dblphaxdceb}
+A Hierarchical Modeling Approach for Assessing the Reliability and Performability of Burst Buffers | Eric Borba {Eric Borba Dblpcagxabjj}; Reza Salkhordeh {Reza Salkhordeh Dblpbgaxhhca}; Salim Mimouni {Salim Mimouni Dblpdgaxdcfh}; Eduardo Tavares {Eduardo Tavares Dblptxeduardotavares}; Paulo Maciel {Paulo Maciel Dblpmxprmartinsmaciel}; Hossein Asadi {Hossein Asadi Dblpaxgasadi}; André Brinkmann {André Brinkmann Dblpiexcfae}
+Generative-Based Algorithm for Data Clustering on Hybrid Classical-Quantum NISQ Architecture | Julien Rauch {Julien Rauch Dblpdicxffij}; Damien Rontani {Damien Rontani Dblpccixbhic}; Stéphane Vialle {Stéphane Vialle Dblpdjxeaef}
+@session Computer Architectures | Thilo Pionteck {Thilo Pionteck Dblpfcxifb}
+Improving Memory Dependence Prediction with Static Analysis | Luke Panayi {Luke Panayi Dblpdhcxcaei}; Rohan Gandhi {Rohan Gandhi Dblpcixjhag}; Jim Whittaker {Jim Whittaker Dblpdhcxcahe}; Vassilios Chouliaras {Vassilios Chouliaras Dblpdhcxcahd}; Martin Berger {Martin Berger Dblpfixcae}; Paul Kelly {Paul Kelly Dblpdbxejdf}
+Atalanta: Open-Source RISC-V Microcontroller for Rust-Based Hard Real-Time Systems | Antti Nurmi {Antti Nurmi Dblpijxcghb}; Per Lindgren {Per Lindgren Dblpeexegbj}; Abdesattar Kalache {Abdesattar Kalache Dblpdffxeiei}; Henri Lunnikivi {Henri Lunnikivi Dblpcdcxiefc}; Timo D. Hämäläinen {Timo D. Hämäläinen Dblphxtimohamalainen}

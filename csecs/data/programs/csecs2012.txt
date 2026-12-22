@@ -1,0 +1,7 @@
+# CSECS 2012 (1st CSECS), held with ARCS 2012
+# source: https://dblp.org/db/conf/arcs/arcs2012w.html; https://dblp.org/rec/conf/arcs/BaileyBFMR11; https://dblp.org/rec/conf/arcs/IshikawaATF11; https://dblp.org/rec/conf/arcs/ZanettiS11 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Forecasting Technological Innovation | Aimee Gotway Bailey {Aimee Gotway Bailey Dblpdbxbbaae}; Quan Minh Bui {Quan Minh Bui Dblpibxbbaae}; J. Doyne Farmer {J. Doyne Farmer Dblpecxbah}; Robert M. Margolis {Robert M. Margolis Dblphixbbaae}; Ramamoorthy Ramesh {Ramamoorthy Ramesh Dblpjbxbbaae}
+Hot Topic Detection in Local Areas Using Twitter and Wikipedia | Shota Ishikawa {Shota Ishikawa Dblpajxbaaeb}; Yutaka Arakawa {Yutaka Arakawa Dblpacxgbdj}; Shigeaki Tagashira {Shigeaki Tagashira Dblphhxfggj}; Akira Fukuda {Akira Fukuda Dblpcbxghac}
+A Network Perspective on Software Modularity | Marcelo Serrano Zanetti {Marcelo Serrano Zanetti Dblpebxbaich}; Frank Schweitzer {Frank Schweitzer Dblpghxechb}

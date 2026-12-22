@@ -1,0 +1,121 @@
+# One row per programme item of VERFE. Read by tools/import_items.py.
+year	kind	title	people	source
+1999	session	Papers		https://www.pik-potsdam.de/~petri/papers.html
+1999	paper	Fehlertolerante Rechnerarchitekturen für Kraftfahrzeuganwendungen	Elmar Dilger#87/4285	https://dblp.org/rec/conf/arcs/Dilger99
+1999	paper	An Approach to Fault-Tolerant Clock Synchronization for Wireless Local Area Networks	Michael Mock#64/5523;Reiner Frings#57/5034;Edgar Nett#45/5388	https://dblp.org/rec/conf/arcs/MockFN99
+1999	paper	Virtual Duplex Systems in Embedded Environments	Andreas Grävinghoff#05/6352;Jörg Keller#k/JorgKeller1	https://dblp.org/rec/conf/arcs/GravinghoffK99
+1999	paper	A Common Framework for Transparent Checkpointing, Replication and Migration in Clusters	Stefan Petri#82/195	https://dblp.org/rec/conf/arcs/Petri99
+1999	paper	Zertifizierung Sicherheitskritischer Softwarebasierter Systeme	Tomislav Lovric#63/6337	https://dblp.org/rec/conf/arcs/Lovric99
+1999	paper	Test von formalen Programmspezifikationen und Implikationen für den Test von Programmen	Oliver Jack#82/5399	https://dblp.org/rec/conf/arcs/Jack99
+1999	paper	A New Data Structure for Shannon Decomposition	Jörg Keller#k/JorgKeller1;Milan Manasijevic#70/1597	https://dblp.org/rec/conf/arcs/KellerM99
+1999	paper	Analyzing Safety-Critical Systems Using Extended Fault Trees	Kerstin Buchacker#61/3781	https://dblp.org/rec/conf/arcs/Buchacker99
+1999	paper	Testing Safety Techniques by Injection of Systematically Selected Errors	Klaus Echtle#29/3906;Tashko Nikolov#47/2563	https://dblp.org/rec/conf/arcs/EchtleN99
+1999	paper	Transformation imperativer Programme in Logistikstrukturen zur Anomalienanalyse	Thomas Illgen#84/6102	https://dblp.org/rec/conf/arcs/Illgen99
+2004	session	Organizers		https://dl.gi.de/handle/20.500.12116/29355
+2004	talk	Organizing committee	Karl-Erwin Großpietsch [organizer]#81/6983;Erik Maehle [organizer]#57/4745	https://dl.gi.de/handle/20.500.12116/29355
+2004	session	Papers		https://dl.gi.de/handle/20.500.12116/29355
+2004	paper	High-Availability and Standards - The Wag to Go!	Manfred Reitenspieß#80/1305	https://dblp.org/rec/conf/arcs/Reitenspiess04
+2004	paper	Finite-State Modeling, Analysis and Testing of System Vulnerabilities	Fevzi Belli#74/4321;Christof J. Budnik#09/7006;Nimal Nissanke#13/1833	https://dblp.org/rec/conf/arcs/BelliBN04
+2004	paper	Root Cause Analysis as a Guide to SRE Methods	Timm Grams#77/1614	https://dblp.org/rec/conf/arcs/Grams04
+2004	paper	Fault Tolerance in a DSM Cluster Operating System	Michael Schöttner#s/MSchottner;Stefan Frenz#00/6685;Ralph Göckelmann#74/1848;Peter Schulthess#s/PeterSchulthess	https://dblp.org/rec/conf/arcs/SchottnerFGS04
+2004	paper	A Flexible Slotting Scheme for TDMA-Based Protocols	Jens Chr. Lisner#91/6797	https://dblp.org/rec/conf/arcs/Lisner04
+2004	paper	Utilizing Fault Tolerance for Achieving QoS in Ad-hoc Networks	Spiro Trikaliotis#46/2528	https://dblp.org/rec/conf/arcs/Trikaliotis04
+2004	paper	Complementary Circuits for On-Line Detection for 1-out-of-3 Codes	Andrej A. Morosov#96/4103;Michael Gössel#70/3307;Valerij V. Saposhnikov#332/2439;Vladimir V. Saposhnikov#60/3840	https://dblp.org/rec/conf/arcs/MorozovGSS04
+2004	paper	Self-checking Carry-selectAdder with Sum-bit Duplication	Egor S. Sogomonyan#40/5103;Daniel Marienfeld#56/4441;Vitalij Ocheretnij#28/3876;Michael Gössel#70/3307	https://dblp.org/rec/conf/arcs/SogomonyanMOG04
+2004	paper	A Framework for Dependability Evaluation of Mechatronic Units	Hans-Dieter Kochs#41/3839;Jörg Petersen#16/4071	https://dblp.org/rec/conf/arcs/KochsP04
+2004	paper	Reliability Considerations forMechatronic Systems on the Basis of a State Model	Talal Arnaout#69/219;Peter Göhner#98/5428;Hans-Joachim Wunderlich#02/1297;Eduard Zimmer#42/2620	https://dblp.org/rec/conf/arcs/ArnaoutGWZ04
+2004	paper	Towards Unified Dependability Modeling and Analysis	András Pataricza#19/6221;Ferenc Györ#85/2635	https://dblp.org/rec/conf/arcs/PatariczaG04
+2004	paper	Deriving Dependability Measures of Measurements Recorded in a Matrix	Oliver Tschäche#83/4681	https://dblp.org/rec/conf/arcs/Tschache04
+2006	session	Papers		https://dblp.org/db/conf/arcs/arcs2006w.html
+2006	paper	Challenges and Trends in the Engineering of Automatic Systems	Thomas Illgen#84/6102;Stefan Ortmann#77/6504	https://dblp.org/rec/conf/arcs/IllgenO06
+2006	paper	Predicting Imprecise Failure Rates from Similar Components: A Case Study Using Neural Networks and Gaussian Procedures	Philipp Limbourg#65/5260;Hans-Dieter Kochs#41/3839	https://dblp.org/rec/conf/arcs/LimbourgK06
+2006	paper	Logic Self Repair	Christian Galke#32/2199;René Kothe#12/5227;Heinrich Theodor Vierhaus#64/1275	https://dblp.org/rec/conf/arcs/GalkeKV06
+2006	paper	Microcode with Embedded Timing Constraints	Bernhard Fechner#48/5201	https://dblp.org/rec/conf/arcs/Fechner06
+2006	paper	Error-Correcting Codes in Steganography	Jörg Keller#k/JorgKeller1;Johannes Magauer#18/6255	https://dblp.org/rec/conf/arcs/KellerM06
+2006	paper	Safety, Liveness, and Information Flow: Dependability Revisited	Zinaida Benenson#b/ZBenenson;Felix C. Freiling#f/FCFreiling;Thorsten Holz#h/ThorstenHolz;Dogan Kesdogan#21/1324;Lucia Draque Penso#p/LuciaDPenso	https://dblp.org/rec/conf/arcs/BenesonFHKP06
+2006	paper	Automated Construction of Dependability Models by Aspect-Oriented Modeling and Model Transformation	Péter Domokos#01/5748;István Majzik#40/2013	https://dblp.org/rec/conf/arcs/DomokosM06
+2006	paper	Software Functional Fault Injector for SDDS	Grzegorz Lukawski#04/5090;Krzysztof Sapiecha#12/4657	https://dblp.org/rec/conf/arcs/LukawskiS06
+2006	paper	Dependability Evaluation of Real-Time Network Interfaces	Dawid Trawczynski#72/5794;Janusz Sosnowski#08/2240;Janusz Zalewski#93/6329	https://dblp.org/rec/conf/arcs/TrawczynskiSZ06
+2006	paper	Fault-Tolerant Time-Triggered Ethernet Configuration with Star Topology	Astrit Ademaj#62/1972;Hermann Kopetz#k/HermannKopetz;Petr Grillinger#16/3084;Klaus Steinhammer#62/6321;Alexander Hanzlik#54/6705	https://dblp.org/rec/conf/arcs/AdemajKGSH06
+2006	paper	Utilizing a Fault-Tolerance Protocol for Colocating Interfering Cells in a Wireless Network	Spiro Trikaliotis#46/2528;Jörg Diederich#47/4577-2	https://dblp.org/rec/conf/arcs/TrikaliotisD06
+2011	session	Papers		http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+2011	paper	Impact of power management on temperature and reliability evolution for an embedded many-core architecture	M. Alexandre Carbon#129/7428;Olivier Héron#97/89;Karim Ben Chehida#77/6993;Raphaël David#75/1044	https://dblp.org/rec/conf/arcs/CarbonHCD11
+2011	paper	Trading Fault-Masking with Performance Overhead for FPGAs	Kostas Siozios#s/KSiozios;Dimitrios Soudris#s/DimitriosSoudris	https://dblp.org/rec/conf/arcs/SioziosS11
+2011	paper	Fault tolerant multiplication based on convolution	María Teresa Signes Pont#07/2355;Higinio Mora Mora#12/1206;Juan Manuel García Chamizo#36/6110	https://dblp.org/rec/conf/arcs/PontMC11
+2011	paper	A Lightweight API for an Adaptive Software Fault Tolerance Using POSIX-Thread Replication	Abdellah Kouadri#129/7294;Olivier Héron#97/89;Romain Montagné#176/3096	https://dblp.org/rec/conf/arcs/KouadriHM11
+2011	paper	Towards Fault Detection Units as an Autonomous Fault Detection Approach for Future Many-Cores	Sebastian Weis#17/9378;Arne Garbade#31/9378;Sebastian Schlingmann#07/9378;Theo Ungerer#u/TheoUngerer	https://dblp.org/rec/conf/arcs/WeisGSU11
+2011	paper	A Light-Weight Fault Tolerance Framework for Space Computing using COTS Components	Salvatore Campagna#87/10030;Moazzam Hussain#129/7486;Massimo Violante#45/3891	https://dblp.org/rec/conf/arcs/CampagnaHV11
+2011	paper	Software Fault-Tolerant Techniques for Softcore Processors in Commercial SRAM-Based FPGAs	Nathaniel H. Rollins#66/6035;Michael J. Wirthlin#52/827	https://dblp.org/rec/conf/arcs/RollinsW11
+2011	paper	Reliability Bottlenecks in Integrated Parallel Fault-Tolerant Systems	Bernhard Fechner#48/5201	https://dblp.org/rec/conf/arcs/Fechner11
+2011	paper	Simulating fault injection on disk arrays	Henning Klein#43/7435;Jörg Keller#k/JorgKeller1	https://dblp.org/rec/conf/arcs/KleinK11
+2011	paper	A Concept for the Dependable Operation of Autonomous Robots by Means of Adaptive Fuzzy Rules	Karl-Erwin Grosspietsch#81/6983;Tanya A. Silayeva#35/1045	https://dblp.org/rec/conf/arcs/GrosspietschS11a
+2011	paper	Fault Tolerant and Adaptive Path Planning for Mobile Robots Based on Health Signals	Raphael Maas#06/10942;Erik Maehle#57/4745	https://dblp.org/rec/conf/arcs/MaasM11a
+2011	paper	Simulation of Clock Synchronization in Multi-Cluster FlexRay Systems	Mohamed Soubhi#65/8238;Klaus Echtle#29/3906	https://dblp.org/rec/conf/arcs/SoubhiE11
+2011	paper	A Parallel Fault-tolerant Routing Algorithm for Real-Time Media Transmission	Roman Messmer#49/7963;Jörg Keller#k/JorgKeller1	https://dblp.org/rec/conf/arcs/MessmerK11
+2011	paper	Qualitative Characterization of Quality of Service Interference between Virtual Machines	Ágnes Salánki#129/7225;Imre Kocsis#60/3841;András Pataricza#19/6221;Zsolt Kocsis#119/5985	https://dblp.org/rec/conf/arcs/SalankiKPK11
+2011	paper	Layer-Centric Testing	Fevzi Belli#74/4321;Nevin Güler#41/10201;Michael Linschulte#88/6455	https://dblp.org/rec/conf/arcs/BelliGL11
+2011	paper	Software Reliability Assessment based on Operational Representativeness and Interaction Coverage	Matthias Meitner#79/8237;Francesca Saglietti#03/6880	https://dblp.org/rec/conf/arcs/MeitnerS11
+2012	session	Organizers		https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	talk	Organizing committee	Jörg Henkel [organizer]#h/JorgHenkel;Karl-Erwin Großpietsch [organizer]#81/6983	https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	session	Invited talks		https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	invited	Invited talk	Mehdi B. Tahoori#55/3589	https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	session	Papers		https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	paper	Fault Localization in NoCs by Timed Heartbeats	Bernhard Fechner#48/5201;Arne Garbade#31/9378;Sebastian Weis#17/9378;Theo Ungerer#u/TheoUngerer	https://dblp.org/rec/conf/arcs/FechnerGWU11
+2012	paper	Fail*: Towards a Versatile Fault Injection Experiment Framework	Horst Schirmeier#54/667;Martin Hoffmann#99/4760-1;Rüdiger Kapitza#27/2697;Daniel Lohmann#57/863;Olaf Spinczyk#s/OlafSpinczyk	https://dblp.org/rec/conf/arcs/SchirmeierHKLS11
+2012	paper	Correction of Faulty Signal Transmission for Resilient Designs of Signed-Digit Arithmetic	David Neuhäuser#94/11004;Eberhard Zehendner#z/EZehendner	https://dblp.org/rec/conf/arcs/NeuhauserZ11
+2012	paper	Fault Tolerant and Adaptive Path Planning in Crowded Environments for Mobile Robots Based on Hazard Estimation via Health Signals	Raphael Maas#06/10942;Erik Maehle#57/4745	https://dblp.org/rec/conf/arcs/MaasM11
+2012	paper	ART Networks as Flexible Means to Implement Dependability Properties in Autonomous Systems	Karl-Erwin Großpietsch#81/6983;Tanya A. Silayeva#35/1045	https://dblp.org/rec/conf/arcs/GrosspietschS11
+2012	paper	Model-based Testing of Autonomous Systems based on Coloured Petri Nets	Raimar Lill#97/11004;Francesca Saglietti#03/6880	https://dblp.org/rec/conf/arcs/LillS11
+2012	paper	Hierarchical Self-repair in Heterogeneous Multi-core Systems by Means of a Software-based Reconfiguration	Sebastian Müller#35/1768-5;Mario Schölzel#02/5304;Heinrich Theodor Vierhaus#64/1275	https://dblp.org/rec/conf/arcs/MullerSV11
+2012	paper	Enhanced Reliability in Tiled Manycore Architectures through Transparent Task Relocation	Holm Rauchfuss#20/3107;Thomas Wild#15/4766;Andreas Herkersdorf#62/5988	https://dblp.org/rec/conf/arcs/RauchfussWH11
+2012	paper	Two-Way-Compiler: Additional Data Saving for Generating the Original Source Code of a Binary Program	Dennis Obermann#39/11004;Josef Börcsök#40/2429	https://dblp.org/rec/conf/arcs/ObermannB11
+2012	paper	Verlässlichkeit bei Wiederverwendung von IT-Komponenten - zum Stand der Normungsaktivitäten	Fevzi Belli#74/4321	https://dblp.org/rec/conf/arcs/Belli11
+2013	session	Papers		http://www.vde-verlag.de/buecher/563492/arcs-2013.html
+2013	paper	Hierarchical Dependability Models Based on Markov Chains	Martin Kohlík#58/8745;Hana Kubátová#60/3947	https://dblp.org/rec/conf/arcs/KohlikK13
+2013	paper	Efficient Acknowledgement and Retransmission Techniques for Bus-Systems	Johannes Formann#129/7289;Klaus Echtle#29/3906	https://dblp.org/rec/conf/arcs/FormannE13
+2013	paper	Expressing validity estimates in smart sensor applications	Tino Brade#118/5341;Jörg Kaiser#26/5339;Sebastian Zug#76/6717	https://dblp.org/rec/conf/arcs/BradeKZ13
+2013	paper	An Optimized Timing and Control Flow Checker for Hard Real-Time Systems	Julian Wolf#66/7497-2;Theo Ungerer#u/TheoUngerer	https://dblp.org/rec/conf/arcs/WolfU13
+2013	paper	Adaptation of Coupling-Based Reliability Testing for Safety-Relevant Software	Matthias Meitner#79/8237;Francesca Saglietti#03/6880	https://dblp.org/rec/conf/arcs/MeitnerS13
+2013	paper	System for Radiation Testing of FPGAs	Tomas Vanat#129/7496;Hana Kubátová#60/3947	https://dblp.org/rec/conf/arcs/VanatK13
+2013	paper	Reliability Modeling of Fault-tolerant Storage System - Covering MDS-Codes and Regenerating Codes	Peter Sobe#28/1249	https://dblp.org/rec/conf/arcs/Sobe13
+2014	session	Papers		https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+2014	paper	Temporal Separation for Hardware-Based I/O Virtualization for Mixed-Criticality Embedded Real-Time Systems Using PCIe SR-IOV	Daniel Münch#140/3072;Michael Paulitsch#79/3385;Andreas Herkersdorf#62/5988	https://dblp.org/rec/conf/arcs/MunchPH14
+2014	paper	Towards a Reliability-aware Design Flow for Kahn Process Networks on NoC-based Multiprocessors	Onur Derin#30/7053;Leandro Fiorin#86/4319	https://dblp.org/rec/conf/arcs/DerinF14
+2014	paper	Unstructured Membership Management for Byzantine Fault Tolerance in Clouds	JongBeom Lim#35/9531;Daeyong Jung#43/8070;Taeweon Suh#63/677;Heon-Chang Yu#80/2696	https://dblp.org/rec/conf/arcs/LimJSY14
+2014	paper	A Low-Latency DMR Architecture with Efficient Recovering Scheme Exploiting Simultaneously Copiable SRAM	Go Matsukawa#143/4868;Yohei Nakata#27/8364;Yuta Kimi#143/4832;Yasuo Sugure#27/2773;Masafumi Shimozawa#143/4871;Shigeru Oho#62/3602;Hiroshi Kawaguchi#00/945;Masahiko Yoshimoto#22/2856	https://dblp.org/rec/conf/arcs/MatsukawaNKSSOKYY14
+2015	session	Papers		https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	An Efficient Single Round Signature Protected Message Exchange Agreement Protocol for Wireless Distributed Networks	Omar Bousbiba#206/2224	https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	Cross-Layer Dependency Analysis for Safety-Critical Systems Design	Mischa Möstl#168/2772;Rolf Ernst#e/RolfErnst	https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	Model Checker-Based Delay Fault Testing of Sequential Circuits	Savas Takan#174/8896;Berkin Guler#202/7119;Tolga Ayav#21/1074	https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	Error Detection Codes for Arbitrary Errors Modeled by Error Graphs	Günther Nieß#169/9619;Thomas Kern#27/1347;Michael Gössel#70/3307	https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	Reliability Impact of Data Deduplication Techniques	Peter Sobe#28/1249	https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	A Framework for Adaptive Software-Based Reliability in COTS Many-Core Processors	Mohammad Shadi Alhakeem#;Peter Munk#156/5565;Raphael Lisicki#174/2129;Helge Parzyjegla#54/1302;Gero Mühl#17/6562	https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	Dependable Systems Modeling and Reliability Property Evaluation by Model Checking	Martin Größl#165/3634	https://www.vde-verlag.de/proceedings-de/563657016.html
+2015	paper	Regular Expressions for Fault Handling in Sequential Circuits	Fevzi Belli#74/4321	https://www.vde-verlag.de/proceedings-de/563657016.html
+2016	session	Papers		https://www.vde-verlag.de/proceedings-de/564157020.html
+2016	paper	Using Failure Semantics to Maintain Safety for Dynamic Composed Systems	Georg Jäger#150/8141;Tino Brade#118/5341;Sebastian Zug#76/6717	https://www.vde-verlag.de/proceedings-de/564157020.html
+2016	paper	FABAN – Fault-Tolerant Atomic Broadcast and Agreement in Bridge-Connected Networks	Klaus Echtle#29/3906;Valentin Fitz#258/6903	https://www.vde-verlag.de/proceedings-de/564157020.html
+2016	paper	A Fast Byzantine Fault-Tolerant Diagnostic Agreement Protocol for Synchronous Distributed Systems	Omar Bousbiba#206/2224;Klaus Echtle#29/3906	https://www.vde-verlag.de/proceedings-de/564157020.html
+2016	paper	Combination of Data Deduplication and Redundancy Techniques in Distributed Systems	Peter Sobe#28/1249	https://www.vde-verlag.de/proceedings-de/564157020.html
+2016	paper	Enhancing Nanosatellite Dependability Through Autonomous Chip-Level Debug Capabilities	Christian M. Fuchs#159/8548;Nikolaus Dafinger#;Martin Langer#159/8419;Carsten Trinitis#45/1242	https://www.vde-verlag.de/proceedings-de/564157020.html
+2018	session	Organizers		https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	talk	Organizing committee	Bernhard Fechner [organizer]#48/5201;Karl-Erwin Großpietsch [organizer]#81/6983	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	session	Papers		https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	General Extension of FABAN and a Topology-based Approach to tolerate any Number of Faults	Valentin Fitz#258/6903;Klaus Echtle#29/3906	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Detection of Wrongly Directed Messages by Efficient Fault-Tolerance Signatures	Klaus Echtle#29/3906	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Model-based Security Engineering for Secure Systems Development	Armin Lunkeit#148/0169;Hartmut Pohl#61/5489	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Applying the Ideal Testing Framework to HDL Programs	Onur Kilincceker#158/1143;Ercument Turk#202/7462;Moharram Challenger#19/5082;Fevzi Belli#74/4321	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Compressed Low-rate Codes for Failure-tolerant Distributed Storage	Peter Sobe#28/1249	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2019	session	Papers		https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Non-Arbitrary Keys of Fault-Tolerance Signatures	Klaus Echtle#29/3906	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Dealing with Hardware Faults in Energy-Efficient Static Schedules of Multi-Variant Programs on Heterogeneous Platforms	Jörg Keller#k/JorgKeller1;Christoph Kessler#k/ChristophWKessler	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2019	paper	Software-Fault Injection in Source Code with Clang	Ulrich Thomas Gabor#196/6913;Daniel Ferdinand Siegert#257/8893;Olaf Spinczyk#s/OlafSpinczyk	https://www.vde-verlag.de/books/564957/arcs-2019.html
+2021	session	Papers		https://doi.org/10.1007/978-3-030-81682-7
+2021	paper	BCH 2-Bit and 3-Bit Error Correction with Fast Multi-Bit Error Detection	Christian Schulz-Hanke#178/8574	https://dblp.org/rec/conf/arcs/Schulz-Hanke21
+2021	paper	Evaluating Soft Error Mitigation Trade-offs During Early Design Stages	Hao Qiu#15/8508;Bor-Tyng Lin#252/1688;Semiu A. Olowogemo#233/0674;William H. Robinson#92/5058;Daniel B. Limbrick#32/10658	https://dblp.org/rec/conf/arcs/QiuLORL21
+2023	session	Papers		https://doi.org/10.1007/978-3-031-42785-5
+2023	paper	Error Codes in and for Network Steganography	Jörg Keller#k/JorgKeller1;Saskia Langsdorf#379/8509	https://dblp.org/rec/conf/arcs/KellerL23
+2023	paper	Modified Cross Parity Codes for Adjacent Double Error Correction	Georg Duchrau#355/1803;Michael Gössel#70/3307	https://dblp.org/rec/conf/arcs/DuchrauG23
+2024	session	Papers		https://doi.org/10.1007/978-3-031-66146-4
+2024	paper	Software-Based Erasure-Tolerant Coding with Buffering and Compression	Peter Sobe#28/1249	https://dblp.org/rec/conf/arcs/Sobe24
+2024	paper	Determination of Optimal H-Matrices for 2-Bit Error Correcting Codes	Alexander Benedict Behrens#382/4182;Michael Gössel#70/3307	https://dblp.org/rec/conf/arcs/BehrensG24

@@ -1,0 +1,14 @@
+# WUPS 2011, held with ARCS 2011
+# source: http://www.vde-verlag.de/buecher/563333/arcs-2011.html; https://dblp.org/rec/conf/arcs/AlamBMS11; https://dblp.org/rec/conf/arcs/LangHW11; https://dblp.org/rec/conf/arcs/KhanBA11; https://dblp.org/rec/conf/arcs/MatischekHGH11; https://dblp.org/rec/conf/arcs/Miliche11; https://dblp.org/rec/conf/arcs/BilavarnCR11; https://dblp.org/rec/conf/arcs/GravoglHG11; https://dblp.org/rec/conf/arcs/HoltmanS11 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jan Haase {Jan Haase Dblpihxbcbjyb} [organizer]; Christoph Grimm {Christoph Grimm Dblphjxgajcyb} [organizer]
+@session Papers | 
+Accurate Energy Consumption Evaluation of Preamble Sampling MAC Protocols for WSN | Muhammad Mahtab Alam {Muhammad Mahtab Alam Dblpddxjbjh}; Olivier Berder {Olivier Berder Dblpcixfhgf}; Daniel Ménard {Daniel Ménard Dblpbexbfbh}; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+Distributed Multi-Level Simulation of Wireless Sensor Networks | Mario Lang {Mario Lang Dblpcexhfad}; Jan Haase {Jan Haase Dblpihxbcbjyb}; Joseph Wenninger {Joseph Wenninger Dblpggxjhie}
+Energy Efficient Multi Channel Design for ClusteredWireless Sensor Networks | Zeeshan Ali Khan {Zeeshan Ali Khan Dblpjaxhiga}; Cécile Belleudy {Cécile Belleudy Dblpdhxggje}; Michel Auguin {Michel Auguin Dblpcgxeggh}
+Real-Time Wireless MAC Protocol for Devices with Low-Power Protocol Processor Support | Rainer Matischek {Rainer Matischek Dblpbcxigeg}; Thomas Herndl {Thomas Herndl Dblpafxigeh}; Christoph Grimm {Christoph Grimm Dblphjxgajcyb}; Jan Haase {Jan Haase Dblpihxbcbjyb}
+Movement detection: A dynamic power switch for controlling movement dependent features | Damien Miliche {Damien Miliche Dblpjfxjiag}
+A Video Monitoring Application forWireless Sensor Networks using IEEE 802.15.4 | Sébastien Bilavarn {Sébastien Bilavarn Dblpgexgecf}; Andrea Castagnetti {Andrea Castagnetti Dblpgexiheg}; Laurent Rodriguez {Laurent Rodriguez Dblpiexbaahb}
+Choosing the best wireless protocol for typical applications | Klaus Gravogl {Klaus Gravogl Dblpaixcbfa}; Jan Haase {Jan Haase Dblpihxbcbjyb}; Christoph Grimm {Christoph Grimm Dblphjxgajcyb}
+Routing recommendations for low-latency 802.15.4 control networks | Koen Holtman {Koen Holtman Dblpfjxecef}; Peter van der Stok {Peter van der Stok Dblpdexdh}

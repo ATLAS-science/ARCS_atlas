@@ -1,0 +1,7 @@
+# VERFE 2019 (15th VERFE), held with ARCS 2019
+# source: https://www.vde-verlag.de/books/564957/arcs-2019.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Non-Arbitrary Keys of Fault-Tolerance Signatures | Klaus Echtle {Klaus Echtle Dblpcjxdjag}
+Dealing with Hardware Faults in Energy-Efficient Static Schedules of Multi-Variant Programs on Heterogeneous Platforms | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Christoph Kessler {Christoph Kessler Dblpkxchristophwkessler}
+Software-Fault Injection in Source Code with Clang | Ulrich Thomas Gabor {Ulrich Thomas Gabor Dblpbjgxgjbd}; Daniel Ferdinand Siegert {Daniel Ferdinand Siegert Dblpcfhxiijd}; Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}

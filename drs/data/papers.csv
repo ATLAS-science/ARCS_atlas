@@ -1,0 +1,39 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,session,Papers,,,,drs2004.txt
+1,2004,paper,Verbesserte Hardware-Software-Partitionierung für Adaptive Computer,Nico Kasprzyk; Andreas Koch,Papers,,drs2004.txt
+1,2004,paper,Evaluation of Run-Time Reconfiguration for General-Purpose Computing,Adronis Niyonkuru; Hans Christoph Zeidler,Papers,,drs2004.txt
+1,2004,paper,Integration dynamisch rekonfigurierbarer Funktionseinheiten in Prozessoren,Thilo Pionteck; Thomas Stiefmeier; Thorsten Staake; Lukusa D. Kabulepa; Manfred Glesner,Papers,,drs2004.txt
+1,2004,paper,Aufbau- und Strukturkonzepte einer adaptive multigranularen rekonfigurierbaren Hardwarearchitektur,Alexander Thomas; Jürgen Becker,Papers,,drs2004.txt
+1,2004,paper,Hyperreconfigurable Architectures as Flexible Control Systems,Sebastian Lange; Martin Middendorf,Papers,,drs2004.txt
+1,2004,paper,Network-on-Chip basierende Laufzeitsysteme für dynamische rekonfigurierbare Hardware,Ronald Hecht; Dirk Timmermann; Stephan Kubisch; Elmar Zeeb,Papers,,drs2004.txt
+1,2004,paper,Operating Systems for FPGA Based Computers and Their Memory,Klaus Danne,Papers,,drs2004.txt
+1,2004,paper,Generation of Distributed Arithmetic Designs for Reconfigurable Application,Christophe Bobda; Ali Ahmadinia; Jürgen Teich,Papers,,drs2004.txt
+1,2004,paper,Wiederverwendungsgerechte Codegenerierung von FEC-Applikationen für dynamisch rekonfigurierbare Systeme,Jörg Schneider; Vincent Kotzsch,Papers,,drs2004.txt
+1,2004,paper,Towards a Dynamically Reconfigurable System-on-Chip Platform for Video Signal Processing,Walter Stechele; Stephan Herrmann; Andreas Herkersdorf,Papers,,drs2004.txt
+1,2004,paper,Leistungsbewertung unterschiedlicher Einbettungsvariaten dynamisch rekonfigurierbarer Hardware,Heiko Kalte; Mario Porrmann; Ulrich Rückert,Papers,,drs2004.txt
+2,2005,session,Papers,,,,drs2005.txt
+2,2005,paper,FPGA-based Crossbar Switch Uses Partial Reconfiguration,Peter Alfke,Papers,,drs2005.txt
+2,2005,paper,Implementing core tasks of JPEG2000 Encoder on the Dynamically Reconfigurable Processor,Katsuaki Deguchi; Shohei Abe; Masayasu Suzuki; Kenichiro Anjo; Toru Awashima; Hideharu Amano,Papers,,drs2005.txt
+2,2005,paper,Adaptable DSP Functions for Dynamically Reconfigurable Communication Systems,Faisal Suleman; Dirk Eilers; Helmut Steckenbiller; Andreas Herkersdorf,Papers,,drs2005.txt
+2,2005,paper,Dynamic Multi-Context Reconfiguration Scheme for Reconfigurable Parallel Image Processing System with Three Dimensional Structure,Takeaki Sugimura; Yuta Konishi; Yoshihiro Nakatani; Takafumi Fukushima; Hiroyuki Kurino; Mitsumasa Koyanagi,Papers,,drs2005.txt
+2,2005,paper,Ein Zwischenformat-Profiler für das RECAST-Framework,Jens Braunes; Steffen Köhler; Annett Königsmann; Rainer G. Spallek,Papers,,drs2005.txt
+2,2005,paper,Novel Seamless Design-Flow for Partial and Dynamic Reconfigurable Systems with Customized Communication Structures based on Xilinx Virtex-II FPGAs,Michael Hübner; Katarina Paulsson; Marcus Stitz; Jürgen Becker,Papers,,drs2005.txt
+2,2005,paper,Prozessorintegration und Speicheranbindung dynamisch rekonfigurierbarer Funktionseinheiten,Heiko Hinkelmann; Thilo Pionteck; Oliver Kleine; Manfred Glesner,Papers,,drs2005.txt
+2,2005,paper,Configuration Caching in Adaptive Computing Systems Using Association Rule Mining (ARM),Mohamed Taher; Esam El-Araby; Tarek A. El-Ghazawi,Papers,,drs2005.txt
+2,2005,paper,Partial Configuration Design and Implementation Challenges on Xilinx Virtex FPGAs,Christophe Bobda; Ali Ahmadinia; Kurapati Rajesham; Mateusz Majer; Adronis Niyonkuru,Papers,,drs2005.txt
+2,2005,paper,A Y-Chart Based Tool for Reconfigurable System Design,Florian Dittmann; Achim Rettberg; Fabian Schulte,Papers,,drs2005.txt
+2,2005,paper,Fast Online Placement in FPGAs,Mohamed Taher; Tarek A. El-Ghazawi,Papers,,drs2005.txt
+2,2005,paper,An FPGA Dynamically Reconfigurable Framework for Modular Robotics,Andres Upegui; Rico Moeckel; Elmar Dittrich; Auke Jan Ijspeert; Eduardo Sanchez,Papers,,drs2005.txt
+3,2006,session,Papers,,,,drs2006.txt
+3,2006,paper,IP security and future of reconfigurability in FPGAs,Yankin Tanurhan,Papers,,drs2006.txt
+3,2006,paper,Combitgen: A new approach for creating partial bitstreams in Virtex-II Pro,Christopher Claus; Florian Helmut Müller; Walter Stechele,Papers,,drs2006.txt
+3,2006,paper,Design and Implementation of Reconfigurable Tasks with Minimum Reconfiguration Overhead,Markus Rullmann; Renate Merker,Papers,,drs2006.txt
+3,2006,paper,Prototyping and Application Development Framework for Dynamically Reconfigurable DSP Architectures,Steffen Köhler; Martin Zimmerling; Martin Zabel; Rainer G. Spallek,Papers,,drs2006.txt
+3,2006,paper,A metric for the energy-efficiency of dynamically reconfigurable systems,Heiko Hinkelmann; Peter Zipf; Manfred Glesner,Papers,,drs2006.txt
+3,2006,paper,Predicting Hardware Acceleration Through Object Caching in AMIDAR Processors,Stefan Döbrich; Christian Hochberger,Papers,,drs2006.txt
+3,2006,paper,Applications of FPGA Reconfiguration for Experiments in High Energy Physics,Udo Kebschull,Papers,,drs2006.txt
+3,2006,paper,COMMA: A Communications Methodology for Dynamic Module-based Reconfiguration of FPGAs,Shannon Koh; Oliver Diessel,Papers,,drs2006.txt
+3,2006,paper,A Flexible Reconfiguration Manager for the Erlangen Slot Machine,Mateusz Majer; Ali Ahmadinia; Christophe Bobda; Jürgen Teich,Papers,,drs2006.txt
+3,2006,paper,Clock Frequency Variation of Partially Reconfigurable Systems,Florian Dittmann; Tales Heimfarth,Papers,,drs2006.txt
+3,2006,paper,A Process Model for Hardware Modules in Reconfigurable System-on-Chip,Neil W. Bergmann; John A. Williams; Jie Han; Yi Chen,Papers,,drs2006.txt
+3,2006,paper,An efficient on-line Approach for on-chip HW/SW partitioner and scheduler,Fakhreddine Ghaffari; Michel Auguin,Papers,,drs2006.txt

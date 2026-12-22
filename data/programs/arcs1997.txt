@@ -1,0 +1,34 @@
+# ARCS 1997
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Time and Area Optimization in Processor Architecture | Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+Hardware-Supported Fault Tolerance for Multiprocessors | Mario Dal Cin {Mario Dal Cin Dblpcxmariodalcin}; Wolfgang Hohl {Wolfgang Hohl Dblpbfxbefd}; Volkmar Sieh {Volkmar Sieh Dblpjjxefbg}
+Modulare Multiprozessor-Parallelrechnerarchitektur für ein Fuzzy-System | Dieter Brökelmann {Dieter Brökelmann Dblpagxdbdi}
+Compiler Technology for Two Novel Computer Architectures | Ronald Charles Moore {Ronald Charles Moore Dblpfaxeiee}; Bernd Klauer {Bernd Klauer Dblpdexcicj}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Architektur eines flexiblen Routers für Hochleistungsnetzwerke | Andreas C. Döring {Andreas C. Döring Dblpgcxgagc}; Wolfgang Obelöer {Wolfgang Obelöer Dblpiaxeigj}; Gunther Lustig {Gunther Lustig Dblpdcxdjgb}
+History-Based Batch Job Scheduling on Workstation Clusters | Andreas Wespi {Andreas Wespi Dblpcjxegae}; Ernst H. Rothauser {Ernst H. Rothauser Dblpegxhaj}
+Architecture and Modelling of a Fault-tolerant Workstation Cluster | Holger Küfner {Holger Küfner Dblpjgxgifd}; H. Baehring {H. Baehring Dblpjixdbih}
+HeaRT: High Performance Routing Table Look up | Martina Zitterbart {Martina Zitterbart Dblpzxmzitterbart}; Till Harbaum {Till Harbaum Dblpcfxfce}; Detlef Meier {Detlef Meier Dblpdjxcaih}; Dieter Brökelmann {Dieter Brökelmann Dblpagxdbdi}
+Object-oriented Software Architecture for Distributed Systems | Manuel Duque-Antón {Manuel Duque-Antón Dblpcgxjbg}; Ralf Günther {Ralf Günther Dblphixgaec}; Thomas Meuser {Thomas Meuser Dblpbcxcae}; Josef Wasel {Josef Wasel Dblpdhxhaab}; Raschid Karabek {Raschid Karabek Dblpdixeffi}
+HighRobot: Distributed Objekt-Oriented Real-Time Systems | Wolfgang Küchlin {Wolfgang Küchlin Dblpkxwkuchlin}; Gerhard Gruhler {Gerhard Gruhler Dblpdaxdhga}; Andreas Speck {Andreas Speck Dblpfdxbhgh}; Thomas Lumpp {Thomas Lumpp Dblpdjxgig}
+Digit-On-Line-Architekturen und VHDL-Cores für die Umsetzung von schnellen seriellen MSD-First-Signalverarbeitungsalgorithmen | Steffen Dolling {Steffen Dolling Dblpfaxbjeb}; Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}; Andreas Wassatsch {Andreas Wassatsch Dblpffxcee}
+Online-Prozessor für ein Echtzeit-Bildverarbeitungssystem | Steffen Dolling {Steffen Dolling Dblpfaxbjeb}; Rüdiger Ide {Rüdiger Ide Dblpccxfhec}; Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}; Gerhard Kutschke {Gerhard Kutschke Dblpfdxggje}
+Design of Peripheral Interfaces for Embedded Control Systems | Matjaz Colnaric {Matjaz Colnaric Dblpchxcdee}; Wolfgang A. Halang {Wolfgang A. Halang Dblpijxfaac}; Markus Wannemacher {Markus Wannemacher Dblpfaxifj}
+Der>S<puter: Ein dynamisch rekonfigurierbares Mikroarchitekturmodell zur Erreichung des maximalen Instruktionsparallelitätsgrades | Christian Siemers {Christian Siemers Dblpbfxdbbh}; Dietmar P. F. Möller {Dietmar P. F. Möller Dblpbjxeaid}
+A Novel Universal Sequencer Hardware | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Michael Herz {Michael Herz Dblpbbxcie}; Ulrich Nageldinger {Ulrich Nageldinger Dblphfxbegf}
+Der File Controller - Schnittstelle zu einem dateiorientierten Massenspeicher | Jens-Peter Akelbein {Jens-Peter Akelbein Dblpajxgjeb}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+A RISC Processor with Extended Forwarding | Gert Markwardt {Gert Markwardt Dblpidxjh}; Günter Kemnitz {Günter Kemnitz Dblpdcxfaa}; Rainer G. Spallek {Rainer G. Spallek Dblpgexghdf}
+Die mehrfädige Prozessorarchitektur Rhamma | Winfried Grünewald {Winfried Grünewald Dblpjaxjfj}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Features of optical interconnects in distributed-shared memory organized MIMD architectures: the ultimate goal | Edward E. E. Frietman {Edward E. E. Frietman Dblpidxebdb}; Ramon J. Ernst {Ramon J. Ernst Dblphdxggic}; Roy E. Crosbie {Roy E. Crosbie Dblpjaxgbfj}; Masao Shimoji {Masao Shimoji Dblpcexecbg}
+Modelling Massively Parallel Scientific Codes | Jürgen Brehm {Jürgen Brehm Dblpffxfhdc}
+A parallel hybrid approach to hard optimization problems | Uwe Hinsberger {Uwe Hinsberger Dblpcbxfbaf}; Reiner Kolla {Reiner Kolla Dblpebxebbi}; Markus Wild {Markus Wild Dblpjexddjb}
+Sicherheit und Effizienz in einer Active-Message-Kommunikationsschicht | Michael Eberl {Michael Eberl Dblpdaxdbei}; Hermann Hellwagner {Hermann Hellwagner Dblphxhermannhellwagner}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}; Markus Leberecht {Markus Leberecht Dblpfdxcfcd}
+A Language for Concurrent Processing based on Petri Nets | Claus Aßmann {Claus Aßmann Dblphcxggae}
+Integration von Softwarefehlertoleranz in mit LIPS verteilten Anwendungen | Thomas Setz {Thomas Setz Dblpbhxdadj}
+BPAFrame Phase 2 - a Framework for Workflow Management | Christian Mittasch {Christian Mittasch Dblpdcxccji}
+Kapselung mobiler Programme | Lars Reuther {Lars Reuther Dblphgxcfhg}; Hermann Härtig {Hermann Härtig Dblphxhhartig}
+EVASCAN: Methodik zur Evaluierung, Analyse und zum Test von Echtzeitsystemen und Echtzeitbetriebssystemen | Frank Golatowski {Frank Golatowski Dblpidxddae}; Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}
+Flexible und Effiziente Kommunikationsunterstützung für die Programmierung von Rechnerverbunden | Jörg Cordsen {Jörg Cordsen Dblpefxcaf}
+Parallel Simulation of Oil Production using explicit and implicit Algorithms | Natalia Gennadievna Churbanova {Natalia Gennadievna Churbanova Dblpghxefa}; Marina A. Trapeznikova {Marina A. Trapeznikova Dblpdixefdc}
+Information Agency Framework: A Novel Architecture of Internet Information Service | Weifeng Lu {Weifeng Lu Dblpfbxciah}; Wei Li {Wei Li Dblpgexgacf}
+Architectural Issues and Preliminary Benchmarking of a Low-cost Network of Workstations based on Active Messages | Giovanni Chiola {Giovanni Chiola Dblpcxgiovannichiola}; Giuseppe Ciaccio {Giuseppe Ciaccio Dblpcxgciaccio}

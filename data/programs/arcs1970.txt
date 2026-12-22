@@ -1,0 +1,28 @@
+# ARCS 1970
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Rechnerstrukturen und Betriebsprogrammierung | Wolfgang Händler {Wolfgang Händler Dblpgbxffbh}
+Control Program Modelling Techniques | Heinrich A. Ernst {Heinrich A. Ernst Dblpdixbjec}
+Der Einfluß der Registerstruktur eines Zentralprozessors auf dessen Operationsgeschwindigkeit | P. Müller {P. Müller Dblpdbxgajf}
+Die Bedeutung interner Datensammlewege für die Rechnerarchitkektur | Helmut Berndt {Helmut Berndt Dblphjxbieg}
+Zur Parallelverarbeitung von arithmetischen Ausdrücken | K. Hager {K. Hager Dblpajxbije}
+Zur Wirksamkeit von "Look-Ahead" | Joachim Swoboda {Joachim Swoboda Dblpcjxcffe}
+Überlegungen beim Entwurf eines mikroprogrammmierten Kleinrechners | K. Ebbinghaus {K. Ebbinghaus Dblpjexecb}
+Verkehrstheoretische Untersuchungen für die Zugriffe von Rechnerkernen auf einen verschränkten Arbeitsspeicher | J. Hofmann {J. Hofmann Dblpiexbfhe}
+Struktur einer Rechenanlage mit der Fähigkeit zu adapativem Verhalten | Peter Paul Spies {Peter Paul Spies Dblpsxpeterpaulspies}
+Hardware-Messungen und ihre Anwendungen auf die Ermittlung von Befehlsstatstiken | Rainer Klar {Rainer Klar Dblpifxddgh}
+Software-Messungen von Prgorammparametern unter MASTER | M. Lange {M. Lange Dblpidxdeca}
+A Short History of Computer System Modeling and Measurements at the University of California, Los Angeles | Robert C. Uzgalis {Robert C. Uzgalis Dblpgjxdbfa}
+Laborautomation und Prozeßrechensysteme | Gerhard Krüger {Gerhard Krüger Dblpdixgfhj}
+Eine Taskorganisation für reaktionsschnelle Prozeßrechensysteme | Wulf Werum {Wulf Werum Dblpdaxca}; Jürgen Nehmer {Jürgen Nehmer Dblpnxjurgennehmer}
+Eine virtuelle Speicherorganisation für Prozeßrechner mit mittlerer Wortlänge | Jürgen Nehmer {Jürgen Nehmer Dblpnxjurgennehmer}; Wulf Werum {Wulf Werum Dblpdaxca}
+Anforderungen an Betriebssysteme für Prozeßrechner und Wege zu ihrer Realisierung | K. Herzog {K. Herzog Dblpfdxjje}
+Subrechnerkonzept, ein Weg zur Anpassung von Rechnerstrukturen an die systemtechnischen Eigenschaften von integrierten Großschaltungen | D. von der Pfordten {D. von der Pfordten Dblpadxbbff}; A. Deis {A. Deis Dblpagxcgja}
+Erfahrungen mit einer Implementierungssprache für Grundprogramme | Klaus Lagally {Klaus Lagally Dblpbgxdfhb}
+Über die EA-Programmierung bei einem Zweiprozessorsystem | Norbert Ramsperger {Norbert Ramsperger Dblpbhxfhc}
+Kommunkationsorientierte Datenverarbeitungsanlagen - Anforderungen und Realisierungsmöglichkeiten | F. Röscheisen {F. Röscheisen Dblpcgxcfai}
+Über die Realisierung der automatischen Programmunterbrechung aus der Sicht des Betriebssystems | Martin A. Graef {Martin A. Graef Dblpeixdda}
+Interrupt-Oganisation bei Realzeit-Datenverarbeitunsanlagen | M. Prasser {M. Prasser Dblpjgxcffb}
+Optimale Zuteilung von Rechnerkern und Arbeitsspeicher in einem einfachen Modell eines Teilnehmerrechensystems | Hans-Jürgen Küspert {Hans-Jürgen Küspert Dblpifxecia}
+Deadlock Problems in Computer Systems | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; M. J. Elphick {M. J. Elphick Dblpjhxca}; Arie Shoshani {Arie Shoshani Dblpsxarieshoshani}
+Ein Algorithmus zur Deadlock-Entdeckung | W. Witzel {W. Witzel Dblpbixeehf}

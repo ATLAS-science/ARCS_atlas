@@ -1,0 +1,29 @@
+# ARCS 2015
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://find.library.upatras.gr/Record/978-3-319-16086-3/Description (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 19 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Hardware | 
+Parallel-Operation-Oriented Optically Reconfigurable Gate Array | Takumi Fujimori {Takumi Fujimori Dblpbeaxcbgg}; Minoru Watanabe {Minoru Watanabe Dblpebxfgbf}
+SgInt: Safeguarding Interrupts for Hardware-Based I/O Virtualization for Mixed-Criticality Embedded Real-Time Systems Using Non Transparent Bridges | Daniel Münch {Daniel Münch Dblpbeaxdahc}; Michael Paulitsch {Michael Paulitsch Dblphjxddif}; Oliver Hanka {Oliver Hanka Dblpgjxhhcd}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+@session Design | 
+Exploiting Outer Loops Vectorization in High Level Synthesis | Marco Lattuada {Marco Lattuada Dblpghxcgfd}; Fabrizio Ferrandi {Fabrizio Ferrandi Dblpjdxghad}
+Processing-in-Memory: Exploring the Design Space | Marko Scrbak {Marko Scrbak Dblpbffxejga}; Mahzabeen Islam {Mahzabeen Islam Dblpbffxejea}; Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}; Mike Ignatowski {Mike Ignatowski Dblpadxcjeb}; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}
+Cache- and Communication-aware Application Mapping for Shared-cache Multicore Processors | Thomas Canhao Xu {Thomas Canhao Xu Dblpadxieaf}; Ville Leppänen {Ville Leppänen Dblplxvleppanen}
+@session Applications | 
+Parallelizing Convolutional Neural Networks on Intel $$^{\textregistered }$$ Many Integrated Core Architecture | Junjie Liu {Junjie Liu Dblpehxbbdfj}; Haixia Wang {Haixia Wang Dblpidxbfhfyb}; Dongsheng Wang {Dongsheng Wang Dblpcbxiebyc}; Yuan Gao {Yuan Gao Dblphgxcefc}; Zuofeng Li {Zuofeng Li Dblpfgxegge}
+Mobile Ecosystem Driven Dynamic Pipeline Adaptation for Low Power | Garo Bournoutian {Garo Bournoutian Dblpdgxcefc}; Alex Orailoglu {Alex Orailoglu Dblpoxalexorailoglu}
+FTRFS: A Fault-Tolerant Radiation-Robust Filesystem for Space Use | Christian M. Fuchs {Christian M. Fuchs Dblpbfjxifei}; Martin Langer {Martin Langer Dblpbfjxiebj}; Carsten Trinitis {Carsten Trinitis Dblpefxbcec}
+CPS-Xen: A Virtual Execution Environment for Cyber-Physical Applications | Boguslaw Jablkowski {Boguslaw Jablkowski Dblpbcfxgbje}; Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}
+@session Trust and Privacy | 
+Trustworthy Self-optimization in Organic Computing Environments | Nizar Msadek {Nizar Msadek Dblpbeaxifec}; Rolf Kiefhaber {Rolf Kiefhaber Dblpiaxihcf}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Improving Reliability and Endurance Using End-to-End Trust in Distributed Low-Power Sensor Networks | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Sergej Wildemann {Sergej Wildemann Dblpbfjxidcf}; Georg von Zengen {Georg von Zengen Dblpacxbaahg}; Sarah Edenhofer {Sarah Edenhofer Dblpbcgxbaad}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Lars C. Wolf {Lars C. Wolf Dblpwxlarscwolf}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Anonymous-CPABE: Privacy Preserved Content Disclosure for Data Sharing in Cloud | Sabitha S {Sabitha S Dblpbgaxafab}; M. S. Rajasree {M. S. Rajasree Dblpbaxeieb}
+@session Real-Time Issues | 
+A Synthesizable Temperature Sensor on FPGA Using DSP-Slices for Reduced Calibration Overhead and Improved Stability | Christopher Bartels {Christopher Bartels Dblpbfaxibhf}; Chao Zhang {Chao Zhang Dblpjexdabj}; Guillermo Payá-Vayá {Guillermo Payá-Vayá Dblpgexbfea}; Holger Blume {Holger Blume Dblphbxfaih}
+Virtualized Communication Controllers in Safety-Related Automotive Embedded Systems | Dominik Reinhardt {Dominik Reinhardt Dblpbdcxccbi}; Maximilian Güntner {Maximilian Güntner Dblpbfjxieaj}; Simon Obermeir {Simon Obermeir Dblpbfjxidji}
+Network Interface with Task Spawning Support for NoC-Based DSM Architectures | Aurang Zaib {Aurang Zaib Dblpigxbbagb}; Jan Heißwolf {Jan Heißwolf Dblpigxbabab}; Andreas Weichslgartner {Andreas Weichslgartner Dblpdexjjef}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+@session Best Papers Session | 
+Utility-Based Scheduling of (m, k) -Firm Real-Time Task Sets | Florian Kluge {Florian Kluge Dblpecxedai}; Markus Neuerburg {Markus Neuerburg Dblpbfjxieac}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+MESI-Based Cache Coherence for Hard Real-Time Multicore Systems | Sascha Uhrig {Sascha Uhrig Dblpcaxfffd}; Lillian Tadros {Lillian Tadros Dblpbfjxidhi}; Arthur Pyka {Arthur Pyka Dblpbdjxdddi}
+Allocation of Parallel Real-Time Tasks in Distributed Multi-core Architectures Supported by an FTT-SE Network | Ricardo Garibay-Martínez {Ricardo Garibay-Martínez Dblpbbjxhfjg}; Geoffrey Nelissen {Geoffrey Nelissen Dblpgcxhiac}; Luis Lino Ferreira {Luis Lino Ferreira Dblpjfxffha}; Luís Miguel Pinho {Luís Miguel Pinho Dblpigxfbjg}
+Speeding up Static Probabilistic Timing Analysis | Suzana Milutinovic {Suzana Milutinovic Dblpbfjxifba}; Jaume Abella {Jaume Abella Dblpjhxffee}; Damien Hardy {Damien Hardy Dblpaaxdfdj}; Eduardo Quiñones {Eduardo Quiñones Dblpcbxfjf}; Isabelle Puaut {Isabelle Puaut Dblpefxcjf}; Francisco J. Cazorla {Francisco J. Cazorla Dblpfcxbgcj}

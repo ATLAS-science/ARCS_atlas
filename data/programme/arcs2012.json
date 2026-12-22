@@ -1,0 +1,234 @@
+{
+ "year": 2012,
+ "source": "http://arcs2012.tum.de/arcs2012/program.php",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computing Systems Research Challenges Ahead: The HiPEAC Vision 2011/2012",
+     "authors": [
+      "Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Learning from experimental silicon like the SCC",
+     "authors": [
+      "Sebastian Steibl {Sebastian Steibl Dblpibxgbef}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Restoring Computing's former Glory",
+     "authors": [
+      "David I. August {David I. August Dblpbjxfacf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Robustness and Fault Tolerance",
+   "chairs": [
+    "Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Classification-Based Improvement of Application Robustness and Quality of Service in Probabilistic Computer Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case Study on Error Resilient Architectures for Wireless Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Dynamic Task Level Redundancy for OpenMP Fault Tolerance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power Aware Processing",
+   "chairs": [
+    "William Fornaciari {William Fornaciari Dblpbgxejej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Very Fast and Quasi-accurate Power-State-Based System-Level Power Modeling Methodology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static Task Mapping for Tiled Chip Multiprocessors with Multiple Voltage Islands",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Architecture for Power Management in Automotive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Processing",
+   "chairs": [
+    "Jürgen Teich {Jürgen Teich Dblptxjurgenteich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Invasive MPI on Intel's Single-Chip Cloud Computer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Low-Overhead Heuristic for Mixed Workload Resource Partitioning in Cluster-Based Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Execution Model on COTS Hardware",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Processor Cores",
+   "chairs": [
+    "Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design Principles for Synthesizable Processor Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HPC Performance Domains on Multi-core Processors with Virtualization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Generic and Non-intrusive Profiling Methodology for SystemC Multi-core Platform Simulation Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimization",
+   "chairs": [
+    "Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Task-Scheduling and Resource Management for GPU Accelerators in Medical Imaging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Approach for Performance Estimation of Hybrid Systems with FPGAs and GPUs as Coprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Work Stealing Strategies for Parallel Stream Processing in Soft Real-Time Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Space Exploration of Hybrid Ultra Low Power Branch Predictors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Communication and Memory",
+   "chairs": [
+    "Benno Stabernack {Benno Stabernack Dblpchxchhg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New Memory Organizations for 3D DRAM and PCMs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vertical Link On/Off Control Methods for Wireless 3-D NoCs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SADmote: A Robust and Cost-Effective Device for Environmental Monitoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Streamlined Network-on-Chip for Multicore Embedded Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Organic Computing: Status and Outlook",
+     "authors": [
+      "Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}",
+      "Sanaz Mostaghim {Sanaz Mostaghim Dblpjixghia}",
+      "Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Partial Reconfiguration of FPGAs in Practice - Tools and Applications",
+     "authors": [
+      "Dirk Koch {Dirk Koch Dblpgaxfjjd}",
+      "Jim Tørresen {Jim Tørresen Dblpagxcfha}",
+      "Christian Beckhoff {Christian Beckhoff Dblpjexedda}",
+      "Daniel Ziener {Daniel Ziener Dblpiixdaag}",
+      "Christopher Dennl {Christopher Dennl Dblpbfxbbaae}",
+      "Volker Breuer {Volker Breuer Dblpjhxbaief}",
+      "Jürgen Teich {Jürgen Teich Dblptxjurgenteich}",
+      "Michael Feilen {Michael Feilen Dblpecxbbaae}",
+      "Walter Stechele {Walter Stechele Dblpdhxddhe}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxkoenraaddebosschere": "b/KoenraadDeBosschere",
+  "Dblpibxgbef": "81/6145",
+  "Dblpbjxfacf": "19/5025",
+  "Dblpdfxihd": "35/873",
+  "Dblpbgxejej": "16/4949",
+  "Dblptxjurgenteich": "t/JurgenTeich",
+  "Dblpcixbabg": "28/1016",
+  "Dblpsxolafspinczyk": "s/OlafSpinczyk",
+  "Dblpchxchhg": "27/2776",
+  "Dblpjixghia": "98/6780",
+  "Dblpsxhartmutschmeck": "s/HartmutSchmeck",
+  "Dblpgaxfjjd": "60/5993",
+  "Dblpagxcfha": "06/2570",
+  "Dblpjexedda": "94/4330",
+  "Dblpiixdaag": "88/3006",
+  "Dblpbfxbbaae": "15/11004",
+  "Dblpjhxbaief": "97/10845",
+  "Dblpecxbbaae": "42/11004",
+  "Dblpdhxddhe": "37/3374"
+ }
+}

@@ -1,0 +1,35 @@
+# ARCS 2023
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# shown in the atlas of the workshop VERFE: Error Codes in and for Network Steganography
+# shown in the atlas of the workshop VERFE: Modified Cross Parity Codes for Adjacent Double Error Correction
+# programme: https://arcs-conference.org/history/arcs-2023 (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 19 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Reconfigurable technologies in HPC and data-centers. Challenges and opportunities | Dionisios N. Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}
+@keynote Optimizing the memory access path across the computing stack | Vasileios Karakostas {Vasileios Karakostas Dblpebxjgjd}
+@session Accelerating Neural Networks | 
+Energy Efficient LSTM Accelerators for Embedded FPGAs Through Parameterised Architecture Design | Chao Qian {Chao Qian Dblpchcxcchh}; Tianheng Ling {Tianheng Ling Dblpdeaxadig}; Gregor Schiele {Gregor Schiele Dblpjhxefje}
+A Comparative Study of Neural Network Compilers on ARMv8 Architecture | Theologos Anthimopulos {Theologos Anthimopulos Dblpdffxdbha}; Georgios Keramidas {Georgios Keramidas Dblpgfxbbad}; Vasilios I. Kelefouras {Vasilios I. Kelefouras Dblpfcxbaehb}; Iakovos Stamoulis {Iakovos Stamoulis Dblpecxbfda}
+@session Organic Computing Methodology (OC1) | 
+A Decision-Theoretic Approach for Prioritizing Maintenance Activities in Organic Computing Systems | Markus Görlich-Bucher {Markus Görlich-Bucher Dblpcfcxiigg}; Michael Heider {Michael Heider Dblpbiixjfei}; Tobias Ciemala {Tobias Ciemala Dblpdbexadib}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Predicting Physical Disturbances in Organic Computing Systems Using Automated Machine Learning | Markus Görlich-Bucher {Markus Görlich-Bucher Dblpcfcxiigg}; Michael Heider {Michael Heider Dblpbiixjfei}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Self-adaptive Diagnosis and Reconfiguration in ADNA-Based Organic Computing | Utkarsh Raj {Utkarsh Raj Dblpbjexghhd}; Simon Meckel {Simon Meckel Dblpcagxiaab}; Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Roman Obermaisser {Roman Obermaisser Dblpgexbbac}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+@session Computer Architecture Co-Design | 
+COMPESCE: A Co-design Approach for Memory Subsystem Performance Analysis in HPC Many-Cores | Antoni Portero {Antoni Portero Dblpcaxgaaf}; Carlos Falquez {Carlos Falquez Dblpdajxhhde}; Nam Ho {Nam Ho Dblpfjxjeag}; Polydoros Petrakis {Polydoros Petrakis Dblpbdfxhjeb}; Stepan Nassyr {Stepan Nassyr Dblpchixagac}; Manolis Marazakis {Manolis Marazakis Dblpjaxdhae}; Romain Dolbeau {Romain Dolbeau Dblpdjxejd}; Jorge Alejandro Nocua Cifuentes {Jorge Alejandro Nocua Cifuentes Dblpdffxdahh}; Luis Bertran Alvarez {Luis Bertran Alvarez Dblpdffxdaai}; Dirk Pleiter {Dirk Pleiter Dblphaxdceb}; Estela Suarez {Estela Suarez Dblpbdjxdjjb}
+Post-Silicon Customization Using Deep Neural Networks | Kevin Weston {Kevin Weston Dblpdafxafgh}; Vahid Janfaza {Vahid Janfaza Dblpbdhxjbfd}; Abhishek Taur {Abhishek Taur Dblpcgdxjidb}; Dhara Mungra {Dhara Mungra Dblpdffxcbbd}; Arnav Kansal {Arnav Kansal Dblpcgdxjhgd}; Mohamed Zahran {Mohamed Zahran Dblpdaxhiac}; Abdullah Muzahid {Abdullah Muzahid Dblpefxhbbf}
+@session Computer Architectures and Operating Systems | 
+TOSTING: Investigating Total Store Ordering on ARM | Lars Wrenger {Lars Wrenger Dblpdfbxfgge}; Dominik Töllner {Dominik Töllner Dblpdfbxfhhb}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}
+Back to the Core-Memory Age: Running Operating Systems in NVRAM only | Jonas Rabenstein {Jonas Rabenstein Dblpchbxgege}; Dustin T. Nguyen {Dustin T. Nguyen Dblpcfcxajgi}; Oliver Giersch {Oliver Giersch Dblpdaaxbeag}; Christian Eichler {Christian Eichler Dblpcabxbhje}; Timo Hönig {Timo Hönig Dblphfxbaigi}; Jörg Nolte {Jörg Nolte Dblpifxbijc}; Wolfgang Schröder-Preikschat {Wolfgang Schröder-Preikschat Dblpcgxgeii}
+Retrofitting AMD x86 Processors with Active Virtual Machine Introspection Capabilities | Thomas Dangl {Thomas Dangl Dblpcjxhib}; Stewart Sentanoe {Stewart Sentanoe Dblpcdaxbege}; Hans P. Reiser {Hans P. Reiser Dblpcixcffe}
+@session Organic Computing Applications 1 (OC2) | 
+Abstract Artificial DNA's Improved Time Bounds | Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+Evaluating the Comprehensive Adaptive Chameleon Middleware for Mixed-Critical Cyber-Physical Networks | Melanie Feist {Melanie Feist Dblpdbjxjfeh}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+CoLeCTs: Cooperative Learning Classifier Tables for Resource Management in MPSoCs | Klajd Zyla {Klajd Zyla Dblpdffxcdcj}; Florian Maurer {Florian Maurer Dblpeexbhhfyd}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+@session Hardware Acceleration | 
+Improved Condition Handling in CGRAs with Complex Loop Support | Ramon Wirsch {Ramon Wirsch Dblpcjhxeaej}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+FPGA-Based Network-Attached Accelerators - An Environmental Life Cycle Perspective | Fritjof Steinert {Fritjof Steinert Dblpchgxccfj}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
+Optimization of OLAP In-Memory Database Management Systems with Processing-In-Memory Architecture | Shima Hosseinzadeh {Shima Hosseinzadeh Dblpchgxcdba}; Amirhossein Parvaresh {Amirhossein Parvaresh Dblpdffxcfea}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+@session Organic Computing Applications 2 (OC3) | 
+Real-Time Data Transmission Optimization on 5G Remote-Controlled Units Using Deep Reinforcement Learning | Nikita Smirnov {Nikita Smirnov Dblpcggxhhdc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Autonomous Ship Collision Avoidance Trained on Observational Data | Raphael Schwinger {Raphael Schwinger Dblpdfexhjfb}; Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Towards Dependable Unmanned Aerial Vehicle Swarms Using Organic Computing | Jonas Diegelmann {Jonas Diegelmann Dblpdffxcfai}; Philipp Homann {Philipp Homann Dblpdcexdgai}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}

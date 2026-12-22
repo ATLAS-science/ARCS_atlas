@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:alejandro-david-velasco-dblpbfhxjaie, dblp: "157/9084"}
+  - {id: name:bartolomeo-montrucchio-dblpefxejhi, dblp: "45/4978"}
+  - {id: name:bernhard-seifert-dblpbbhxjaej, dblp: "117/9049"}
+  - {id: name:burkart-voss-dblpcbxgjfg, dblp: "21/6956"}
+  - {id: name:corrado-de-sio-dblpcdfxadch, dblp: "235/0327"}
+  - {id: name:david-merodio-codinachs-dblpaaxbaade, dblp: "00/10034"}
+  - {id: name:erik-dilger-dblpcfexgaeg, dblp: "254/6046"}
+  - {id: name:fabio-casini-dblphgxdgc, dblp: "76/362"}
+  - {id: name:frank-flederer-dblpbfexecaf, dblp: "154/4205"}
+  - {id: name:gabriele-sorrenti-dblpdhbxfabc, dblp: "371/5012"}
+  - {id: name:gasper-skvarc-bozic-dblpchaxdbbd, dblp: "270/3113"}
+  - {id: name:hannes-zollner-dblpchcxbeda, dblp: "272/1430"}
+  - {id: name:luca-sterpone-dblpggxdfai, dblp: "66/3508"}
+  - {id: name:ludovica-bozzoli-dblpcagxdaie, dblp: "206/3084"}
+  - {id: name:markus-p-plattner-dblpfcxijbd, dblp: "52/8913"}
+  - {id: name:martin-langer-dblpbfjxiebj, dblp: "159/8419"}
+  - {id: name:maurizio-rebaudengo-dblpdfxdcgc, dblp: "35/3262"}
+  - {id: name:monica-alderighi-dblpbaxgghc, dblp: "10/6672"}
+  - {id: name:rainer-gerlich-dblphexedde, dblp: "74/4334"}
+  - {id: name:ralf-gerlich-dblphaxcdgb, dblp: "70/2361"}
+  - {id: name:sabine-ott-dblpcgixcbjj, dblp: "268/2199"}
+  - {id: name:sarah-azimi-dblpbgjxjcfb, dblp: "169/9251"}
+  - {id: name:sebastian-wenzel-dblpccjxhfjf, dblp: "229/7595"}
+  - {id: name:sergio-d-angelo-dblpaexhba, dblp: "04/710"}
+  - {id: name:sergio-montenegro-dblpgjxfhgeyb, dblp: "69/5764-1"}
+  - {id: name:tanja-eraerds-dblpchaxdejc, dblp: "270/3492"}
+  - {id: name:thomas-unterlinner-dblpchaxcjce, dblp: "270/2924"}
+  - {id: name:tim-helfers-dblpdcxebaa, dblp: "32/4100"}

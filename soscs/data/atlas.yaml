@@ -1,0 +1,23 @@
+# Settings of the SOS in Physics and CS atlas. It has no repository of its own: it lives in the folder soscs/ of the ARCS atlas,
+# and its page is docs/soscs/ (build: ATLAS_SUB=soscs).
+id: soscs
+short: "SOS in Physics and CS"
+name: "Workshop on Self-organizing Systems in Physics and Computer Science"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/soscs/
+intro: >-
+  Every circle is a person who took part in SOS in Physics and CS, the Workshop on Self-organizing Systems in Physics and Computer Science:
+  a workshop on order that appears by itself: how many simple parts, such as ants or molecules, together do something clever without a chief.
+  It met with ARCS 2004.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

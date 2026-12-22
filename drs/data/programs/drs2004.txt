@@ -1,0 +1,15 @@
+# DRS 2004, held with ARCS 2004
+# source: https://dl.gi.de/handle/20.500.12116/29355; https://dblp.org/rec/conf/arcs/KasprzykK04; https://dblp.org/rec/conf/arcs/NiyonkuruZ04; https://dblp.org/rec/conf/arcs/PionteckSSKG04; https://dblp.org/rec/conf/arcs/ThomasB04; https://dblp.org/rec/conf/arcs/LangeM04; https://dblp.org/rec/conf/arcs/HechtTKZ04; https://dblp.org/rec/conf/arcs/Danne04; https://dblp.org/rec/conf/arcs/BobdaAT04; https://dblp.org/rec/conf/arcs/SchneiderK04; https://dblp.org/rec/conf/arcs/StecheleHH04; https://dblp.org/rec/conf/arcs/KaltePR04 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Verbesserte Hardware-Software-Partitionierung für Adaptive Computer | Nico Kasprzyk {Nico Kasprzyk Dblpdexhbh}; Andreas Koch {Andreas Koch Dblpiexbjeiyb}
+Evaluation of Run-Time Reconfiguration for General-Purpose Computing | Adronis Niyonkuru {Adronis Niyonkuru Dblpgexcii}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Integration dynamisch rekonfigurierbarer Funktionseinheiten in Prozessoren | Thilo Pionteck {Thilo Pionteck Dblpfcxifb}; Thomas Stiefmeier {Thomas Stiefmeier Dblpgaxbdhb}; Thorsten Staake {Thorsten Staake Dblpefxfgee}; Lukusa D. Kabulepa {Lukusa D. Kabulepa Dblphfxcgh}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Aufbau- und Strukturkonzepte einer adaptive multigranularen rekonfigurierbaren Hardwarearchitektur | Alexander Thomas {Alexander Thomas Dblpcfxfgab}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}
+Hyperreconfigurable Architectures as Flexible Control Systems | Sebastian Lange {Sebastian Lange Dblpaixejhd}; Martin Middendorf {Martin Middendorf Dblpmxmartinmiddendorf}
+Network-on-Chip basierende Laufzeitsysteme für dynamische rekonfigurierbare Hardware | Ronald Hecht {Ronald Hecht Dblpbexdjgc}; Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}; Stephan Kubisch {Stephan Kubisch Dblpegxcdch}; Elmar Zeeb {Elmar Zeeb Dblpfixbfci}
+Operating Systems for FPGA Based Computers and Their Memory | Klaus Danne {Klaus Danne Dblpjfxfgei}
+Generation of Distributed Arithmetic Designs for Reconfigurable Application | Christophe Bobda {Christophe Bobda Dblpbxchristophebobda}; Ali Ahmadinia {Ali Ahmadinia Dblphaxfai}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Wiederverwendungsgerechte Codegenerierung von FEC-Applikationen für dynamisch rekonfigurierbare Systeme | Jörg Schneider {Jörg Schneider Dblpbixffhh}; Vincent Kotzsch {Vincent Kotzsch Dblpcbxbbbf}
+Towards a Dynamically Reconfigurable System-on-Chip Platform for Video Signal Processing | Walter Stechele {Walter Stechele Dblpdhxddhe}; Stephan Herrmann {Stephan Herrmann Dblpgbxcidhyc}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Leistungsbewertung unterschiedlicher Einbettungsvariaten dynamisch rekonfigurierbarer Hardware | Heiko Kalte {Heiko Kalte Dblpfdxgceb}; Mario Porrmann {Mario Porrmann Dblpdhxeggd}; Ulrich Rückert {Ulrich Rückert Dblpdgxdijdyb}

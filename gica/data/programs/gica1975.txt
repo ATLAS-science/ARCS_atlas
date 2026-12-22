@@ -1,0 +1,21 @@
+# GI Workshop Computer Architecture 1975
+# source: https://dblp.org/db/conf/arcs/arcs1975.html; https://dblp.org/rec/conf/arcs/Zuse75; https://dblp.org/rec/conf/arcs/Boulaye75; https://dblp.org/rec/conf/arcs/Grimsdale75; https://dblp.org/rec/conf/arcs/GiloiB75; https://dblp.org/rec/conf/arcs/BerklingK75; https://dblp.org/rec/conf/arcs/Schindler75; https://dblp.org/rec/conf/arcs/LeilichKZ75; https://dblp.org/rec/conf/arcs/Enslow75; https://dblp.org/rec/conf/arcs/Sayre75; https://dblp.org/rec/conf/arcs/Anlauff75; https://dblp.org/rec/conf/arcs/Schecher75; https://dblp.org/rec/conf/arcs/Senger75; https://dblp.org/rec/conf/arcs/HandlerHS75; https://dblp.org/rec/conf/arcs/Chen75; https://dblp.org/rec/conf/arcs/Kluge75; https://dblp.org/rec/conf/arcs/MiesS75; https://dblp.org/rec/conf/arcs/Licht75 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Rediscovery of buried ideas from the pioneer age of computers | Konrad Zuse {Konrad Zuse Dblpzxkonradzuse}
+Structured design for structured architecture | Guy G. Boulaye {Guy G. Boulaye Dblpjcxda}
+Computer architectures for the interpretation of high-level languages | Richard L. Grimsdale {Richard L. Grimsdale Dblpihxdghb}
+Some aspects of the STARLET project | Wolfgang K. Giloi {Wolfgang K. Giloi Dblpcexebhe}; Helmut K. Berg {Helmut K. Berg Dblpeaxcajh}
+A concept for hardwired main storage management | Klaus J. Berkling {Klaus J. Berkling Dblpabxhig}; Werner E. Kluge {Werner E. Kluge Dblpdexcgi}
+A virtual memory organisation based on a multi-activity drum | Sigram Schindler {Sigram Schindler Dblpihxbehj}
+Content addressing in data bases by special peripheral hardware: a proposal called "Suchrechner" | Hans-Otto Leilich {Hans-Otto Leilich Dblpgixhadf}; Ingo H. Karlowsky {Ingo H. Karlowsky Dblpbbxfiic}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Multiprocessors and other parallel systems - an introduction and overview | Philip H. Enslow Jr. {Philip H. Enslow Jr. Dblpeixchgi}
+STARAN: An associative approach to multiprocessor architecture | Gordon E. Sayre {Gordon E. Sayre Dblpecxbfjh}
+Design of a hierarchical multiprocessor system for multilevel parallel computation | Heidi Anlauff {Heidi Anlauff Dblpdbxfagd}
+The connection of an associative pipeline with a cache memory | Heinz Schecher {Heinz Schecher Dblpbexbjbc}
+A processor system for multi-processing | Detlef Senger {Detlef Senger Dblpcdxfbjh}
+A general purpose array with a broad spectrum of applications | Wolfgang Händler {Wolfgang Händler Dblpgbxffbh}; Fridolin Hofmann {Fridolin Hofmann Dblpffxcbah}; Hans Jürgen Schneider {Hans Jürgen Schneider Dblpafxfejf}
+Magnetic bubbles as a computer technology | Tien Chi Chen {Tien Chi Chen Dblpefxgcdf}
+On the problem of fast random and sequential data access in shift register memories | Werner E. Kluge {Werner E. Kluge Dblpdexcgi}
+On pipeline realisations of dynamic memories | Paul Mies {Paul Mies Dblpadxghjj}; Dieter Schütt {Dieter Schütt Dblpifxfic}
+A fast access algorithm for cellular dynamic memories | Ulrich Licht {Ulrich Licht Dblpdjxed}

@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,1975,session,Papers,,,,gica1975.txt
+1,1975,paper,Rediscovery of buried ideas from the pioneer age of computers,Konrad Zuse,Papers,,gica1975.txt
+1,1975,paper,Structured design for structured architecture,Guy G. Boulaye,Papers,,gica1975.txt
+1,1975,paper,Computer architectures for the interpretation of high-level languages,Richard L. Grimsdale,Papers,,gica1975.txt
+1,1975,paper,Some aspects of the STARLET project,Wolfgang K. Giloi; Helmut K. Berg,Papers,,gica1975.txt
+1,1975,paper,A concept for hardwired main storage management,Klaus J. Berkling; Werner E. Kluge,Papers,,gica1975.txt
+1,1975,paper,A virtual memory organisation based on a multi-activity drum,Sigram Schindler,Papers,,gica1975.txt
+1,1975,paper,"Content addressing in data bases by special peripheral hardware: a proposal called ""Suchrechner""",Hans-Otto Leilich; Ingo H. Karlowsky; Hans Christoph Zeidler,Papers,,gica1975.txt
+1,1975,paper,Multiprocessors and other parallel systems - an introduction and overview,Philip H. Enslow Jr.,Papers,,gica1975.txt
+1,1975,paper,STARAN: An associative approach to multiprocessor architecture,Gordon E. Sayre,Papers,,gica1975.txt
+1,1975,paper,Design of a hierarchical multiprocessor system for multilevel parallel computation,Heidi Anlauff,Papers,,gica1975.txt
+1,1975,paper,The connection of an associative pipeline with a cache memory,Heinz Schecher,Papers,,gica1975.txt
+1,1975,paper,A processor system for multi-processing,Detlef Senger,Papers,,gica1975.txt
+1,1975,paper,A general purpose array with a broad spectrum of applications,Wolfgang Händler; Fridolin Hofmann; Hans Jürgen Schneider,Papers,,gica1975.txt
+1,1975,paper,Magnetic bubbles as a computer technology,Tien Chi Chen,Papers,,gica1975.txt
+1,1975,paper,On the problem of fast random and sequential data access in shift register memories,Werner E. Kluge,Papers,,gica1975.txt
+1,1975,paper,On pipeline realisations of dynamic memories,Paul Mies; Dieter Schütt,Papers,,gica1975.txt
+1,1975,paper,A fast access algorithm for cellular dynamic memories,Ulrich Licht,Papers,,gica1975.txt

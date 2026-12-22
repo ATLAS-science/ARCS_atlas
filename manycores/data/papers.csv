@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,session,Invited talks,,,,manycores2009.txt
+1,2009,keynote,The HiPEAC2 roadmap,Koen De Bosschere,Invited talks,,manycores2009.txt
+1,2009,session,Papers,,,,manycores2009.txt
+1,2009,paper,Towards Models for Many-Cores: The Case for the Reconfigurable Mesh,Heiner Giefers; Marco Platzner,Papers,,manycores2009.txt
+1,2009,paper,Investigation of Shared L2 Cache on Many-Core Processors,Marco A. Z. Alves; Henrique C. Freitas; Philippe O. A. Navaux,Papers,,manycores2009.txt
+1,2009,paper,Performance Evaluation of SAT-Based ATPG on Multi-Core Architectures,Alejandro Czutro; Bernd Becker; Ilia Polian,Papers,,manycores2009.txt
+1,2009,paper,A Case Study on Multi-Core Programming Using Threading Building Blocks,Philipp Kegel; Maraike Schellmann; Sergei Gorlatch,Papers,,manycores2009.txt

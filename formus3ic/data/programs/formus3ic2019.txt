@@ -1,0 +1,19 @@
+# FORMUS3IC 2019 (4th FORMUS3IC), held with ARCS 2019
+# source: https://www.vde-verlag.de/books/564957/arcs-2019.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dietmar Fey {Dietmar Fey Dblpajxehch} [organizer]; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg} [organizer]
+@session Papers | 
+Semantic Synergy Exploration in Interface Description Models of Heterogeneous Vehicle Frameworks: Towards Automotive Meta Interface Description Model | Sangita De {Sangita De Dblpcecxeahh}; Michael Niklas {Michael Niklas Dblpcecxecaj}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}; Premek Brada {Premek Brada Dblpccxgdbe}
+Measuring Safety Critical Latency Sources using Linux Kernel eBPF Tracing | Ludwig Thomeczek {Ludwig Thomeczek Dblpcdfxbfia}; Andreas Attenberger {Andreas Attenberger Dblphfxbaida}; Johannes Kolb {Johannes Kolb Dblpbgcxifgf}; Václav Matoušek {Václav Matoušek Dblpchxggec}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+On Solving Task Allocation and Schedule Generation for Time-Triggered LET Systems using Constraint Programming | Erjola Lalo {Erjola Lalo Dblpcfdxhiij}; Raphael Weber {Raphael Weber Dblpfcxbcb}; Andreas Sailer {Andreas Sailer Dblpbfdxbcbe}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}; Christian Siemers {Christian Siemers Dblpbfxdbbh}
+Identification of WCET Analysis Parameters for Asynchronous I/O Processing in MCUs | Georg Seifert {Georg Seifert Dblpcagxbbhg}; Andreas Schwierz {Andreas Schwierz Dblpbcaxfcdd}
+Utilizing PYNQ for Accelerating Image Processing Functions in ADAS Applications | Konrad Häublein {Konrad Häublein Dblpbfjxbhbg}; Wolfgang Brückner {Wolfgang Brückner Dblpbigxjjfh}; Steffen Vaas {Steffen Vaas Dblpbhfxegcj}; Sebastian Rachuj {Sebastian Rachuj Dblpcbhxcgcg}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Work in Progress: Security Analysis for Safety-critical Systems: Smart Grid and IoT | Katrin Neubauer {Katrin Neubauer Dblpiaxiijc}; Sebastian Fischer {Sebastian Fischer Dblphexdhefyc}; Rudolf Hackenberg {Rudolf Hackenberg Dblpcfaxbehi}
+Towards Key Management Challenges in the Smart Grid | Sebastian Renner {Sebastian Renner Dblpchaxdcgi}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Parallel Programming in Real-Time Systems | Michael Schmid {Michael Schmid Dblpbbixhgeeyc}; Florian Fritz {Florian Fritz Dblpbicxaceg}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Control Flow Errors: A Discussion of Different Injection Strategies | Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Evaluating HSA-Compatible Heterogeneous Systems for ADAS Applications | Wolfgang Bauer {Wolfgang Bauer Dblpagxdcdf}; Philipp Holzinger {Philipp Holzinger Dblpbihxijhd}; Sebastian Rachuj {Sebastian Rachuj Dblpcbhxcgcg}; Konrad Häublein {Konrad Häublein Dblpbfjxbhbg}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Synchronization Techniques for Parallel Redundant Execution of Applications | Christian Nagengast; Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Software-Based Triple Modular Redundancy with Fault-Tolerant Replicated Voters | Kerstin Weiherer; Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+A Measure of Confidence of Artificial Neural Network Classifiers | Andreas Gschossmann; Simon Jobst {Simon Jobst Dblpcgcxiheg}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}; Rudolf Bierl {Rudolf Bierl Dblpcgcxjbaf}

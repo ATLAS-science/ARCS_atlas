@@ -1,0 +1,16 @@
+# DRS 2006, held with ARCS 2006
+# source: https://dblp.org/db/conf/arcs/arcs2006w.html; https://dblp.org/rec/conf/arcs/Tanurhan06; https://dblp.org/rec/conf/arcs/ClausMS06; https://dblp.org/rec/conf/arcs/RullmannM06; https://dblp.org/rec/conf/arcs/KohlerZZS06; https://dblp.org/rec/conf/arcs/HinkelmannZG06; https://dblp.org/rec/conf/arcs/DobrichH06; https://dblp.org/rec/conf/arcs/Kebschull06; https://dblp.org/rec/conf/arcs/KohD06; https://dblp.org/rec/conf/arcs/MajerABT06; https://dblp.org/rec/conf/arcs/DittmannH06; https://dblp.org/rec/conf/arcs/BergmannWHC06; https://dblp.org/rec/conf/arcs/FakhreddineA06 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+IP security and future of reconfigurability in FPGAs | Yankin Tanurhan {Yankin Tanurhan Dblpfixhab}
+Combitgen: A new approach for creating partial bitstreams in Virtex-II Pro | Christopher Claus {Christopher Claus Dblpbbxchic}; Florian Helmut Müller {Florian Helmut Müller Dblpdixbaf}; Walter Stechele {Walter Stechele Dblpdhxddhe}
+Design and Implementation of Reconfigurable Tasks with Minimum Reconfiguration Overhead | Markus Rullmann {Markus Rullmann Dblpacxecfd}; Renate Merker {Renate Merker Dblpgjxfgde}
+Prototyping and Application Development Framework for Dynamically Reconfigurable DSP Architectures | Steffen Köhler {Steffen Köhler Dblpbcxcfhi}; Martin Zimmerling {Martin Zimmerling Dblpbixfffg}; Martin Zabel {Martin Zabel Dblpcjxgaae}; Rainer G. Spallek {Rainer G. Spallek Dblpgexghdf}
+A metric for the energy-efficiency of dynamically reconfigurable systems | Heiko Hinkelmann {Heiko Hinkelmann Dblpddxeabc}; Peter Zipf {Peter Zipf Dblpzxpeterzipf}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}
+Predicting Hardware Acceleration Through Object Caching in AMIDAR Processors | Stefan Döbrich {Stefan Döbrich Dblpddxbgaj}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+Applications of FPGA Reconfiguration for Experiments in High Energy Physics | Udo Kebschull {Udo Kebschull Dblpicxedj}
+COMMA: A Communications Methodology for Dynamic Module-based Reconfiguration of FPGAs | Shannon Koh {Shannon Koh Dblpefxiie}; Oliver Diessel {Oliver Diessel Dblpbcxdhhj}
+A Flexible Reconfiguration Manager for the Erlangen Slot Machine | Mateusz Majer {Mateusz Majer Dblpjbxciha}; Ali Ahmadinia {Ali Ahmadinia Dblphaxfai}; Christophe Bobda {Christophe Bobda Dblpbxchristophebobda}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Clock Frequency Variation of Partially Reconfigurable Systems | Florian Dittmann {Florian Dittmann Dblpeexfbhfyb}; Tales Heimfarth {Tales Heimfarth Dblpdcxjgh}
+A Process Model for Hardware Modules in Reconfigurable System-on-Chip | Neil W. Bergmann {Neil W. Bergmann Dblpagxfeac}; John A. Williams {John A. Williams Dblpebxcbcf}; Jie Han {Jie Han Dblpajxcgcb}; Yi Chen {Yi Chen Dblpejxgfhe}
+An efficient on-line Approach for on-chip HW/SW partitioner and scheduler | Fakhreddine Ghaffari {Fakhreddine Ghaffari Dblpidxdehi}; Michel Auguin {Michel Auguin Dblpcgxeggh}

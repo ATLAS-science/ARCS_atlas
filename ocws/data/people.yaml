@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:alexander-klandt-dblpefxfhfd, dblp: "45/5753"}
+  - {id: name:andreas-herkersdorf-dblpgcxfjii, dblp: "62/5988"}
+  - {id: name:bettina-kruger-dblphfxcdfg, dblp: "75/2356"}
+  - {id: name:christian-gabriel-dblphaxfdf, dblp: "70/535"}
+  - {id: name:claus-peter-alberts-dblpegxfbec, dblp: "46/5142"}
+  - {id: name:daniel-schmidt-dblpccxbjgfyd, dblp: "22/1965-3"}
+  - {id: name:dietmar-fey-dblpajxehch, dblp: "09/4727"}
+  - {id: name:erhardt-barth-dblpjaxefcj, dblp: "90/4529"}
+  - {id: name:falko-dressler-dblpdxfalkodressler, dblp: "d/FalkoDressler"}
+  - {id: name:gabriel-mihai-lipsa-dblpdaxbjaa, dblp: "30/1900"}
+  - {id: name:gabriele-peters-dblppxgabrielepeters, dblp: "p/GabrielePeters"}
+  - {id: name:gerhard-fuchs-dblpcixccdh, dblp: "28/2237"}
+  - {id: name:jan-schultze-dblpfaxcec, dblp: "50/242"}
+  - {id: name:jan-t-kim-dblpjfxebha, dblp: "95/4170"}
+  - {id: name:jeremias-spiegel-dblpbjxgacd, dblp: "19/6023"}
+  - {id: name:joachim-denzler-dblpdxjoachimdenzler, dblp: "d/JoachimDenzler"}
+  - {id: name:jurgen-thyen-dblpcfxgcfg, dblp: "25/6256"}
+  - {id: name:markus-briese-dblpfaxgeac, dblp: "50/6402"}
+  - {id: name:martina-vaupel-dblpfjxgcbb, dblp: "59/6211"}
+  - {id: name:olaf-kahler-dblphjxgibb, dblp: "79/6811"}
+  - {id: name:oliver-bringmann-dblpagxgied, dblp: "06/6843"}
+  - {id: name:paul-lukowicz-dblplxpaullukowicz, dblp: "l/PaulLukowicz"}
+  - {id: name:peter-dittrich-dblpdxpeterdittrich, dblp: "d/PeterDittrich"}
+  - {id: name:peter-voss-dblpecxccia, dblp: "42/2280"}
+  - {id: name:qing-zhu-dblphexjgd, dblp: "74/963"}
+  - {id: name:reinhard-german-dblpagxdfab, dblp: "06/3501"}
+  - {id: name:sebastian-entian-dblpiaxjie, dblp: "80/984"}
+  - {id: name:theo-ungerer-dblpuxtheoungerer, dblp: "u/TheoUngerer"}
+  - {id: name:thomas-leopold-dblpiaxgfda, dblp: "80/6530"}
+  - {id: name:walter-stechele-dblpdhxddhe, dblp: "37/3374"}
+  - {id: name:wolfgang-rosenstiel-dblprxwrosenstiel, dblp: "r/WRosenstiel"}
+  - {id: name:wolfgang-trumler-dblpfdxjig, dblp: "53/986"}
+  - {id: name:zhiqiang-gao-dblpeaxfebh, dblp: "40/5417"}

@@ -1,0 +1,13 @@
+# FORMUS3IC 2017 (2nd FORMUS3IC), held with ARCS 2017
+# source: https://www.vde-verlag.de/proceedings-de/564395014.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dietmar Fey {Dietmar Fey Dblpajxehch} [organizer]; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg} [organizer]
+@session Papers | 
+Evaluation of a Processor Simulator Exemplified by a Radar Processing Algorithm | Sebastian Rachuj {Sebastian Rachuj Dblpcbhxcgcg}; Christian Hartmann {Christian Hartmann Dblpecxfaecyd}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Massive Parallelization of Real-World Automotive Real-Time Software by GPGPU | Christoph Hartmann {Christoph Hartmann Dblphjxfbcg}; Ulrich Margull {Ulrich Margull Dblpbdxfihe}; Ralph Mader {Ralph Mader Dblpbcjxhfhf}; Lothar Michel; Christos Ebert
+A Survey of Parallel Hard-Real Time Scheduling on Task Models and Scheduling Approaches | Tobias Langer {Tobias Langer Dblpchbxgbbd}; Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+A survey of fault tolerance approaches on different architecture levels | Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Tobias Langer {Tobias Langer Dblpchbxgbbd}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Performance and Freedom From Interference - a contradiction in embedded automotive multi-core applications? | Andre Goebel; Ralph Mader {Ralph Mader Dblpbcjxhfhf}; Ovidiu Tripon
+A Methodology to Estimate the Energy Consumption and Processing Time for Image Processing Algorithms in Advanced Driver Assistance Systems | Christian Hartmann {Christian Hartmann Dblpecxfaecyd}; Christian Widerspick; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Estimation of Time Behavior of Selected Autonomous Driving Algorithms using GPGPU-Sim | Christian Widerspick; Christian Hartmann {Christian Hartmann Dblpecxfaecyd}; Dietmar Fey {Dietmar Fey Dblpajxehch}

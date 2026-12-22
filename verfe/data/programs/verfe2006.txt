@@ -1,0 +1,15 @@
+# VERFE 2006, held with ARCS 2006
+# source: https://dblp.org/db/conf/arcs/arcs2006w.html; https://dblp.org/rec/conf/arcs/IllgenO06; https://dblp.org/rec/conf/arcs/LimbourgK06; https://dblp.org/rec/conf/arcs/GalkeKV06; https://dblp.org/rec/conf/arcs/Fechner06; https://dblp.org/rec/conf/arcs/KellerM06; https://dblp.org/rec/conf/arcs/BenesonFHKP06; https://dblp.org/rec/conf/arcs/DomokosM06; https://dblp.org/rec/conf/arcs/LukawskiS06; https://dblp.org/rec/conf/arcs/TrawczynskiSZ06; https://dblp.org/rec/conf/arcs/AdemajKGSH06; https://dblp.org/rec/conf/arcs/TrikaliotisD06 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Challenges and Trends in the Engineering of Automatic Systems | Thomas Illgen {Thomas Illgen Dblpiexgbac}; Stefan Ortmann {Stefan Ortmann Dblphhxgfae}
+Predicting Imprecise Failure Rates from Similar Components: A Case Study Using Neural Networks and Gaussian Procedures | Philipp Limbourg {Philipp Limbourg Dblpgfxfcga}; Hans-Dieter Kochs {Hans-Dieter Kochs Dblpebxdidj}
+Logic Self Repair | Christian Galke {Christian Galke Dblpdcxcbjj}; René Kothe {René Kothe Dblpbcxfcch}; Heinrich Theodor Vierhaus {Heinrich Theodor Vierhaus Dblpgexbchf}
+Microcode with Embedded Timing Constraints | Bernhard Fechner {Bernhard Fechner Dblpeixfcab}
+Error-Correcting Codes in Steganography | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Johannes Magauer {Johannes Magauer Dblpbixgcff}
+Safety, Liveness, and Information Flow: Dependability Revisited | Zinaida Benenson {Zinaida Benenson Dblpbxzbenenson}; Felix C. Freiling {Felix C. Freiling Dblpfxfcfreiling}; Thorsten Holz {Thorsten Holz Dblphxthorstenholz}; Dogan Kesdogan {Dogan Kesdogan Dblpcbxbdce}; Lucia Draque Penso {Lucia Draque Penso Dblppxluciadpenso}
+Automated Construction of Dependability Models by Aspect-Oriented Modeling and Model Transformation | Péter Domokos {Péter Domokos Dblpabxfhei}; István Majzik {István Majzik Dblpeaxcabd}
+Software Functional Fault Injector for SDDS | Grzegorz Lukawski {Grzegorz Lukawski Dblpaexfaja}; Krzysztof Sapiecha {Krzysztof Sapiecha Dblpbcxegfh}
+Dependability Evaluation of Real-Time Network Interfaces | Dawid Trawczynski {Dawid Trawczynski Dblphcxfhje}; Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; Janusz Zalewski {Janusz Zalewski Dblpjdxgdcj}
+Fault-Tolerant Time-Triggered Ethernet Configuration with Star Topology | Astrit Ademaj {Astrit Ademaj Dblpgcxbjhc}; Hermann Kopetz {Hermann Kopetz Dblpkxhermannkopetz}; Petr Grillinger {Petr Grillinger Dblpbgxdaie}; Klaus Steinhammer {Klaus Steinhammer Dblpgcxgdcb}; Alexander Hanzlik {Alexander Hanzlik Dblpfexghaf}
+Utilizing a Fault-Tolerance Protocol for Colocating Interfering Cells in a Wireless Network | Spiro Trikaliotis {Spiro Trikaliotis Dblpegxcfci}; Jörg Diederich {Jörg Diederich Dblpehxefhhyc}

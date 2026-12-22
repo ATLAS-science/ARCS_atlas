@@ -1,0 +1,31 @@
+# ARCS 1986
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Multi-Prozessoren: Effizienz und Fehlertoleranz | Wolfgang Händler {Wolfgang Händler Dblpgbxffbh}
+Ein modulares homogenes Multiprozessorsystem mit privaten Instruktions-Cache-Speichern | Wilhelm E. Haller {Wilhelm E. Haller Dblpadxjdh}
+Systematischer Entwurf eines 32-Bit Mikroprozessors als Ausbildungsaufgabe | Franz J. Rammig {Franz J. Rammig Dblprxfranzjoseframmig}
+Flagorientierte Arithmetik-Logik-Einheiten für Inhaltsadressierbare Daten | Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}
+Der Instrumentenrechner der Halley Multicolour Camera | E. Krahn {E. Krahn Dblphfxeaje}; Fritz Gliem {Fritz Gliem Dblpefxebdc}; Harald Michalik {Harald Michalik Dblpcixbaij}; Peter Rüffer {Peter Rüffer Dblpfaxdfih}
+Ein Assoziativprozessor auf der Basis eines modularen vollparallelen Assoziativspeicherfeldes | Georg Roll {Georg Roll Dblphjxfhbf}; Michael Strugala {Michael Strugala Dblphjxebah}; Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+MUTABOR, ein Co-Prozessor zur objektorientierten Speicherverwaltung | Jörg Kaiser {Jörg Kaiser Dblpcgxfddj}; Reinhold Kröger {Reinhold Kröger Dblpfdxcjad}; Edgar Nett {Edgar Nett Dblpefxfdii}
+Entwurf eines Betriebssystems mit Selfchecking-Eigenschaften | Andreas Damm {Andreas Damm Dblpafxcheh}
+Recovery Management in a Transaction Oriented Distributed Operating System | Jörg Kaiser {Jörg Kaiser Dblpcgxfddj}; Reinhold Kröger {Reinhold Kröger Dblpfdxcjad}; Edgar Nett {Edgar Nett Dblpefxfdii}
+Mehrprozessor-Datenbanksysteme - Ein Überblick über die wichtigsten Entwurfsprobleme | Andreas Reuter {Andreas Reuter Dblprxareuter}
+DB-Sharing vs. DB-Distribution, die Frage nach dem Systemkonzept künftiger DB/DC-Systeme | Theo Härder {Theo Härder Dblphxtheoharder}
+Nah gekoppelte Rechnerarchitekturen für ein DB-Sharing System | Erhard Rahm {Erhard Rahm Dblprxerahm}
+Kooperierende Transaktionensysteme: Vorausschau auf eine Nutzungsform globaler Rechnernetze | Jürgen M. Janas {Jürgen M. Janas Dblpjixfhba}; Hans-Rüdiger Wiehle {Hans-Rüdiger Wiehle Dblpeexcaid}
+Grundzüge eines Vorschlags zur Erweiterung des KDCS-TAS-Kerns für die verteilte Transaktionsverarbeitung | Jörg Gonschorek {Jörg Gonschorek Dblpdexebic}; H. Sattler {H. Sattler Dblpjdxdcad}
+Object-Oriented Synchronization in Distributed Multi-Processor Systems | Stefan Jähnichen {Stefan Jähnichen Dblpjxstefanjahnichen}; Clemens Kordecki {Clemens Kordecki Dblpggxcgdb}
+Ein Modularisierungskonzept für parallele Systeme | Johannes Röhrich {Johannes Röhrich Dblpgcxgahd}
+Verwendungsschnittstellen zur Beschreibung modulstrukturierter, verteilter Systeme und ihr Einsatz beim Entwurf | Uwe Baumgarten {Uwe Baumgarten Dblpbdxbbjg}
+Degradble Computer Ssytems: Performance and Reliability Trade-offs during Design | Halim M. Khelalfa {Halim M. Khelalfa Dblpeexgbgc}; Anneliese von Mayrhauser {Anneliese von Mayrhauser Dblpaxannelieseamschlerandrews}
+Reliability Aspects of the Smallest Self-Diagnosable Distributed System Monitor | Winfrid G. Schneeweiss {Winfrid G. Schneeweiss Dblpabxdafc}
+Über hardware-implementierbare Fehlertoleranz bei industriellen Automatisierungssystemen mit sehr hoch integrierten Prozessoren | Albrecht Weinert {Albrecht Weinert Dblpaaxbicd}
+@invited Trends in Local Communication Systems | Karl Kümmerle {Karl Kümmerle Dblpdfxfcdb}
+HOLOLINK: Ein konfliktfreies, holographisches Verbindungsnetzwerk hoher Übertragungsbandbreite für hochparallele Rechensysteme | Dirk Heger {Dirk Heger Dblpddxfhif}; P.-J. Becker {P.-J. Becker Dblpiexeddb}; H. Bolle {H. Bolle Dblpihxefdj}; W. Heil {W. Heil Dblpfgxfcd}; P. Peschke {P. Peschke Dblpgixcadj}
+Remote Service Call (RCS): An Network Operating System Kernel for Heterogeneous Distributed Systems | Manfred H. Seifert {Manfred H. Seifert Dblpfcxdhej}; Herbert Eberle {Herbert Eberle Dblpahxgbbb}
+Validation of a Protocol for Application Layer Services | Kurt Geihs {Kurt Geihs Dblpgxkurtgeihs}; Manfred H. Seifert {Manfred H. Seifert Dblpfcxdhej}
+Ein Orientierungsdienst im Informationsverarbeitungsverbund | Heiko von Drachenfels {Heiko von Drachenfels Dblpgjxbjej}
+Degrees of Single System Image | Hans Diel {Hans Diel Dblpbexdhag}
+Distribution in the BirliX Operating System | Hermann Härtig {Hermann Härtig Dblphxhhartig}; Winfried E. Kühnhauser {Winfried E. Kühnhauser Dblpkxwinfriedekuhnhauser}
+Konfigurationsmanagement in verteilten Betriebssystemen | F.-J. Stamen {F.-J. Stamen Dblpghxeddf}

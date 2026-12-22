@@ -1,0 +1,23 @@
+# Settings of the WUPS atlas. It has no repository of its own: it lives in the folder wups/ of the ARCS atlas,
+# and its page is docs/wups/ (build: ATLAS_SUB=wups).
+id: wups
+short: "WUPS"
+name: "Workshop on Ultra-Low Power Sensor Networks"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/wups/
+intro: >-
+  Every circle is a person who took part in WUPS, the Workshop on Ultra-Low Power Sensor Networks:
+  a workshop on networks of tiny sensors that must live for years on one small battery.
+  It met with ARCS in 2010, 2011 and 2013.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

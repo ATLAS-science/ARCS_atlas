@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,session,Papers,,,,arch991999.txt
+1,1999,paper,Prozessorarchitekturen für J2K,Bernd Klauer; Klaus Waldschmidt,Papers,,arch991999.txt
+1,1999,paper,Splitting Double Precision FPUs for Single Precision Interval Arithmetic,Reiner Kolla; A. Vodopivec; Jürgen Wolff von Gudenberg,Papers,,arch991999.txt
+1,1999,paper,"Universal Configurable Machine (UCM): Reconfigurable Computing, basierend auf grobkörnigen Blockstrukturen",Christian Siemers; Sybille Siemers,Papers,,arch991999.txt
+1,1999,paper,A Classification of Context-switching Techniques,Jochen Kreuzinger; Theo Ungerer,Papers,,arch991999.txt
+1,1999,paper,Ein mehrfädiger Java-Mikrocontroller für eingebettete Systeme,Uwe Brinkschulte; C. Krakowski; Jochen Kreuzinger; Theo Ungerer,Papers,,arch991999.txt
+1,1999,paper,Simultaneous Speculation Scheduling - Dynamische Parallelisierung,Andreas Unger; Theo Ungerer; Eberhard Zehendner,Papers,,arch991999.txt

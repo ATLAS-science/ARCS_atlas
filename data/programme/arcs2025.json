@@ -1,0 +1,306 @@
+{
+ "year": 2025,
+ "source": "https://arcs-conference.org/history/arcs-2025/program",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Sven Tomforde {Sven Tomforde Dblpfixdiab}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Digital twins for organic computing systems",
+     "authors": [
+      "Lukas Esterle {Lukas Esterle Dblpbjxbadch}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Prototyping non-conventional architectures for HPC: some failure, a few successes, and several byproducts",
+     "authors": [
+      "Filippo Mantovani {Filippo Mantovani Dblpiixfjfc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Architecture of Computing Systems I",
+   "chairs": [
+    "Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Progressing Non-blocking Two-Sided Communication Using BlueField DPUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Parallel Fuzzy Dilation for Visual Reasoning on Edge: Leveraging ARM SIMD Extensions and Embedded GPUs Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ternary Signed Digit Addition on Field Programmable Gate Arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FSST Compression of JSON Data on FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CHaOS: A Persistent Lightweight Cache Hybridization-Aware OS",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture of Computing Systems II",
+   "chairs": [
+    "Stéphane Vialle {Stéphane Vialle Dblpdjxeaef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MxGPU: A Case Study on OS-Controlled GPGPU Multiplexing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Complete Open-Source Environments: FPGA-Based GPU Overlay Controlled by RISC-V",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting Gradient Direction Algorithms in Electrostatic Placers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ZTL: Enabling Zoned Namespace Support for File Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture of Computing Systems III",
+   "chairs": [
+    "Laurent Cabaret {Laurent Cabaret Dblpbcdxibgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spend More to Save More (SM2): An Energy and Hardware-Aware Implementation of Successive Halving for Sustainable Hyperparameter Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OpenVADL: An Open Source Implementation of the Vienna Architecture Description Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A SIMD MAC RISC-V Extension with Approximate Multipliers for Accelerating CNN Inference in Tiny Embedded Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wildcat: Educational RISC-V Microprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing I",
+   "chairs": [
+    "Elia Henrichs {Elia Henrichs Dblpdahxegch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Location-Based Probabilistic Load Forecasting of Electric Vehicle Charging Sites: Deep Transfer Learning with Multi-quantile Temporal Convolutional Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unsupervised Anomaly Detection in Cellular Modem Metrics Using Deep Autoencoders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hyperparameter Optimization for PSO-Based Energy-Aware Path Planning for AUV Swarms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Process-Level Simulation Testbed for Assessing Field Robot Swarms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing II",
+   "chairs": [
+    "Anthony Stein {Anthony Stein Dblpbegxficf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neural Rules for Reinforcement Learning with XCSF as Controller in Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Adaptive Systems: A Comparative Study of XCS and Established Reinforcement Learning Algorithms in Noisy Multi-step Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Measurement Framework at Global and Local Levels for Hybrid Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Model Quantization in GenAI-Based Image Inpainting and Detection of Arable Plants",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unify: Uncertainty Incorporated Federated Learning for Object Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Track on Dependability and Fault Tolerance (VERFE)",
+   "chairs": [
+    "Peter Sobe {Peter Sobe Dblpcixbcej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extension of 2-Bit Error Correcting BCH Codes with Simple Decoding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reduction of Average-Performance Degradation and Variance in Faulty CPU Cache Memories",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "PhD Forum",
+   "chairs": [
+    "Elia Henrichs {Elia Henrichs Dblpdahxegch}",
+    "Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A System Model for Flexible Multi-objective Adaptation Planning in Hybrid Self-Adaptive and Self-Organizing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Multimodal Cyclist Behaviour Modelling: From Representation Insights to Federated Collaboration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Explanation of System Behaviour in Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing Dynamic Scene Understanding in Manual Assembly Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Situational Awareness by Audio Signals in Maritime Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Vision for Deep Reinforcement Learning with a Classifier System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AI-Based Computer Vision Methods to Monitor Emission-Relevant Parameters in Livestock Barns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Open the Black Box: Self-Explainability of AI in Autonomous Marine Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Application-Specific Knowledge for Energy-Efficient Deep Learning Accelerators on Resource-Constrained FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "How to write a good paper?",
+     "authors": [
+      "Elia Henrichs {Elia Henrichs Dblpdahxegch}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "How to have a successful PhD journey?",
+     "authors": [
+      "Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Research Groups",
+   "chairs": [
+    "Peter Sobe {Peter Sobe Dblpcixbcej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FORnanoSatellites - Innovations in Nano-satellites - A Bavarian Research Alliance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feedback-Guided Dataset Shaping for Automated Downstream Task Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Disruptive Memory Technologies: An Overview of DFG Priority Program 2377",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfixdiab": "58/3801",
+  "Dblpbjxbadch": "19/10327",
+  "Dblpiixfjfc": "88/5952",
+  "Dblpcgexgdef": "264/6345",
+  "Dblpdjxeaef": "39/4045",
+  "Dblpbcdxibgf": "123/8165",
+  "Dblpdahxegch": "307/4627",
+  "Dblpbegxficf": "146/5825",
+  "Dblpcixbcej": "28/1249"
+ }
+}

@@ -1,0 +1,54 @@
+# ARCS 2025
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://arcs-conference.org/history/arcs-2025/program (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 36 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@keynote Digital twins for organic computing systems | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+@session Keynote 2 | 
+@keynote Prototyping non-conventional architectures for HPC: some failure, a few successes, and several byproducts | Filippo Mantovani {Filippo Mantovani Dblpiixfjfc}
+@session Architecture of Computing Systems I | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}
+Progressing Non-blocking Two-Sided Communication Using BlueField DPUs | Ehab Saleh {Ehab Saleh Dblpdffxbaah}; Amir Raoofy {Amir Raoofy Dblpbijxbccj}; Josef Weidendorfer {Josef Weidendorfer Dblpbaxbbfc}
+Efficient Parallel Fuzzy Dilation for Visual Reasoning on Edge: Leveraging ARM SIMD Extensions and Embedded GPUs Accelerators | Laurent Cabaret {Laurent Cabaret Dblpbcdxibgf}; Céline Hudelot {Céline Hudelot Dblpgbxeiec}; Régis Pierrard {Régis Pierrard Dblpccaxgibc}; Jean-Philippe Poli {Jean-Philippe Poli Dblphdxhbc}
+Ternary Signed Digit Addition on Field Programmable Gate Arrays | Thomas Schlögl {Thomas Schlögl Dblphcxfbie}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+FSST Compression of JSON Data on FPGAs | Tobias Hahn {Tobias Hahn Dblpdbxebjd}; Jan Hofmann {Jan Hofmann Dblpbcxbeea}; Stefan Wildermann {Stefan Wildermann Dblpcexfecc}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+CHaOS: A Persistent Lightweight Cache Hybridization-Aware OS | Nils Wilbert {Nils Wilbert Dblpdijxbffi}; Matthias Szymanski {Matthias Szymanski Dblpeadxeeda}; Stefan Wildermann {Stefan Wildermann Dblpcexfecc}; Henriette Herzog {Henriette Herzog Dblpciixgfif}; Timo Hönig {Timo Hönig Dblphfxbaigi}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+@session Architecture of Computing Systems II | Stéphane Vialle {Stéphane Vialle Dblpdjxeaef}
+MxGPU: A Case Study on OS-Controlled GPGPU Multiplexing | Marcel Lütke Dreimann {Marcel Lütke Dreimann Dblpdfixhdhf}; Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}
+Towards Complete Open-Source Environments: FPGA-Based GPU Overlay Controlled by RISC-V | Hector Gerardo Muñoz Hernandez {Hector Gerardo Muñoz Hernandez Dblpcgbxgcdi}; Muhammad Ali {Muhammad Ali Dblpgexfjjfyba}; Keyvan Shahin {Keyvan Shahin Dblpcbixchic}; Alireza Siyavashi {Alireza Siyavashi Dblpebixhhbd}; Diana Göhringer {Diana Göhringer Dblpbdxciee}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Christian Herglotz {Christian Herglotz Dblpbcaxhagg}; Michael Hübner {Michael Hübner Dblpfgxcjaa}
+Revisiting Gradient Direction Algorithms in Electrostatic Placers | Meinhard Kissich {Meinhard Kissich Dblpdejxbcaf}; Marcel Baunach {Marcel Baunach Dblpagxbfif}
+ZTL: Enabling Zoned Namespace Support for File Systems | Jan Sass {Jan Sass Dblpebixidge}; André Brinkmann {André Brinkmann Dblpiexcfae}; Xubin He {Xubin He Dblpidxgedg}; Matias Bjørling {Matias Bjørling Dblpdaxibgg}; Reza Salkhordeh {Reza Salkhordeh Dblpbgaxhhca}
+@session Architecture of Computing Systems III | Laurent Cabaret {Laurent Cabaret Dblpbcdxibgf}
+Spend More to Save More (SM2): An Energy and Hardware-Aware Implementation of Successive Halving for Sustainable Hyperparameter Optimization | Daniel Geißler {Daniel Geißler Dblpbihxeddc}; Mengxi Liu {Mengxi Liu Dblpbejxdbhhye}; Bo Zhou {Bo Zhou Dblpgfxdgciyf}; Sungho Suh {Sungho Suh Dblpeixbaceh}; Paul Lukowicz {Paul Lukowicz Dblplxpaullukowicz}
+OpenVADL: An Open Source Implementation of the Vienna Architecture Description Language | Florian Freitag {Florian Freitag Dblpebixicgc}; Linus Halder {Linus Halder Dblpebixhhgi}; Benedikt Huber {Benedikt Huber Dblpbfxhffh}; Benjamin Kasper {Benjamin Kasper Dblpebixiegh}; Michael Nestler {Michael Nestler Dblpcecxjjge}; Kevin Per {Kevin Per Dblpebixiaab}; Matthias Raschhofer {Matthias Raschhofer Dblpebixhjbb}; Alexander Ripar {Alexander Ripar Dblpebixibec}; Johannes Zottele {Johannes Zottele Dblpebixiebf}; Andreas Krall {Andreas Krall Dblpkxandreaskrall}
+A SIMD MAC RISC-V Extension with Approximate Multipliers for Accelerating CNN Inference in Tiny Embedded Devices | José Juan Hernández Morales {José Juan Hernández Morales Dblpebixiaeg}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Wildcat: Educational RISC-V Microprocessors | Martin Schoeberl {Martin Schoeberl Dblpcjxdaag}
+@session Organic Computing I | Elia Henrichs {Elia Henrichs Dblpdahxegch}
+Location-Based Probabilistic Load Forecasting of Electric Vehicle Charging Sites: Deep Transfer Learning with Multi-quantile Temporal Convolutional Network | Mohammad Wazed Ali {Mohammad Wazed Ali Dblpddcxhheb}; Mohammad Asif Ibna Mustafa {Mohammad Asif Ibna Mustafa Dblpdjaxfbba}; Md. Aukerul Moin Shuvo {Md. Aukerul Moin Shuvo Dblpdiixabdh}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+Unsupervised Anomaly Detection in Cellular Modem Metrics Using Deep Autoencoders | Nikita Smirnov {Nikita Smirnov Dblpcggxhhdc}; Mika Friesenborg {Mika Friesenborg Dblpebixhehh}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Hyperparameter Optimization for PSO-Based Energy-Aware Path Planning for AUV Swarms | Wiebke Frenkel {Wiebke Frenkel Dblpcfbxadge}; Bernd-Christian Renner {Bernd-Christian Renner Dblpghxjbed}
+Process-Level Simulation Testbed for Assessing Field Robot Swarms | Jonas Boysen {Jonas Boysen Dblpddfxigba}; Anthony Stein {Anthony Stein Dblpbegxficf}
+@session Organic Computing II | Anthony Stein {Anthony Stein Dblpbegxficf}
+Neural Rules for Reinforcement Learning with XCSF as Controller in Organic Computing Systems | Connor Schönberner {Connor Schönberner Dblpddfxicbd}; Kjell-Matti Rothenburger {Kjell-Matti Rothenburger Dblpebixicgd}; Armin Mackensen {Armin Mackensen Dblpebixibgb}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Evaluating Adaptive Systems: A Comparative Study of XCS and Established Reinforcement Learning Algorithms in Noisy Multi-step Environments | Marco Steinberger {Marco Steinberger Dblpebixhegh}; Roman Küble {Roman Küble Dblpebixhhad}; Michael Heider {Michael Heider Dblpbiixjfei}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+A Measurement Framework at Global and Local Levels for Hybrid Organic Computing Systems | Jonas Lange {Jonas Lange Dblpdhcxdceh}; Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}; Elia Henrichs {Elia Henrichs Dblpdahxegch}; Luna Kaendler {Luna Kaendler Dblpebixhdji}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Exploring Model Quantization in GenAI-Based Image Inpainting and Detection of Arable Plants | Sourav Modak {Sourav Modak Dblpdhcxaehg}; Ahmet Oguz Saltik {Ahmet Oguz Saltik Dblpdjfxbiba}; Anthony Stein {Anthony Stein Dblpbegxficf}
+Unify: Uncertainty Incorporated Federated Learning for Object Detection | Shang Gao {Shang Gao Dblpcixedf}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Franz Götz-Hahn {Franz Götz-Hahn Dblpbjjxahdb}
+@session Special Track on Dependability and Fault Tolerance (VERFE) | Peter Sobe {Peter Sobe Dblpcixbcej}
+Extension of 2-Bit Error Correcting BCH Codes with Simple Decoding | Alexander Benedict Behrens {Alexander Benedict Behrens Dblpdicxebic}; Michael Gössel {Michael Gössel Dblphaxddah}
+Reduction of Average-Performance Degradation and Variance in Faulty CPU Cache Memories | Michail Mavropoulos {Michail Mavropoulos Dblpbeexeffe}; Georgios Keramidas {Georgios Keramidas Dblpgfxbbad}; Dimitris Nikolos {Dimitris Nikolos Dblpaexddcb}
+@session PhD Forum | Elia Henrichs {Elia Henrichs Dblpdahxegch}; Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}
+A System Model for Flexible Multi-objective Adaptation Planning in Hybrid Self-Adaptive and Self-Organizing Systems | Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}
+Dynamic Multimodal Cyclist Behaviour Modelling: From Representation Insights to Federated Collaboration | Shang Gao {Shang Gao Dblpcixedf}
+Self-Explanation of System Behaviour in Organic Computing Systems | Svea Wisy {Svea Wisy Dblpciexhiei}
+Enhancing Dynamic Scene Understanding in Manual Assembly Processes | Chenxi Guo {Chenxi Guo Dblpbfhxdgeb}
+Situational Awareness by Audio Signals in Maritime Application | Paria Vali Zadeh {Paria Vali Zadeh Dblpebexhfbb}
+A Vision for Deep Reinforcement Learning with a Classifier System | Connor Schönberner {Connor Schönberner Dblpddfxicbd}
+AI-Based Computer Vision Methods to Monitor Emission-Relevant Parameters in Livestock Barns | Simon Mielke {Simon Mielke Dblpdjexdjag}
+Open the Black Box: Self-Explainability of AI in Autonomous Marine Systems | Tom Beyer {Tom Beyer Dblpdgfxcgbh}
+Leveraging Application-Specific Knowledge for Energy-Efficient Deep Learning Accelerators on Resource-Constrained FPGAs | Chao Qian {Chao Qian Dblpchcxcchh}
+@talk How to write a good paper? | Elia Henrichs {Elia Henrichs Dblpdahxegch}
+@talk How to have a successful PhD journey? | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}
+@session Research Groups | Peter Sobe {Peter Sobe Dblpcixbcej}
+FORnanoSatellites - Innovations in Nano-satellites - A Bavarian Research Alliance | Dietmar Fey {Dietmar Fey Dblpajxehch}; Klaus Schilling {Klaus Schilling Dblphdxdjhc}; Jörg Franke {Jörg Franke Dblpjhxdhcdyb}; M. Schmidt {M. Schmidt Dblpcgxcbgh}; C. Fuchs {C. Fuchs Dblpfhxcefd}
+Feedback-Guided Dataset Shaping for Automated Downstream Task Optimization | Lukas Nolte {Lukas Nolte Dblpebixicia}; Marten J. Finck {Marten J. Finck Dblpdedxegbh}; Sören Pirk {Sören Pirk Dblphjxjcia}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Disruptive Memory Technologies: An Overview of DFG Priority Program 2377 | Marcel Köppen {Marcel Köppen Dblpcfcxbaaf}; Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}

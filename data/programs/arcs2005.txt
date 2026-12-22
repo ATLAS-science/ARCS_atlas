@@ -1,0 +1,21 @@
+# ARCS 2005
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Energy Management for Embedded Multithreaded Processors with Integrated EDF Scheduling | Sascha Uhrig {Sascha Uhrig Dblpcaxfffd}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Reducing System Level Power Consumption for Mobile and Embedded Platforms | Ripal Nathuji {Ripal Nathuji Dblpejxccib}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Implementing Control Algorithms Within a Multithreaded Java Microcontroller | Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; Mathias Pacher {Mathias Pacher Dblphexfgdd}
+Adaptivity for Quality and Timeliness Flexible Real-Time Systems | Thomas Schwarzfischer {Thomas Schwarzfischer Dblpifxeecj}
+Apricot Agent Platform for User-Friendly Mobile Service Development | Petteri Alahuhta {Petteri Alahuhta Dblpifxgdc}; Henri Löthman {Henri Löthman Dblpgaxdefg}; Heli Helaakoski {Heli Helaakoski Dblpiixfdgi}; Arto Koskela {Arto Koskela Dblpcbxdhfi}; Juha Röning {Juha Röning Dblprxjuharoning}
+Support of Reflective Mobile Agents in a Smart Office Environment | Faruk Bagci {Faruk Bagci Dblpacxedge}; Holger Schick {Holger Schick Dblpafxidc}; Jan Petzold {Jan Petzold Dblpjdxcggi}; Wolfgang Trumler {Wolfgang Trumler Dblpfdxjig}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Learning Action Sequences Through Imitation in Behavior Based Architectures | Willi Richert {Willi Richert Dblphexcfie}; Bernd Kleinjohann {Bernd Kleinjohann Dblpaaxchbh}; Lisa Kleinjohann {Lisa Kleinjohann Dblpbhxfehg}
+Self-healing Execution of Business Processes Based on a Peer-to-Peer Service Architecture | Thomas Friese {Thomas Friese Dblphdxfbdc}; Jörg P. Müller {Jörg P. Müller Dblpmxjpmuller}; Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
+Runtime Adaptation of Applications Through Dynamic Recomposition of Components | Arun Mukhija {Arun Mukhija Dblpdexgc}; Martin Glinz {Martin Glinz Dblpgxmartinglinz}
+An Observer/Controller Architecture for Adaptive Reconfigurable Stacks | Thorsten Schöler {Thorsten Schöler Dblpggxcceh}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+The Organic Features of the AMIDAR Class of Processors | Stephan Gatzka {Stephan Gatzka Dblpgdxbebh}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+Reusable Design of Inter-chip Communication Interfaces for Next Generation of Adaptive Computing Systems | Vincent Kotzsch {Vincent Kotzsch Dblpcbxbbbf}; Jörg Schneider {Jörg Schneider Dblpbixffhh}; Günther Döring {Günther Döring Dblpfhxbieg}
+DESCOMP: A New Design Space Exploration Approach | Mario Schölzel {Mario Schölzel Dblpacxfdae}; Peter Bachmann {Peter Bachmann Dblpgcxfggd}
+Design Space Navigation for Neighboring Power-Performance Efficient Microprocessor Configurations | Pedro Trancoso {Pedro Trancoso Dblpgjxdef}
+An Efficient Frequency Scaling Approach for Energy-Aware Embedded Real-Time Systems | Christian Poellabauer {Christian Poellabauer Dblpeixcdjj}; Tao Zhang {Tao Zhang Dblpbfxehhhyaadh}; Santosh Pande {Santosh Pande Dblpaixgice}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Towards Autonomic Networking Using Overlay Routing Techniques | Kendy Kutzner {Kendy Kutzner Dblphjxghij}; Curt Cramer {Curt Cramer Dblphjxbcag}; Thomas Fuhrmann {Thomas Fuhrmann Dblpaexigb}
+Context-Based Storage Management for Wearable and Portable Devices | Alexandros Karypidis {Alexandros Karypidis Dblpfgxfaai}; Spyros Lalis {Spyros Lalis Dblpjfxeiji}
+A File System for System Programming in Ubiquitous Computing | Christian Decker {Christian Decker Dblpjjxedgeyb}; Michael Beigl {Michael Beigl Dblpjhxebhi}; Albert Krohn {Albert Krohn Dblpahxidd}

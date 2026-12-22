@@ -1,0 +1,381 @@
+{
+ "year": 2026,
+ "source": "https://easychair.org/smart-program/ARCS2026/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Welcome",
+   "chairs": [
+    "André Brinkmann {André Brinkmann Dblpiexcfae}",
+    "Christian Herglotz {Christian Herglotz Dblpbcaxhagg}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Mario Porrmann {Mario Porrmann Dblpdhxeggd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Ubitium: From RISC-V to AI Accelerators",
+     "authors": [
+      "Martin Vorbach {Martin Vorbach Dblpbbxgji}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "André Brinkmann {André Brinkmann Dblpiexcfae}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Vector Evolution: With RISC-V from HPC to AI",
+     "authors": [
+      "Erich Focht {Erich Focht Dblpagxgdje}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Closing",
+   "chairs": [
+    "André Brinkmann {André Brinkmann Dblpiexcfae}",
+    "Christian Herglotz {Christian Herglotz Dblpbcaxhagg}",
+    "Mario Porrmann {Mario Porrmann Dblpdhxeggd}"
+   ],
+   "items": []
+  },
+  {
+   "title": "RISC-V and processor architectures",
+   "chairs": [
+    "Christian Herglotz {Christian Herglotz Dblpbcaxhagg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Leszy: A Dynamically Reconfigurable Superscalar Out-of-Order RISC-V Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prototyping RISC-V 48-bit Instructions for Improved Code Density",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Benchmarking Highway C++ on RISC-V: Efficiency and Limitations of Portable SIMD Wrappers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "XVI-V: A Scalable and Programmable RISC-V based Multi-Cluster Accelerator for Embedded Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LIBERO: A Flexible, Lightweight GDB-based Visualization Tool for RISC-V Vector Extensions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing: Foundations",
+   "chairs": [
+    "Anthony Stein {Anthony Stein Dblpbegxficf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ORCA-Next: A Graph-Based Framework for Controlled Runtime Evolution in Organic Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolving Observers for Agnostic Pattern Discovery in Spatiotemporal Fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Awareness Engine: A Cognitive Middleware for Explicit Self-Awareness between Agent and Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ADNA-based Organic Computing for Fail-Safe Systems Providing High Dependability: Formal Verification of ADNA Building Blocks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trust as a First-Class Citizen: A Research Agenda for Trustworthy Organic Computing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "FPGA and custom hardware accelerators",
+   "chairs": [
+    "Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FLICS: FPGA-acceLerated Ingestion of documents into Columnar Storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Flexible Open-Source Framework for FPGA-based Network-Attached Accelerators using SpinalHDL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Based Energy-Efficient Decision tree ensemble Accelerator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OpenEye: A scalable Open-Source Hardware Accelerator for DNNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime-Adaptive Cross-Level Techniques for Efficient and Reliable Edge AI",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networking, DPUs and interconnections",
+   "chairs": [
+    "Qazi Arbab Ahmed {Qazi Arbab Ahmed Dblpcdixbiad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bringing a L3 Load Balancer Closer to the Network; Experiments on the Nvidia Bluefield-3 SmartNIC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Task Offloading to BlueField-2 DPU using INTadapt",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speeding Up Berstein's Formulas for Permutation Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving NoC traffic with online reconfiguration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ScalNEXT: Exploring Smart Network Devices for High-Performance Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "PhD Forum",
+   "chairs": [
+    "Marc Hesse {Marc Hesse Dblpbgjxghhd}",
+    "Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Modular Multi-Sensor Fusion Framework for Autonomous Maritime Navigation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time System Awareness and Adaptation for Autonomous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comprehensive Study of Communication Bottlenecks and Transmission Strategies in 3D Network-on-Chips for heterogeneous Monolithic 3D SoCs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Research Group Forum",
+   "chairs": [
+    "Marc Hesse {Marc Hesse Dblpbgjxghhd}",
+    "Thorsten Jungeblut {Thorsten Jungeblut Dblpaaxibcb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards HW/AI Co-design of Resource-efficient Hardware Accelerators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dependability in the Era of Hardware-Accelerated AI Systems",
+   "chairs": [
+    "Stefan Lankes {Stefan Lankes Dblpfhxebgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Error-Correction Encoding for Covert Channel in Bloom Filter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPARQ: Spiking Early-Exit Neural Networks for Energy-Efficient Edge AI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Are DNA Molecules Fault-Tolerant?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing: Learning and Planning",
+   "chairs": [
+    "Stefan Wildermann {Stefan Wildermann Dblpcexfecc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From Global Objectives to Local Acceptance: Preference-Aware Centralized Planning in Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MARLCoop: A Simulation Environment for Studying Emergent Cooperation in Multi-Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modernising Reinforcement Learning–Based Navigation for Embodied Semantic Scene Graph Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Machine Learning-Centric Approach to Opportunistic Sensor Integration in Organic Computing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing: Applications and Experiences",
+   "chairs": [
+    "Sven Tomforde {Sven Tomforde Dblpfixdiab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Organized Charging Infrastructure for VICON-based Crazyflie Drone Swarms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uncertainty-Aware Transformer-Based Representation Learning for Vibration-Based Motor Speed Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Team Formation in a Highly Flexible Multi-Robot Production Cell",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "occuFormer: Probabilistic Occupancy Forecasting at Geographically Distributed Electric Vehicle Charging Sites",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "AI acceleration and neural networks",
+   "chairs": [
+    "Mahdi Taheri {Mahdi Taheri Dblpchexccea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High Performance Implementation of Convolutional Neural Networks on Versal AI Engine with STANN-AIEML",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Neural Network Partitioning Across Distributed Heterogeneous Edge Accelerators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BD-RVE: Block Dictionary Approach for ANN Acceleration Using RISC-V Extension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ConvLUT: LUT-based FPGA Accelerators for Convolutional Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data structures and software engineering",
+   "chairs": [
+    "Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HyperionR - Experiences transforming an optimized Trie index data structure from C to Rust",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CDH: Accelerating Topological Mode-Seeking via Parallel Cell-Based Density Hiking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "16-Bit Posits as an Alternative to Single-Precision Floats in Embedded Radar FFTs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rebooting Microreboot: Architectural Support for Safe, Parallel Recovery in Microservice Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending Contiki-NG with AntHocNet Routing for Mobile Scenarios",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpiexcfae": "84/2504",
+  "Dblpbcaxhagg": "120/7066",
+  "Dblpdhxeggd": "37/4663",
+  "Dblpbbxgji": "11/698",
+  "Dblpagxgdje": "06/6394",
+  "Dblpbegxficf": "146/5825",
+  "Dblpaaxibcb": "00/8121",
+  "Dblpcdixbiad": "238/1803",
+  "Dblpbgjxghhd": "169/6773",
+  "Dblpfhxebgd": "57/4163",
+  "Dblpcexfecc": "24/5422",
+  "Dblpfixdiab": "58/3801",
+  "Dblpchexccea": "274/2240",
+  "Dblpdffxahhe": "355/0774"
+ }
+}

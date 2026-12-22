@@ -1,0 +1,34 @@
+# Records that are not research papers of ARCS. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# keynote, invited, talk: talks printed on a page or two of the proceedings (a talk also introduces a session).
+# workshop <name>: a paper of a workshop with organizers of its own, printed in the same book; it is shown in the atlas of that workshop.
+# key, kind, year, pages, title
+conf/arcs/Piloty80	talk	1980	149-150	Rechnergestützter Entwurf digitaler systeme: Stand, Probleme, Aussichten.
+conf/arcs/Siegert80	talk	1980	234-246	Einführung in die Sitzung "Betriebssysteme".
+conf/arcs/Kummerle86	invited	1986	279-279	Trends in Local Communication Systems.
+conf/arcs/Giloi99	invited	1999	1	Ist der Parallelrechner tot?
+conf/arcs/Gruska99	invited	1999	2	Quantum Challenges for Computing.
+conf/arcs/Symanski99	invited	1999	3	Error and Flow Control in Terabit Intelligent Optical Backplanes.
+conf/arcs/Mahonen99	invited	1999	230	Bluetooth and Short Range Wireless Data Networks - the promise of ubiquitous data access.
+conf/arcs/Herrtwich02	keynote	2002	3	Keynote: Communicating Cars: A Case for Ubiquitous Computing in the Automotive Domain.
+conf/arcs/Fleischmann02	keynote	2002	4-6	Keynote: Microprocessor Architectures for the Mobile Internet Era.
+conf/arcs/Maier04	keynote	2004	3	Keynote: Autonomic Computing Initiative.
+conf/arcs/Norden04	keynote	2004	4-5	Keynote: Multithreading for Low-Cost, Low-Power Applications.
+conf/arcs/Bosch07	invited	2007	283-295	Invited Talk: Expanding Software Product Families: From Integration to Composition.
+conf/arcs/Ungerer08	keynote	2008	3	Keynote: Grand Challenges of Computer Engineering.
+conf/arcs/Schlager08	keynote	2008	5	Keynote: The Impact of Operating Systems on Modern CPU Designs (and Vice Versa).
+conf/arcs/Flautner09	keynote	2009	1	Life on the Treadmill.
+conf/arcs/Gonzalez09	keynote	2009	2	Key Microarchitectural Innovations for Future Microprocessors.
+conf/arcs/Patt09	keynote	2009	3	The Challenges of Multicore: Information and Mis-Information.
+conf/arcs/SchwanGY10	keynote	2010	1	HyVM - Hybrid Virtual Machines - Efficient Use of Future Heterogeneous Chip Multiprocessors.
+conf/arcs/ReindlMN20	workshop FORMUS3IC	2020	171-184	Scalable, Decentralized Battery Management System Based on Self-organizing Nodes.
+conf/arcs/FrauenschlagerR20	workshop FORMUS3IC	2020	185-199	Security Improvements by Separating the Cryptographic Protocol from the Network Stack onto a Multi-MCU Architecture.
+conf/arcs/DentgenRM20	workshop FORMUS3IC	2020	200-212	Equally Distributed Bus-Communication Access Rights for Inter MCU Communication Using Multimaster SPI.
+conf/arcs/SioAS20	workshop CompSpace	2020	215-227	On the Evaluation of SEU Effects on AXI Interconnect Within AP-SoCs.
+conf/arcs/BozicUEOP20	workshop CompSpace	2020	228-238	Satellite Onboard Data Reduction Using a Risc-V Core Inside an RTG4-Based Data Processing Pipeline.
+conf/arcs/FritzSM20	workshop FORMUS3IC	2020	241-255	Accelerating Real-Time Applications with Predictable Work-Stealing.
+conf/arcs/Schulz-Hanke21	workshop VERFE	2021	201-212	BCH 2-Bit and 3-Bit Error Correction with Fast Multi-Bit Error Detection.
+conf/arcs/QiuLORL21	workshop VERFE	2021	213-228	Evaluating Soft Error Mitigation Trade-offs During Early Design Stages.
+conf/arcs/KellerL23	workshop VERFE	2023	81-93	Error Codes in and for Network Steganography.
+conf/arcs/DuchrauG23	workshop VERFE	2023	94-102	Modified Cross Parity Codes for Adjacent Double Error Correction.
+conf/arcs/Sobe24	workshop VERFE	2024	333-343	Software-Based Erasure-Tolerant Coding with Buffering and Compression.
+conf/arcs/BehrensG24	workshop VERFE	2024	344-357	Determination of Optimal H-Matrices for 2-Bit Error Correcting Codes.

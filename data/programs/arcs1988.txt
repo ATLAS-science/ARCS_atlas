@@ -1,0 +1,32 @@
+# ARCS 1988
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Das SUPRENUM-System: Architektur, Software und Anwendungen (eingeladener Vortrag) | Hans P. Zima {Hans P. Zima Dblpghxfcff}
+Parallele Ausführung sequentieller Programme auf Multiple Processing Systems | Markus Caspar {Markus Caspar Dblpgbxbjgh}
+Optimizing the Peak-Performance of Vector Units with Dynamically Allocatable Vector Registers | Hermann Mierendorff {Hermann Mierendorff Dblpibxbjah}
+Connection Structures - a Component of Parallel Programming Languages | Eckehart Hotzel {Eckehart Hotzel Dblpjaxhad}
+A Multigrid Algorithm on Hypercube Systems | Otto Kolp {Otto Kolp Dblpdexcjde}
+A Systolic Algorithm for the Generalized Transitive Closure | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Prozeßkommunikation mit asynchronem Empfangen | Rainer Oechsle {Rainer Oechsle Dblpoxraineroechsle}
+Baumorientierte Kommuninkation in verteilten Systemen | Heiko von Drachenfels {Heiko von Drachenfels Dblpgjxbjej}
+Linda integriert in Modula-2 - ein Sprachkonzept für portable parallele Software | Lothar Borrmann {Lothar Borrmann Dblpjcxbeac}; Martin Herdieckerhoff {Martin Herdieckerhoff Dblpgaxdich}
+Code Generation and RISC Architectures (eingeladener Vortrag) | Susan L. Graham {Susan L. Graham Dblpdbxggeh}
+Colibri: Ein Testfall für die RISC-Philosophie | Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Thomas Niedermeier {Thomas Niedermeier Dblpbexbig}; Doris Rauh {Doris Rauh Dblpifxdecj}
+Die Befehlspipeline des COLIBRI-Systems | Christoph Legutko {Christoph Legutko Dblpbixcied}; Eberhard Schäfer {Eberhard Schäfer Dblphcxecad}; Jürgen Tappe {Jürgen Tappe Dblpjixdgcc}
+Reorganisieren von Basisblöcken für Pipeline-Prozessoren | Arnd Poetzsch-Heffter {Arnd Poetzsch-Heffter Dblpgfxfjcd}
+Eine flexible Entwurfsumgebung für RISC-änliche Prozessorarchitekturen | Thomas Bergstraesser {Thomas Bergstraesser Dblpcdxeeij}; Jürgen Gessner {Jürgen Gessner Dblpgfxbifg}; Karlheinz Hafner {Karlheinz Hafner Dblpjaxdejc}; Stefan Wallstab {Stefan Wallstab Dblpiexcadb}
+System Architectures for Functional Programming Languages: Problems and Solutions(eingeladener Vortrag) | Klaus J. Berkling {Klaus J. Berkling Dblpabxhig}
+Complied Graph Reduction on a Processor Network | Martin Raber {Martin Raber Dblpgfxfech}; Thomas Remmel {Thomas Remmel Dblpghxecgf}; Erwin Hoffmann {Erwin Hoffmann Dblpbixfaac}; Dieter Maurer {Dieter Maurer Dblpfdxddec}; Fritz Müller {Fritz Müller Dblpdjxbjde}; Hans-Georg Oberhauser {Hans-Georg Oberhauser Dblpjhxdcfg}; Reinhard Wilhelm {Reinhard Wilhelm Dblpwxreinhardwilhelm}
+An Or-Parallel Logic Programming Machine for Non-shared Memory Architectures | Johannes Engels {Johannes Engels Dblpgdxbahd}
+Konzept eines flagorientierten vollparallelen Assoziativprozessors auf der Basis der Flagalgebra | Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}
+Transaktionsorientierte Datenverwaltung in einem intelligenten Disk Controller | Jürgen Kreyßig {Jürgen Kreyßig Dblpjhxbiie}; Horst Schukat {Horst Schukat Dblpeixgfii}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Überlegungen zu einer Hardware-Architektur zur schnellen Analyse von Programmiersprachen | Klaus-Dieter Lewke {Klaus-Dieter Lewke Dblpfhxcfgc}
+Alternative Recherarchitektur für Datenübertragungs-Controller mit hohen Datenraten | Felix Fehlau {Felix Fehlau Dblpgbxdijd}; Michael Rupprecht {Michael Rupprecht Dblpcfxdjca}
+Rechnernetze - Realisierung, Standardisierung, weitere Entwicklung (eingeladener Vortrag) | Udo Dierk {Udo Dierk Dblpfhxbacc}
+A Tool for measuring and Monitoring Distributed Systems During Operation | Dieter Haban {Dieter Haban Dblpgexbjff}; Dieter Wybranietz {Dieter Wybranietz Dblphhxeega}
+Workload Modeling for Computer Networks | Maria Calzarossa {Maria Calzarossa Dblpjjxfgib}; Günter Haring {Günter Haring Dblphxgunterharing}; Giuseppe Serazzi {Giuseppe Serazzi Dblpdbxcihi}
+Automatische Codegenerierung für Protokolle in der ISO-Syntax ASN.1 | Walter Gora {Walter Gora Dblpfbxdiba}; R. Speyerer {R. Speyerer Dblpacxgjca}
+Microprocessor Features a la Carte (eingeladener Vortrag) | Edward M. McCreight {Edward M. McCreight Dblpfixcbhi}
+Validation in Top Down Design Including Test Pattern Generation | Reinhard Reisig {Reinhard Reisig Dblpghxbfja}
+SAMP: A General Purpose Processor Based on a Self-Timed VLIW Structure | Lothar Nowak {Lothar Nowak Dblpcfxfege}
+Gezielte Erzeugung von Zugriffskonflikten zu Testzwecken | Jürgen Hülsemann {Jürgen Hülsemann Dblpbixfhfj}

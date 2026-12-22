@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:bernd-klauer-dblpdexcicj, dblp: "34/2829"}
+  - {id: name:carsten-trinitis-dblpefxbcec, dblp: "45/1242"}
+  - {id: name:claudia-gold-dblpehxcegc, dblp: "47/2462"}
+  - {id: name:claus-grewe-dblpfhxfbhi, dblp: "57/5178"}
+  - {id: name:clemens-harlfinger-dblpadxdggc, dblp: "03/3662"}
+  - {id: name:eberhard-zehendner-dblpzxezehendner, dblp: "z/EZehendner"}
+  - {id: name:holger-pals-dblpihxcdbf, dblp: "87/2315"}
+  - {id: name:karl-heinz-zimmermann-dblpafxfddi, dblp: "05/5338"}
+  - {id: name:klaus-schroder-dblpicxdebe, dblp: "82/3414"}
+  - {id: name:klaus-waldschmidt-dblpcixbabg, dblp: "28/1016"}
+  - {id: name:melanie-klang-dblphdxcaa, dblp: "73/200"}
+  - {id: name:michael-eberl-dblpdaxdbei, dblp: "30/3148"}
+  - {id: name:n-suresh-babu-dblpfdxcaff, dblp: "53/2055"}
+  - {id: name:peter-braun-dblpjaxbgdiyb, dblp: "90/1638-1"}
+  - {id: name:ralf-ebner-dblphdxbceeyb, dblp: "73/1244-1"}
+  - {id: name:roland-wismuller-dblphdxbdid, dblp: "73/1383"}
+  - {id: name:ronald-charles-moore-dblpfaxeiee, dblp: "50/4844"}
+  - {id: name:sven-schindler-dblpdfxde, dblp: "35/34"}
+  - {id: name:thomas-erlebach-dblpexthomaserlebach, dblp: "e/ThomasErlebach"}
+  - {id: name:thomas-rehfinger-dblpaaxjga, dblp: "00/960"}
+  - {id: name:thomas-zimmermann-dblpbjxdgcc, dblp: "19/3622"}
+  - {id: name:torsten-fink-dblpfxtorstenfink, dblp: "f/TorstenFink"}
+  - {id: name:ulrich-rehberg-dblpjgxhib, dblp: "96/781"}
+  - {id: name:welf-lowe-dblplxwelflowe, dblp: "l/WelfLowe"}
+  - {id: name:wolfgang-obeloer-dblpiaxeigj, dblp: "80/4869"}
+  - {id: name:wolfgang-rehm-dblpbdxdijh, dblp: "13/3897"}
+  - {id: name:wolfram-amme-dblpfaxchfh, dblp: "50/2757"}

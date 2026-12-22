@@ -1,0 +1,36 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,session,Organizers,,,,wups2010.txt
+1,2010,talk,Organizing committee,Jan Haase (organizer); Christoph Grimm (organizer),Organizers,,wups2010.txt
+1,2010,session,Papers,,,,wups2010.txt
+1,2010,paper,SystemC-AMS Models for Low-Power Heterogeneous Designs: Application to a WSN for the Detection of Seismic Perturbations,Antoine Lévêque; François Pêcheux; Marie-Minerve Louërat; Hassan Aboushady; Michel Vasilevski,Papers,,wups2010.txt
+1,2010,paper,Multilevel Sensor Node Simulation within a TLM-like Network Simulation Framework,Joseph Wenninger; Markus Damm; Javier Moreno Molina; Jan Haase; Christoph Grimm,Papers,,wups2010.txt
+1,2010,paper,Analytical Modeling of the Detection Capability in Ultra-Low Power Wireless Sensor Networks,Paolo Medagliani; Vincent Gay; Jeremie Leguay; Mario Lopez-Ramos; Gianluigi Ferrari,Papers,,wups2010.txt
+1,2010,paper,Optimized Protocol Processing for a Low-Power Wireless Senor Node,Rainer Matischek; Markus Dielacher; Martin Flatscher; Thomas Herndl; Josef Prainsack,Papers,,wups2010.txt
+1,2010,paper,PowWow : Power Optimized Hardware/Software Framework for Wireless Motes,Olivier Berder; Olivier Sentieys,Papers,,wups2010.txt
+1,2010,paper,A BAW based Transceiver used as Wake-Up Receiver,Markus Dielacher; Josef Prainsack; Martin Flatscher; Rainer Matischek; Thomas Herndl; Wolfgang Pribyl,Papers,,wups2010.txt
+1,2010,paper,A First Experimental Investigation of the Practical Efficiency of Battery Scheduling,Damien Miliche; Maurits de Graaf; Gerard Hoekstra; Marijn R. Jongerden; Boudewijn R. Haverkort,Papers,,wups2010.txt
+1,2010,paper,Dynamic Data Dissemination Technique for WSN,Zeeshan Ali Khan; Cécile Belleudy; Michel Auguin,Papers,,wups2010.txt
+1,2010,paper,Routing versus energy optimization in a linear network,Tom Coenen; Jan-Kees C. W. van Ommeren; Maurits de Graaf,Papers,,wups2010.txt
+1,2010,paper,Energy Consumption Estimation and Profiling in Wireless Sensor Networks,Javier Moreno Molina; Jan Haase; Christoph Grimm,Papers,,wups2010.txt
+1,2010,paper,Long-duration Reliability Tests of Low Power Wireless Sensing and Control Links in an Office Environment,Koen Holtman,Papers,,wups2010.txt
+2,2011,session,Organizers,,,,wups2011.txt
+2,2011,talk,Organizing committee,Jan Haase (organizer); Christoph Grimm (organizer),Organizers,,wups2011.txt
+2,2011,session,Papers,,,,wups2011.txt
+2,2011,paper,Accurate Energy Consumption Evaluation of Preamble Sampling MAC Protocols for WSN,Muhammad Mahtab Alam; Olivier Berder; Daniel Ménard; Olivier Sentieys,Papers,,wups2011.txt
+2,2011,paper,Distributed Multi-Level Simulation of Wireless Sensor Networks,Mario Lang; Jan Haase; Joseph Wenninger,Papers,,wups2011.txt
+2,2011,paper,Energy Efficient Multi Channel Design for ClusteredWireless Sensor Networks,Zeeshan Ali Khan; Cécile Belleudy; Michel Auguin,Papers,,wups2011.txt
+2,2011,paper,Real-Time Wireless MAC Protocol for Devices with Low-Power Protocol Processor Support,Rainer Matischek; Thomas Herndl; Christoph Grimm; Jan Haase,Papers,,wups2011.txt
+2,2011,paper,Movement detection: A dynamic power switch for controlling movement dependent features,Damien Miliche,Papers,,wups2011.txt
+2,2011,paper,A Video Monitoring Application forWireless Sensor Networks using IEEE 802.15.4,Sébastien Bilavarn; Andrea Castagnetti; Laurent Rodriguez,Papers,,wups2011.txt
+2,2011,paper,Choosing the best wireless protocol for typical applications,Klaus Gravogl; Jan Haase; Christoph Grimm,Papers,,wups2011.txt
+2,2011,paper,Routing recommendations for low-latency 802.15.4 control networks,Koen Holtman; Peter van der Stok,Papers,,wups2011.txt
+3,2013,session,Organizers,,,,wups2013.txt
+3,2013,talk,Organizing committee,Jan Haase (organizer),Organizers,,wups2013.txt
+3,2013,session,Papers,,,,wups2013.txt
+3,2013,paper,On the Energy Savings of Adaptive Transmit Power for Wireless Sensor Networks Radio Transceivers,Muhammad Mahtab Alam; Olivier Berder; Daniel Ménard; Olivier Sentieys,Papers,,wups2013.txt
+3,2013,paper,Simplified Commissioning and Maintenance for Wireless Sensor Networks: a Novel Software Tool,Levente Barta; David Boyle; Brendan O'Flynn; Emanuel M. Popovici,Papers,,wups2013.txt
+3,2013,paper,Prototyping an Energy Harvesting Wireless Sensor Network Application Using HarvWSNet,Florian Broekaert; Amine Didioui; Carolynn Bernier; Olivier Sentieys,Papers,,wups2013.txt
+3,2013,paper,Mobility Management Approach for IEEE802.15.4/ZigBee Nodes in a Noisy Environment,Chiraz Chaabane; Alain Pegatoquet; Michel Auguin; Maher Ben Jemaa,Papers,,wups2013.txt
+3,2013,paper,Adaptive Filter for Energy Predictor in Energy Harvesting Wireless Sensor Networks,Trong Nhan Le; Olivier Sentieys; Olivier Berder; Alain Pegatoquet; Cécile Belleudy,Papers,,wups2013.txt
+3,2013,paper,Combination of hybrid energy harvesters with MEMS piezoelectric and nano-Watt radio wake up to extend lifetime of system for wireless sensor nodes,Michele Magno; Nathan Jackson; Alan Mathewson; Luca Benini; Emanuel M. Popovici,Papers,,wups2013.txt
+3,2013,paper,Efficient Building Automation Simulation Using System on Chip Simulation Techniques,Joseph Wenninger; Jan Haase,Papers,,wups2013.txt

@@ -1,0 +1,12 @@
+# SOS in Physics and CS 2004 (1st SOS in Physics and CS), held with ARCS 2004
+# source: https://dl.gi.de/handle/20.500.12116/29355; https://dblp.org/rec/conf/arcs/EisenbergR04; https://dblp.org/rec/conf/arcs/Fritzsche04; https://dblp.org/rec/conf/arcs/SilvaR04; https://dblp.org/rec/conf/arcs/Kiesewetter04; https://dblp.org/rec/conf/arcs/SchreiterRHMS04; https://dblp.org/rec/conf/arcs/KrauseGSG04; https://dblp.org/rec/conf/arcs/Reiss04; https://dblp.org/rec/conf/arcs/FeySL04 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Zur Beschreibung grobgranularer Schüttgüter mit zellulären Automaten | Werner Eisenberg {Werner Eisenberg Dblpbcxjia}; Uwe Renner {Uwe Renner Dblphhxbife}
+An approach to molecular electronics by self organization of molecular units | Wolfgang Fritzsche {Wolfgang Fritzsche Dblphixeidj}
+Ant Colony Optimization for dynamic Traveling Salesman Problems | Carlos A. Silva {Carlos A. Silva Dblpdgxbaejyb}; Thomas A. Runkler {Thomas A. Runkler Dblphgxegc}
+DIGORGAO - A Digital Problem Solution Concept | Helmut Kiesewetter {Helmut Kiesewetter Dblpacxbhcb}
+Pulse coupled neural networks with adaptive synapses for image segmentation | Jörg Schreiter {Jörg Schreiter Dblpefxefcb}; Ulrich Ramacher {Ulrich Ramacher Dblpccxfbje}; Arne Heittmann {Arne Heittmann Dblpcgxgfjb}; Daniel Matolin {Daniel Matolin Dblpffxcgga}; René Schüffny {René Schüffny Dblpbdxdiff}
+Towards a Selforganized Control of Wireless Multihop Ad Hoc Communication Networks | Wolfram Krause {Wolfram Krause Dblphfxfigi}; Ingmar Glauche {Ingmar Glauche Dblphfxdhgj}; Rudolf Sollacher {Rudolf Sollacher Dblpbbxccja}; Martin Greiner {Martin Greiner Dblpibxfidh}
+Kreuzkatalytische Netzwerke als Wirtschaftsprinzip | Karl-Michael Reiß {Karl-Michael Reiß Dblpgdxbgjc}
+Reconfigurable OPTO-ASICs as base for future self-organizing CMOS cameras | Dietmar Fey {Dietmar Fey Dblpajxehch}; Daniel Schmidt {Daniel Schmidt Dblpccxbjgfyd}; Andreas Loos {Andreas Loos Dblpaexfbif}

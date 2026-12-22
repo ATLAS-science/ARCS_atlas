@@ -1,0 +1,31 @@
+# ARCS 2022
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://arcs-conference.org/history/arcs-2022 (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 18 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote SpMV: An embarrassing kernel for modern compute devices | Georgios I. Goumas {Georgios I. Goumas Dblphexdceg}
+@keynote Low-level Fun with Parallel Runtime Systems | Michael Klemm {Michael Klemm Dblpaexfcca}
+@session Energy Efficiency | 
+Energy Efficient Frequency Scaling on GPUs in Heterogeneous HPC Systems | Karlo Kraljic {Karlo Kraljic Dblpddfxifge}; Daniel Kerger {Daniel Kerger Dblpddfxhjjh}; Martin Schulz {Martin Schulz Dblpahxgffj}
+Dual-IS: Instruction Set Modality for Efficient Instruction Level Parallelism | Kari Hepola {Kari Hepola Dblpcicxejbc}; Joonas Multanen {Joonas Multanen Dblpbhdxijjb}; Pekka Jääskeläinen {Pekka Jääskeläinen Dblphcxcjdi}
+Pasithea-1: An Energy-Efficient Self-contained CGRA with RISC-Like ISA | Tobias Kaiser {Tobias Kaiser Dblpghxjei}; Friedel Gerfers {Friedel Gerfers Dblpdbxeffi}
+@session Applied Machine Learning | 
+Orchestrated Co-scheduling, Resource Partitioning, and Power Capping on CPU-GPU Heterogeneous Systems via Machine Learning | Issa Saba {Issa Saba Dblpddfxiaad}; Eishi Arima {Eishi Arima Dblpbcjxhheb}; Dai Liu {Dai Liu Dblpbicxjdgc}; Martin Schulz {Martin Schulz Dblpahxgffj}
+FPGA-Based Dynamic Deep Learning Acceleration for Real-Time Video Analytics | Yufan Lu {Yufan Lu Dblpchbxjjhj}; Cong Gao {Cong Gao Dblpbdcxgcdh}; Rappy Saha {Rappy Saha Dblpcbcxdgfa}; Sangeet Saha {Sangeet Saha Dblpchxbbegh}; Klaus D. McDonald-Maier {Klaus D. McDonald-Maier Dblphixeedd}; Xiaojun Zhai {Xiaojun Zhai Dblphaxjeff}
+@session Advanced Computing Techniques | 
+Effects of Approximate Computing on Workload Characteristics | Daniel Maier {Daniel Maier Dblpaaxhhayc}; Stefan Schirmeister {Stefan Schirmeister Dblpddfxifjb}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}
+QPU-System Co-design for Quantum HPC Accelerators | Karen Wintersperger {Karen Wintersperger Dblpdchxhdgg}; Hila Safi {Hila Safi Dblpcgexabaa}; Wolfgang Mauerer {Wolfgang Mauerer Dblphexgje}
+@session Hardware and Software System Security | 
+Protected Functions: User Space Privileged Function Calls | Nafiseh Moti {Nafiseh Moti Dblpccjxcecg}; Reza Salkhordeh {Reza Salkhordeh Dblpbgaxhhca}; André Brinkmann {André Brinkmann Dblpiexcfae}
+Using Look Up Table Content as Signatures to Identify IP Cores in Modern FPGAs | Ali Asghar {Ali Asghar Dblpcjxihgbyb}; Amanda Katherine Robillard {Amanda Katherine Robillard Dblpddfxiehh}; Ilya Tuzov {Ilya Tuzov Dblpbjbxibig}; Andreas Becher {Andreas Becher Dblpbfdxagfa}; Daniel Ziener {Daniel Ziener Dblpiixdaag}
+Hardware Isolation Support for Low-Cost SoC-FPGAs | Daniele Passaretti {Daniele Passaretti Dblpcdcxiacd}; Felix Boehm {Felix Boehm Dblpcgaxdhgi}; Martin Wilhelm {Martin Wilhelm Dblpjaxdbee}; Thilo Pionteck {Thilo Pionteck Dblpfcxifb}
+@session Reliable and Fault-tolerant Systems | 
+Memristor Based FPGAs: Understanding the Effect of Configuration Memory Faults | Tobias Schwarz {Tobias Schwarz Dblpbdxbjed}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+On the Reliability of Real-Time Operating System on Embedded Soft Processor for Space Applications | Andrea Portaluri {Andrea Portaluri Dblpcjixfeej}; Sarah Azimi {Sarah Azimi Dblpbgjxjcfb}; Corrado De Sio {Corrado De Sio Dblpcdfxadch}; Daniele Rizzieri {Daniele Rizzieri Dblpddfxicdb}; Luca Sterpone {Luca Sterpone Dblpggxdfai}
+@session Organic Computing | 
+NDNET: A Unified Framework for Anomaly and Novelty Detection | Jens Decke {Jens Decke Dblpddfxigje}; Jörn Schmeißing {Jörn Schmeißing Dblpcdcxeghb}; Diego Botache {Diego Botache Dblpcfcxiihf}; Maarten Bieshaar {Maarten Bieshaar Dblpcbexdcef}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}
+Organic Computing to Improve the Dependability of an Automotive Environment | Timo Kisselbach {Timo Kisselbach Dblpddfxhjec}; Simon Meckel {Simon Meckel Dblpcagxiaab}; Mathias Pacher {Mathias Pacher Dblphexfgdd}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; Roman Obermaisser {Roman Obermaisser Dblpgexbbac}
+A Context Aware and Self-improving Monitoring System for Field Vegetables | Nils Lüling {Nils Lüling Dblpcijxbbje}; Jonas Boysen {Jonas Boysen Dblpddfxigba}; Henning Kuper {Henning Kuper Dblpddfxiccb}; Anthony Stein {Anthony Stein Dblpbegxficf}
+Semi-model-Based Reinforcement Learning in Organic Computing Systems | Wenzel Pilar von Pilchau {Wenzel Pilar von Pilchau Dblpcfixaefh}; Anthony Stein {Anthony Stein Dblpbegxficf}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Deep Reinforcement Learning with a Classifier System - First Steps | Connor Schönberner {Connor Schönberner Dblpddfxicbd}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+GAE-LCT: A Run-Time GA-Based Classifier Evolution Method for Hardware LCT Controlled SoC Performance-Power Optimization | Anmol Surhonne {Anmol Surhonne Dblpceexcddi}; Nguyen Anh Vu Doan {Nguyen Anh Vu Doan Dblpbiexfgfb}; Florian Maurer {Florian Maurer Dblpeexbhhfyd}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}

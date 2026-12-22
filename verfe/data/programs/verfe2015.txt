@@ -1,0 +1,12 @@
+# VERFE 2015 (11th VERFE), held with ARCS 2015
+# source: https://www.vde-verlag.de/proceedings-de/563657016.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+An Efficient Single Round Signature Protected Message Exchange Agreement Protocol for Wireless Distributed Networks | Omar Bousbiba {Omar Bousbiba Dblpcagxccce}
+Cross-Layer Dependency Analysis for Safety-Critical Systems Design | Mischa Möstl {Mischa Möstl Dblpbgixchhc}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Model Checker-Based Delay Fault Testing of Sequential Circuits | Savas Takan {Savas Takan Dblpbhexiijg}; Berkin Guler {Berkin Guler Dblpcacxhbbj}; Tolga Ayav {Tolga Ayav Dblpcbxbahe}
+Error Detection Codes for Arbitrary Errors Modeled by Error Graphs | Günther Nieß {Günther Nieß Dblpbgjxjgbj}; Thomas Kern {Thomas Kern Dblpchxbdeh}; Michael Gössel {Michael Gössel Dblphaxddah}
+Reliability Impact of Data Deduplication Techniques | Peter Sobe {Peter Sobe Dblpcixbcej}
+A Framework for Adaptive Software-Based Reliability in COTS Many-Core Processors | Mohammad Shadi Alhakeem; Peter Munk {Peter Munk Dblpbfgxffgf}; Raphael Lisicki {Raphael Lisicki Dblpbhexcbcj}; Helge Parzyjegla {Helge Parzyjegla Dblpfexbdac}; Gero Mühl {Gero Mühl Dblpbhxgfgc}
+Dependable Systems Modeling and Reliability Property Evaluation by Model Checking | Martin Größl {Martin Größl Dblpbgfxdgde}
+Regular Expressions for Fault Handling in Sequential Circuits | Fevzi Belli {Fevzi Belli Dblphexedcb}

@@ -1,0 +1,9 @@
+# VERFE 2016 (12th VERFE), held with ARCS 2016
+# source: https://www.vde-verlag.de/proceedings-de/564157020.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Using Failure Semantics to Maintain Safety for Dynamic Composed Systems | Georg Jäger {Georg Jäger Dblpbfaxibeb}; Tino Brade {Tino Brade Dblpbbixfdeb}; Sebastian Zug {Sebastian Zug Dblphgxghbh}
+FABAN – Fault-Tolerant Atomic Broadcast and Agreement in Bridge-Connected Networks | Klaus Echtle {Klaus Echtle Dblpcjxdjag}; Valentin Fitz {Valentin Fitz Dblpcfixgjad}
+A Fast Byzantine Fault-Tolerant Diagnostic Agreement Protocol for Synchronous Distributed Systems | Omar Bousbiba {Omar Bousbiba Dblpcagxccce}; Klaus Echtle {Klaus Echtle Dblpcjxdjag}
+Combination of Data Deduplication and Redundancy Techniques in Distributed Systems | Peter Sobe {Peter Sobe Dblpcixbcej}
+Enhancing Nanosatellite Dependability Through Autonomous Chip-Level Debug Capabilities | Christian M. Fuchs {Christian M. Fuchs Dblpbfjxifei}; Nikolaus Dafinger; Martin Langer {Martin Langer Dblpbfjxiebj}; Carsten Trinitis {Carsten Trinitis Dblpefxbcec}

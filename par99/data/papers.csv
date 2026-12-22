@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,session,Papers,,,,par991999.txt
+1,1999,paper,A Framework for Recording and Visualizing Event Traces in Parallel Systems with Load Balancing,Ralf Ebner; Thomas Erlebach; Claudia Gold; Clemens Harlfinger; Roland Wismüller,Papers,,par991999.txt
+1,1999,paper,Programmierumgebung für Mobile Agenten in heterogenen Workstation-Clustern,Claus Grewe; Wolfgang Obelöer; Holger Pals,Papers,,par991999.txt
+1,1999,paper,"Amica: einfache, uniforme Nutzung heterogener, verteilter, dynamischer Ressourcen",Torsten Fink; Thomas Zimmermann; Eberhard Zehendner,Papers,,par991999.txt
+1,1999,paper,Multiple devices under MPICH,Sven Schindler; Wolfgang Rehm,Papers,,par991999.txt
+1,1999,paper,Parallel Computation of High Voltage Apparatus on Different Architectures,Carsten Trinitis; Michael Eberl,Papers,,par991999.txt
+1,1999,paper,Parallelizing the Search for Good Linear Codes,Thomas Rehfinger; N. Suresh Babu; Karl-Heinz Zimmermann,Papers,,par991999.txt
+1,1999,paper,Hybrides Scheduling,Ronald Charles Moore; Melanie Klang; Bernd Klauer; Klaus Waldschmidt,Papers,,par991999.txt
+1,1999,paper,Almost Optimal Schedules with a Simple Protocol,Ulrich Rehberg; Klaus Schröder,Papers,,par991999.txt
+1,1999,paper,Mapping List Algorithms on Parallel Systems,Wolfram Amme; Peter Braun; Welf Löwe; Eberhard Zehendner,Papers,,par991999.txt

@@ -1,0 +1,10 @@
+# FORMUS3IC 2020 (5th FORMUS3IC), held with ARCS 2020
+# source: https://doi.org/10.1007/978-3-030-52794-5; https://dblp.org/rec/conf/arcs/ReindlMN20; https://dblp.org/rec/conf/arcs/FrauenschlagerR20; https://dblp.org/rec/conf/arcs/DentgenRM20; https://dblp.org/rec/conf/arcs/FritzSM20 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dietmar Fey {Dietmar Fey Dblpajxehch} [organizer]; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg} [organizer]
+@session Papers | 
+Scalable, Decentralized Battery Management System Based on Self-organizing Nodes | Andrea Reindl {Andrea Reindl Dblpchaxdeic}; Hans Meier {Hans Meier Dblpbhdxgebh}; Michael Niemetz {Michael Niemetz Dblpfgxhdfh}
+Security Improvements by Separating the Cryptographic Protocol from the Network Stack onto a Multi-MCU Architecture | Tobias Frauenschläger {Tobias Frauenschläger Dblpchaxdgbi}; Sebastian Renner {Sebastian Renner Dblpchaxdcgi}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Equally Distributed Bus-Communication Access Rights for Inter MCU Communication Using Multimaster SPI | Manuel Dentgen {Manuel Dentgen Dblpchaxdhaa}; Sebastian Renner {Sebastian Renner Dblpchaxdcgi}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Accelerating Real-Time Applications with Predictable Work-Stealing | Florian Fritz {Florian Fritz Dblpbicxaceg}; Michael Schmid {Michael Schmid Dblpbbixhgeeyc}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}

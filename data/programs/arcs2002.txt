@@ -1,0 +1,23 @@
+# ARCS 2002
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@keynote Communicating Cars: A Case for Ubiquitous Computing in the Automotive Domain | Ralf Guido Herrtwich {Ralf Guido Herrtwich Dblphcxfbhj}
+@keynote Microprocessor Architectures for the Mobile Internet Era | Marc Fleischmann {Marc Fleischmann Dblpddxgcbc}
+An Architecture for the Integration of Physical and Informational Spaces | Scott M. Thayer {Scott M. Thayer Dblpjfxhbb}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}
+A Context System for a Mobile Service Platform | Fritz Hohl {Fritz Hohl Dblpiixdigi}; Lars Mehrmann {Lars Mehrmann Dblpchxbgaj}; Amen Hamdan {Amen Hamdan Dblpjexghij}
+Detecting Context in Distributed Sensor Networks by Using Smart Context-Aware Packets | Florian Michahelles {Florian Michahelles Dblpmxflorianmichahelles}; Michael Samulowitz {Michael Samulowitz Dblpefxdfbc}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+A Ubiquitous Control Architecture for Low Power Systems | James "Wez" Weatherall {James "Wez" Weatherall Dblpehxbggc}; Duncan Grisby {Duncan Grisby Dblphjxfjja}
+Software Architecture-Based Adaptation for Pervasive Systems | Shang-Wen Cheng {Shang-Wen Cheng Dblpabxedag}; David Garlan {David Garlan Dblpabxccab}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}; João Pedro Sousa {João Pedro Sousa Dblpeixgggb}; Bridget Spitznagel {Bridget Spitznagel Dblpgixbfdf}; Peter Steenkiste {Peter Steenkiste Dblpsxpetersteenkiste}; Ningning Hu {Ningning Hu Dblpadxdbhe}
+KECho - Event Communication for Distributed Kernel Services | Christian Poellabauer {Christian Poellabauer Dblpeixcdjj}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Jiantao Kong {Jiantao Kong Dblpddxdag}
+A Fine-Grained Addressing Concept for GeoCast | Peter Coschurba {Peter Coschurba Dblpiaxbeeb}; Kurt Rothermel {Kurt Rothermel Dblprxkurtrothermel}; Frank Dürr {Frank Dürr Dblpcaxgfcb}
+Data Paths in Wearable Communication Networks | Christian Decker {Christian Decker Dblpjjxedgeyb}; Michael Beigl {Michael Beigl Dblpjhxebhi}
+Location and Network Quality Issues in Local Area Wireless Networks | Georgi Tonev {Georgi Tonev Dblphcxfha}; Vaidy S. Sunderam {Vaidy S. Sunderam Dblpsxvaidyssunderam}; Roger J. Loader {Roger J. Loader Dblpcdxbgfb}; James S. Pascoe {James S. Pascoe Dblpfcxgaga}
+Design Tradeoffs for Embedded Network Processors | Tilman Wolf {Tilman Wolf Dblpbaxfceb}; Mark A. Franklin {Mark A. Franklin Dblpehxdbhh}
+Reconfigurable RISC - A New Approach for Space-Efficient Superscalar Microprocessor Architecture | Sascha Wennekers {Sascha Wennekers Dblpacxcjch}; Christian Siemers {Christian Siemers Dblpbfxdbbh}
+Cached Two-Level Adaptive Branch Predictors with Multiple Stages | Colin Egan {Colin Egan Dblpafxcbhi}; Gordon B. Steven {Gordon B. Steven Dblphexcfeh}; Lucian N. Vintan {Lucian N. Vintan Dblpfdxcibb}
+On the Combination of Assertions and Virtual Prototyping for the Design of Safety-Critical Systems | Tim Oodes {Tim Oodes Dblpcfxgbbe}; Holger Krisp {Holger Krisp Dblpiexjec}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Ubiquitous Access to Wide-Area High-Performance Computing | Frank Burchert {Frank Burchert Dblpfaxecaf}; Stephan Gatzka {Stephan Gatzka Dblpgdxbebh}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}; Chang-Kun Lee {Chang-Kun Lee Dblpfaxbbfj}; Ulrike Lucke {Ulrike Lucke Dblplxulucke}; Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}
+Filter Similarities in Content-Based Publish/Subscribe Systems | Gero Mühl {Gero Mühl Dblpbhxgfgc}; Ludger Fiege {Ludger Fiege Dblphdxbaie}; Alejandro P. Buchmann {Alejandro P. Buchmann Dblpbxapbuchmann}
+A Bluetooth Remote Control System | Fridtjof Feldbusch {Fridtjof Feldbusch Dblpgbxfcgf}; Alexander Paar {Alexander Paar Dblphhxcgbe}; Manuel Odendahl {Manuel Odendahl Dblpcjxcde}; Ivan Ivanov {Ivan Ivanov Dblpbjxbfif}
+Rendezvous Layer Protocols for Bluetooth-Enabled Smart Devices | Frank Siegemund {Frank Siegemund Dblpfjxcgah}; Michael Rohs {Michael Rohs Dblphbxgdib}
+A Robust Header Compression Simulator & Visualizer | Xiaoyuan Gu {Xiaoyuan Gu Dblpefxbdfe}; Hannes Hartenstein {Hannes Hartenstein Dblpcfxcbbc}; Stefan Fischer {Stefan Fischer Dblpfxstefanfischer}

@@ -1,0 +1,5 @@
+# One row per edition of CompSpace. Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2017	1	arcs	April 3-6, 2017	Vienna, Austria	https://www.vde-verlag.de/proceedings-de/564395001.html
+2	2018	2	arcs	April 9-12, 2018	Braunschweig, Germany	https://www.vde-verlag.de/books/454559/arcs-2018.html
+3	2020	4	arcs	May 25-28, 2020	Aachen, Germany (not held on site)	https://doi.org/10.1007/978-3-030-52794-5

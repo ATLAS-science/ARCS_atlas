@@ -1,0 +1,5 @@
+# One row per edition of DRS. Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2004	0	arcs	March 23-26, 2004	Augsburg, Germany	https://dl.gi.de/handle/20.500.12116/29355
+2	2005	0	arcs	March 14-17, 2005	Innsbruck, Austria	https://dblp.org/db/conf/arcs/arcs2005drs.html
+3	2006	0	arcs	March 13-16, 2006	Frankfurt/Main, Germany	https://dblp.org/db/conf/arcs/arcs2006w.html
