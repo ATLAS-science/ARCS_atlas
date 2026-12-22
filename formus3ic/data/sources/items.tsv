@@ -19,6 +19,7 @@ year	kind	title	people	source
 2017	paper	Performance and Freedom From Interference - a contradiction in embedded automotive multi-core applications?	Andre Goebel#;Ralph Mader#129/7575;Ovidiu Tripon#	https://www.vde-verlag.de/proceedings-de/564395014.html
 2017	paper	A Methodology to Estimate the Energy Consumption and Processing Time for Image Processing Algorithms in Advanced Driver Assistance Systems	Christian Hartmann#42/5042-3;Christian Widerspick#;Dietmar Fey#09/4727	https://www.vde-verlag.de/proceedings-de/564395014.html
 2017	paper	Estimation of Time Behavior of Selected Autonomous Driving Algorithms using GPGPU-Sim	Christian Widerspick#;Christian Hartmann#42/5042-3;Dietmar Fey#09/4727	https://www.vde-verlag.de/proceedings-de/564395014.html
+2017	paper	Overview of worst case execution time analysis in single- and multicore environments	Christian Zoubek#165/0486;Peter Trommler#14/4379	https://www.vde-verlag.de/proceedings-de/564395014.html
 2018	session	Organizers		https://www.vde-verlag.de/books/454559/arcs-2018.html
 2018	talk	Organizing committee	Dietmar Fey [organizer]#09/4727;Jürgen Mottok [organizer]#16/6896	https://www.vde-verlag.de/books/454559/arcs-2018.html
 2018	session	Papers		https://www.vde-verlag.de/books/454559/arcs-2018.html

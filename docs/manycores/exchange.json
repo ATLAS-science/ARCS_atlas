@@ -22,6 +22,30 @@
  ],
  "people": [
   {
+   "id": "name:maraike-schellmann-dblpdexbfgc",
+   "name": "Maraike Schellmann",
+   "aliases": [],
+   "dblp": [
+    "34/1562"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sergei-gorlatch-dblpiexfccd",
+   "name": "Sergei Gorlatch",
+   "aliases": [],
+   "dblp": [
+    "84/5223"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alejandro-czutro-dblphcxbbbfh",
    "name": "Alejandro Czutro",
    "aliases": [],
@@ -39,6 +63,18 @@
    "aliases": [],
    "dblp": [
     "b/BerndBecker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominik-meilander-dblpccxbgcf",
+   "name": "Dominik Meiländer",
+   "aliases": [],
+   "dblp": [
+    "22/1625"
    ],
    "orcid": "",
    "affiliations": [],
@@ -82,11 +118,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:maraike-schellmann-dblpdexbfgc",
-   "name": "Maraike Schellmann",
+   "id": "name:jost-berthold-dblpjjxjdj",
+   "name": "Jost Berthold",
    "aliases": [],
    "dblp": [
-    "34/1562"
+    "99/939"
    ],
    "orcid": "",
    "affiliations": [],
@@ -118,6 +154,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mischa-dieterle-dblpgdxbhgd",
+   "name": "Mischa Dieterle",
+   "aliases": [],
+   "dblp": [
+    "63/1763"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:oleg-lobachev-dblpajxefdg",
+   "name": "Oleg Lobachev",
+   "aliases": [],
+   "dblp": [
+    "09/4536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:philipp-kegel-dblpdcxicj",
    "name": "Philipp Kegel",
    "aliases": [],
@@ -142,11 +202,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sergei-gorlatch-dblpiexfccd",
-   "name": "Sergei Gorlatch",
+   "id": "name:rita-loogen-dblplxritaloogen",
+   "name": "Rita Loogen",
    "aliases": [],
    "dblp": [
-    "84/5223"
+    "l/RitaLoogen"
    ],
    "orcid": "",
    "affiliations": [],
@@ -272,6 +332,54 @@
     {
      "id": "name:philipp-kegel-dblpdcxicj",
      "as_printed": "Philipp Kegel"
+    },
+    {
+     "id": "name:maraike-schellmann-dblpdexbfgc",
+     "as_printed": "Maraike Schellmann"
+    },
+    {
+     "id": "name:sergei-gorlatch-dblpiexfccd",
+     "as_printed": "Sergei Gorlatch"
+    }
+   ]
+  },
+  {
+   "id": "manycores2009:007",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Distributed Memory Programming on Many-Cores: A Case Study Using Eden Divide-&-Conquer Skeletons",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:jost-berthold-dblpjjxjdj",
+     "as_printed": "Jost Berthold"
+    },
+    {
+     "id": "name:mischa-dieterle-dblpgdxbhgd",
+     "as_printed": "Mischa Dieterle"
+    },
+    {
+     "id": "name:oleg-lobachev-dblpajxefdg",
+     "as_printed": "Oleg Lobachev"
+    },
+    {
+     "id": "name:rita-loogen-dblplxritaloogen",
+     "as_printed": "Rita Loogen"
+    }
+   ]
+  },
+  {
+   "id": "manycores2009:008",
+   "edition": 1,
+   "year": 2009,
+   "kind": "paper",
+   "title": "Implementing a Data-Parallel Application with Low Data Locality on Multicore Processors",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:dominik-meilander-dblpccxbgcf",
+     "as_printed": "Dominik Meiländer"
     },
     {
      "id": "name:maraike-schellmann-dblpdexbfgc",

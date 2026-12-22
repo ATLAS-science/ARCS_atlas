@@ -11,3 +11,4 @@ A survey of fault tolerance approaches on different architecture levels | Lukas 
 Performance and Freedom From Interference - a contradiction in embedded automotive multi-core applications? | Andre Goebel; Ralph Mader {Ralph Mader Dblpbcjxhfhf}; Ovidiu Tripon
 A Methodology to Estimate the Energy Consumption and Processing Time for Image Processing Algorithms in Advanced Driver Assistance Systems | Christian Hartmann {Christian Hartmann Dblpecxfaecyd}; Christian Widerspick; Dietmar Fey {Dietmar Fey Dblpajxehch}
 Estimation of Time Behavior of Selected Autonomous Driving Algorithms using GPGPU-Sim | Christian Widerspick; Christian Hartmann {Christian Hartmann Dblpecxfaecyd}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Overview of worst case execution time analysis in single- and multicore environments | Christian Zoubek {Christian Zoubek Dblpbgfxaeig}; Peter Trommler {Peter Trommler Dblpbexedhj}

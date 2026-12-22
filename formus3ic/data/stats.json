@@ -1,7 +1,7 @@
 {
  "workshops_total": 5,
  "workshops_with_programme": 5,
- "papers": 35,
+ "papers": 36,
  "posters": 0,
  "talks": 5,
  "talks_by_kind": {
@@ -12,14 +12,14 @@
  },
  "sessions": 10,
  "sessions_with_chairs": 0,
- "authors": 61,
+ "authors": 63,
  "people_without_paper": 0,
- "coauthor_links": 142,
- "groups": 5,
+ "coauthor_links": 143,
+ "groups": 6,
  "largest_group": 30,
  "single_people": 0,
  "confidence": {
-  "high": 61,
+  "high": 63,
   "medium": 0,
   "low": 0
  },
