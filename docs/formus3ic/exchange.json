@@ -374,6 +374,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:christian-zoubek-dblpbgfxaeig",
+   "name": "Christian Zoubek",
+   "aliases": [],
+   "dblp": [
+    "165/0486"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:christoph-hartmann-dblphjxfbcg",
    "name": "Christoph Hartmann",
    "aliases": [],
@@ -572,6 +584,18 @@
    "name": "Ovidiu Tripon",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:peter-trommler-dblpbexedhj",
+   "name": "Peter Trommler",
+   "aliases": [],
+   "dblp": [
+    "14/4379"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -1158,6 +1182,24 @@
     {
      "id": "name:dietmar-fey-dblpajxehch",
      "as_printed": "Dietmar Fey"
+    }
+   ]
+  },
+  {
+   "id": "formus3ic2017:010",
+   "edition": 2,
+   "year": 2017,
+   "kind": "paper",
+   "title": "Overview of worst case execution time analysis in single- and multicore environments",
+   "session": "Papers",
+   "people": [
+    {
+     "id": "name:christian-zoubek-dblpbgfxaeig",
+     "as_printed": "Christian Zoubek"
+    },
+    {
+     "id": "name:peter-trommler-dblpbexedhj",
+     "as_printed": "Peter Trommler"
     }
    ]
   },

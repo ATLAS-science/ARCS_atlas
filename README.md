@@ -41,7 +41,7 @@ The meetings of 1970, 1974, 1980 and 1984-2026. The exact numbers of the current
 - [dblp](https://dblp.org/db/conf/arcs/), the computer science bibliography (dump of 2026-12-21, licence CC0).
   dblp gives every author an id of their own, so two people with the same name stay two circles.
 - [Crossref](https://www.crossref.org/): the years with digital identifiers (DOIs) were compared with it on 2026-12-22.
-  dblp lacked two papers of 1980 and the whole book of 1993 (52 papers); they are in `data/sources/extra-arcs.tsv`.
+  dblp lacked two papers of 1980 and the whole book of 1993 (53 papers); they are in `data/sources/extra-arcs.tsv`.
 - [The programme of ARCS 2026](https://easychair.org/smart-program/ARCS2026/): its papers are not in dblp yet.
 - The sites of the conference and the contents pages of its books: the programmes.
 
