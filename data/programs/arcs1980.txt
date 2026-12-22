@@ -1,0 +1,26 @@
+# ARCS 1980
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# source: https://www.crossref.org/ (read 2026-12-22): 2 papers that dblp lacks (data/sources/extra-arcs.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Entwurf und Bewertung von Rechensystemen | Eike Jessen {Eike Jessen Dblpjxeikejessen}
+COPE (Computer Performance Evaluator) - Ein Instrumentarium zur quantitativen Bewertung von Rechensystemen | C. Goerdt {C. Goerdt Dblpcdxebfj}; Winfried Materna {Winfried Materna Dblpigxejei}
+Monitoring in der Prozessrechentechnik | Norbert Schmitt {Norbert Schmitt Dblpcexddhd}
+Offene Kommunikationssysteme: Eine Übersicht | Sigram Schindler {Sigram Schindler Dblpihxbehj}
+Die virtuelle Netzwerkmaschine - Ein Werkzeug zur Entwicklung verteilter Betriebssysteme | Harald Kemen {Harald Kemen Dblpcjxcjbj}
+Input Tools as a Basis for Communicating Processes | Jan van den Bos {Jan van den Bos Dblpjfxchdg}
+Aktivierung und Zuordnung von kooperierenden Prozessen im ASSKO-Mehrprozessorsystem | Christoph Steigner {Christoph Steigner Dblpsxchristophsteigner}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Experiences and Opportunities in Vertical Migration of Function | A. Heller
+Probleme bei der vertikalen Verlagerung auf einem Großrechner | Raimund T. Kölsch {Raimund T. Kölsch Dblpibxgicb}
+Probleme der Emulation unkonventioneller Rechnerarchitekturen: pseudoassoziative Verarbeitung im Projekt EGPA | Arndt Bode {A. Bode Dblpbxabode}
+@talk Rechnergestützter Entwurf digitaler systeme: Stand, Probleme, Aussichten | Robert Piloty {Robert Piloty Dblpiexejah}
+APL*DS - Ein Programmsystem zur Spezifikation und Simulation von Computerhardware auf der Registertransferebene | Peter M. Behr {Peter M. Behr Dblpjexeffg}; Wolfgang K. Giloi {Wolfgang K. Giloi Dblpcexebhe}
+The Design of a Subprocessor with Dynamic Microprogramming with MIMOLA | Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}
+Kombinatorische Beschreibung und Lösung von Organisationsproblemen | Werner E. Kluge {Werner E. Kluge Dblpdexcgi}; Kurt Lautenbach {Kurt Lautenbach Dblplxklautenbach}
+On the Partitioning of Computing Systems into Communicating Agencies | Siegfried Wendt {Siegfried Wendt Dblpjaxedeg}
+Entwurf, Beschreibung und Implementierung von Systemen mit Hilfe der nebenläufigen Programmiersprache CAP | Franz J. Rammig {Franz J. Rammig Dblprxfranzjoseframmig}
+Ein Kalkül zur Konstruktion deadlockfreier Systeme | S. Keramidis {S. Keramidis Dblpigxfgfe}; L. Mackert {L. Mackert Dblpgbxbijj}
+@talk Einführung in die Sitzung "Betriebssysteme" | Hans-Jürgen Siegert {Hans-Jürgen Siegert Dblpifxgceh}
+Implementierungstechniken für Monitore | Jürgen Nehmer {Jürgen Nehmer Dblpnxjurgennehmer}
+Entwurf eines portablen Realzeit-Betriebssystems für Kleinrechner-Konfigurationen | Günter Valdorf {Günter Valdorf Dblpfgxebif}
+Domänen und Lokalitäten im DAS-Betriebssystem | Klaus-Peter Löhr {Klaus-Peter Löhr Dblplxkplohr}; Dieter Schuh {Dieter Schuh Dblpgaxgfic}; Peter Walter {Peter Walter Dblphhxccac}
+Untersuchungen zu Prepaging-Verfahren | D. Conrads {D. Conrads Dblpbhxebj}

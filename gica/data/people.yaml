@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:detlef-senger-dblpcdxfbjh, dblp: "23/5197"}
+  - {id: name:dieter-schutt-dblpifxfic, dblp: "85/582"}
+  - {id: name:fridolin-hofmann-dblpffxcbah, dblp: "55/2107"}
+  - {id: name:gordon-e-sayre-dblpecxbfjh, dblp: "42/1597"}
+  - {id: name:guy-g-boulaye-dblpjcxda, dblp: "92/30"}
+  - {id: name:hans-christoph-zeidler-dblpeaxdbbj, dblp: "40/3119"}
+  - {id: name:hans-jurgen-schneider-dblpafxfejf, dblp: "05/5495"}
+  - {id: name:hans-otto-leilich-dblpgixhadf, dblp: "68/7035"}
+  - {id: name:heidi-anlauff-dblpdbxfagd, dblp: "31/5063"}
+  - {id: name:heinz-schecher-dblpbexbjbc, dblp: "14/1912"}
+  - {id: name:helmut-k-berg-dblpeaxcajh, dblp: "40/2097"}
+  - {id: name:ingo-h-karlowsky-dblpbbxfiic, dblp: "11/5882"}
+  - {id: name:klaus-j-berkling-dblpabxhig, dblp: "01/786"}
+  - {id: name:konrad-zuse-dblpzxkonradzuse, dblp: "z/KonradZuse"}
+  - {id: name:paul-mies-dblpadxghjj, dblp: "03/6799"}
+  - {id: name:philip-h-enslow-jr-dblpeixchgi, dblp: "48/2768"}
+  - {id: name:richard-l-grimsdale-dblpihxdghb, dblp: "87/3671"}
+  - {id: name:sigram-schindler-dblpihxbehj, dblp: "87/1479"}
+  - {id: name:tien-chi-chen-dblpefxgcdf, dblp: "45/6235"}
+  - {id: name:ulrich-licht-dblpdjxed, dblp: "39/43"}
+  - {id: name:werner-e-kluge-dblpdexcgi, dblp: "34/268"}
+  - {id: name:wolfgang-handler-dblpgbxffbh, dblp: "61/5517"}
+  - {id: name:wolfgang-k-giloi-dblpcexebhe, dblp: "24/4174"}

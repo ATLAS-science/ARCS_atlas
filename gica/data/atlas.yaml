@@ -1,0 +1,23 @@
+# Settings of the GI Workshop Computer Architecture atlas. It has no repository of its own: it lives in the folder gica/ of the ARCS atlas,
+# and its page is docs/gica/ (build: ATLAS_SUB=gica).
+id: gica
+short: "GI Workshop Computer Architecture"
+name: "Computer Architecture: Workshop of the Gesellschaft für Informatik"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/gica/
+intro: >-
+  Every circle is a person who took part in GI Workshop Computer Architecture, the Computer Architecture: Workshop of the Gesellschaft für Informatik:
+  a single workshop of the German Informatics Society on how to build computers.
+  It met alone, in Erlangen in May 1975. It is not one of the numbered ARCS meetings, but dblp keeps it in the same series.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

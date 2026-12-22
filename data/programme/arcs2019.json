@@ -1,0 +1,177 @@
+{
+ "year": 2019,
+ "source": "https://find.library.upatras.gr/Record/978-3-030-18656-2/TOC",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Dependable Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardware/Software Co-designed Security Extensions for Embedded Devices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "S ^3 DES - Scalable Software Support for Dependable Embedded Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Real-Time Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Hybrid NoC Enabling Fail-Operational and Hard Real-Time Communication in MPSoC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource-Aware Parameter Tuning for Real-Time Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous Critical Sections in Real-Time Multiprocessor Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DSL-Based Acceleration of Automotive Environment Perception and Mapping Algorithms for Embedded CPUs, GPUs, and FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying the Concept of Artificial DNA and Hormone System to a Low-Performance Automotive Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Parallel Adaptive Swarm Search Framework for Solving Black-Box Optimization Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Leros: The Return of the Accumulator Machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Generic Functional Simulation of Heterogeneous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Dynamic Task Scheduling in a Task-Based Runtime System for Heterogeneous Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Scheduling of Pipelined Functional Units in Coarse-Grained Reconfigurable Array Elements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Memory Hierarchy",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CyPhOS - A Component-Based Cache-Aware Multi-core Operating System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigation of L2-Cache Interferences in a NXP QorIQ T4240 Multi-core Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MEMPower: Data-Aware GPU Memory Power Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "FPGA",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Effective FPGA Architecture for General CRC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Receive-Side Notification for Enhanced RDMA in FPGA Based Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient FPGA Accelerator Design for Optimized CNNs Using OpenCL",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy Awareness",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Return of Power Gating: Smart Leakage Energy Reductions in Modern Out-of-Order Processor Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Heterogeneous and Reconfigurable Embedded Architecture for Energy-Efficient Execution of Convolutional Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Energy Efficient Embedded Processor for Hard Real-Time Java Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "NoC/SoC",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Minimal Network Interface for a Simple Network-on-Chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network Coding in Networks-on-Chip with Lossy Links",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application Specific Reconfigurable SoC Interconnection Network Architecture",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

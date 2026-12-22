@@ -1,0 +1,9 @@
+# One row per programme item of ARCS'99 Processor Workshop. Read by tools/import_items.py.
+year	kind	title	people	source
+1999	session	Papers		https://dblp.org/db/conf/arcs/arcs1999-2.html
+1999	paper	Prozessorarchitekturen für J2K	Bernd Klauer#34/2829;Klaus Waldschmidt#28/1016	https://dblp.org/rec/conf/arcs/KlauerW99
+1999	paper	Splitting Double Precision FPUs for Single Precision Interval Arithmetic	Reiner Kolla#41/4118;A. Vodopivec#11/4176;Jürgen Wolff von Gudenberg#39/1058	https://dblp.org/rec/conf/arcs/KollaVG99
+1999	paper	Universal Configurable Machine (UCM): Reconfigurable Computing, basierend auf grobkörnigen Blockstrukturen	Christian Siemers#15/3117;Sybille Siemers#10/6790	https://dblp.org/rec/conf/arcs/SiemersS99
+1999	paper	A Classification of Context-switching Techniques	Jochen Kreuzinger#13/6209;Theo Ungerer#u/TheoUngerer	https://dblp.org/rec/conf/arcs/KreuzingerU99
+1999	paper	Ein mehrfädiger Java-Mikrocontroller für eingebettete Systeme	Uwe Brinkschulte#05/3396;C. Krakowski#36/2731;Jochen Kreuzinger#13/6209;Theo Ungerer#u/TheoUngerer	https://dblp.org/rec/conf/arcs/BrinkschulteKKU99
+1999	paper	Simultaneous Speculation Scheduling - Dynamische Parallelisierung	Andreas Unger#26/3045;Theo Ungerer#u/TheoUngerer;Eberhard Zehendner#z/EZehendner	https://dblp.org/rec/conf/arcs/UngerUZ99

@@ -1,0 +1,36 @@
+# ARCS 2019
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://find.library.upatras.gr/Record/978-3-030-18656-2/TOC (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Dependable Systems | 
+Hardware/Software Co-designed Security Extensions for Embedded Devices | Maja Malenko {Maja Malenko Dblpbjhxfaeg}; Marcel Baunach {Marcel Baunach Dblpagxbfif}
+S ^3 DES - Scalable Software Support for Dependable Embedded Systems | Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+@session Real-Time Systems | 
+A Hybrid NoC Enabling Fail-Operational and Hard Real-Time Communication in MPSoC | Max Koenen {Max Koenen Dblpceaxhhhf}; Nguyen Anh Vu Doan {Nguyen Anh Vu Doan Dblpbiexfgfb}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Resource-Aware Parameter Tuning for Real-Time Applications | Dirk Gabriel {Dirk Gabriel Dblpbjcxeega}; Walter Stechele {Walter Stechele Dblpdhxddhe}; Stefan Wildermann {Stefan Wildermann Dblpcexfecc}
+Asynchronous Critical Sections in Real-Time Multiprocessor Systems | Michael Schmid {Michael Schmid Dblpbbixhgeeyc}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+@session Special Applications | 
+DSL-Based Acceleration of Automotive Environment Perception and Mapping Algorithms for Embedded CPUs, GPUs, and FPGAs | Jörg Fickenscher {Jörg Fickenscher Dblpbjaxdbbj}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Applying the Concept of Artificial DNA and Hormone System to a Low-Performance Automotive Environment | Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; Felix Fastnacht {Felix Fastnacht Dblpceaxhhii}
+A Parallel Adaptive Swarm Search Framework for Solving Black-Box Optimization Problems | Romeo Shuka {Romeo Shuka Dblpceaxhhdc}; Jürgen Brehm {Jürgen Brehm Dblpffxfhdc}
+@session Architecture | 
+Leros: The Return of the Accumulator Machine | Martin Schoeberl {Martin Schoeberl Dblpcjxdaag}; Morten Borup Petersen {Morten Borup Petersen Dblpcdcxacgj}
+A Generic Functional Simulation of Heterogeneous Systems | Sebastian Rachuj {Sebastian Rachuj Dblpcbhxcgcg}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Evaluating Dynamic Task Scheduling in a Task-Based Runtime System for Heterogeneous Architectures | Thomas Becker {Thomas Becker Dblpggxccgayi}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}; Tobias Schüle {Tobias Schüle Dblpsxtobiasschule}
+Dynamic Scheduling of Pipelined Functional Units in Coarse-Grained Reconfigurable Array Elements | Philipp S. Käsgen {Philipp S. Käsgen Dblpcdfxhcej}; Markus Weinhardt {Markus Weinhardt Dblpdaxghha}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+@session Memory Hierarchy | 
+CyPhOS - A Component-Based Cache-Aware Multi-core Operating System | Hendrik Borghorst {Hendrik Borghorst Dblpbfaxidjg}; Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}
+Investigation of L2-Cache Interferences in a NXP QorIQ T4240 Multi-core Processor | Jonathan Fish {Jonathan Fish Dblpceaxhheg}; Alfred Bognar {Alfred Bognar Dblpbjfxcfdd}
+MEMPower: Data-Aware GPU Memory Power Model | Jan Lucas {Jan Lucas Dblpbbgxbhfa}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}
+@session FPGA | 
+Effective FPGA Architecture for General CRC | Lukás Kekely {Lukás Kekely Dblpbcbxchgc}; Jakub Cabal {Jakub Cabal Dblpcbexjiaj}; Jan Korenek {Jan Korenek Dblpbjxgea}
+Receive-Side Notification for Enhanced RDMA in FPGA Based Networks | Joshua Lant {Joshua Lant Dblpcacxicha}; Andrew Attwood {Andrew Attwood Dblpgfxbbafc}; Javier Navaridas {Javier Navaridas Dblpggxfgga}; Mikel Luján {Mikel Luján Dblpdcxdbac}; John Goodacre {John Goodacre Dblpbixehacyb}
+An Efficient FPGA Accelerator Design for Optimized CNNs Using OpenCL | Manoj Rohit Vemparala {Manoj Rohit Vemparala Dblpceaxhice}; Alexander Frickenstein {Alexander Frickenstein Dblpceaxhhgd}; Walter Stechele {Walter Stechele Dblpdhxddhe}
+@session Energy Awareness | 
+The Return of Power Gating: Smart Leakage Energy Reductions in Modern Out-of-Order Processor Architectures | Elbruz Ozen {Elbruz Ozen Dblpceaxhhja}; Alex Orailoglu {Alex Orailoglu Dblpoxalexorailoglu}
+A Heterogeneous and Reconfigurable Embedded Architecture for Energy-Efficient Execution of Convolutional Neural Networks | Konstantin Lübeck {Konstantin Lübeck Dblpbhgxcgah}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+An Energy Efficient Embedded Processor for Hard Real-Time Java Applications | Manish Tewary {Manish Tewary Dblpceaxhicb}; Avinash Malik {Avinash Malik Dblpgixhahd}; Zoran Salcic {Zoran Salcic Dblpjjxdccb}; Morteza Biglari-Abhari {Morteza Biglari-Abhari Dblpdaxcbhd}
+@session NoC/SoC | 
+A Minimal Network Interface for a Simple Network-on-Chip | Martin Schoeberl {Martin Schoeberl Dblpcjxdaag}; Luca Pezzarossa {Luca Pezzarossa Dblpbiexfcei}; Jens Sparsø {Jens Sparsø Dblpecxcfia}
+Network Coding in Networks-on-Chip with Lossy Links | Michael Vonbun {Michael Vonbun Dblpbdgxdidg}; Nguyen Anh Vu Doan {Nguyen Anh Vu Doan Dblpbiexfgfb}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Application Specific Reconfigurable SoC Interconnection Network Architecture | Gul N. Khan {Gul N. Khan Dblpbfxddjj}; Masoud Oveis Gharan {Masoud Oveis Gharan Dblpgcxbaeff}

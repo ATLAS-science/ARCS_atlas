@@ -1,0 +1,23 @@
+# Settings of the CompSpace atlas. It has no repository of its own: it lives in the folder compspace/ of the ARCS atlas,
+# and its page is docs/compspace/ (build: ATLAS_SUB=compspace).
+id: compspace
+short: "CompSpace"
+name: "Workshop on Computer Architectures in Space"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/compspace/
+intro: >-
+  Every circle is a person who took part in CompSpace, the Workshop on Computer Architectures in Space:
+  a workshop on computers for satellites and spacecraft, which must bear cosmic radiation far from any repair shop.
+  It met with ARCS in 2017, 2018 and 2020; the edition of 2021 was cancelled.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/) and the lists of the publisher (VDE Verlag) and the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the third edition (2019) and the organizers.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

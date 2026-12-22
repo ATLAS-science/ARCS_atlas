@@ -1,0 +1,9 @@
+# CompSpace 2017 (1st CompSpace), held with ARCS 2017
+# source: https://www.vde-verlag.de/proceedings-de/564395001.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Radiation-induced SET on Flash-based FPGAs: Analysis and Filtering Methods | Luca Sterpone {Luca Sterpone Dblpggxdfai}; Sarah Azimi {Sarah Azimi Dblpbgjxjcfb}
+The FLIPPER Fault Injection Platform: Experiences and Knowledge from a Ten-year Project | Monica Alderighi {Monica Alderighi Dblpbaxgghc}; Sergio D'Angelo {Sergio D'Angelo Dblpaexhba}; Fabio Casini {Fabio Casini Dblphgxdgc}; Gabriele Sorrenti {Gabriele Sorrenti Dblpdhbxfabc}; David Merodio Codinachs {David Merodio Codinachs Dblpaaxbaade}; Sara Davin
+Evaluation of MicroPython as Application Layer Programming Language on CubeSats | Sebastian Plamauer; Martin Langer {Martin Langer Dblpbfjxiebj}
+Computer Architecture of the PPU for Integrated FEEP Propulsion System | Bernhard Seifert {Bernhard Seifert Dblpbbhxjaej}; Alexander Reissner; Thomas Hoerbe
+Hardening Approach for the Scheduler's Kernel Data Structures | Alejandro David Velasco {Alejandro David Velasco Dblpbfhxjaie}; Bartolomeo Montrucchio {Bartolomeo Montrucchio Dblpefxejhi}; Maurizio Rebaudengo {Maurizio Rebaudengo Dblpdfxdcgc}

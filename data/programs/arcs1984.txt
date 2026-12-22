@@ -1,0 +1,30 @@
+# ARCS 1984
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Über die Grenzen der Einsicht im Computerwesen | Heinz Zemanek {Heinz Zemanek Dblpbbxcajd}
+TREE-Computers: A Survey and Implications for Practise | Wolfgang Wöst {Wolfgang Wöst Dblpcdxgbgi}
+Lastverteilung in eng gekoppelten Mehrrechnersystemen mit beschränkter Nachbarschaft | Hermann Mierendorff {Hermann Mierendorff Dblpibxbjah}
+New Multiparallel Systems - Cyberplus | Wayne A. Ray {Wayne A. Ray Dblpjfxbbeh}
+Ein Signalprozessor mit Wirt-Gast-Kopplung über gemeinsame Speicherbereiche | Peter Strobach {Peter Strobach Dblpagxhfc}; Ulrich Appel {Ulrich Appel Dblphgxdhij}
+Leistungsfähigkeit von Mehrrechnerprozessorsystemen mit iAPX 432-Prozessoren, Kreuzzschienenverteiler und Pufferspeichern | Werner Hoffmann {Werner Hoffmann Dblpgjxggbf}; Axel Lehmann {Axel Lehmann Dblpcdxeajg}
+Eine Architektur für Höchstleistungsrechner mit Cache-Speicher | Ulf Hollberg {Ulf Hollberg Dblpijxecij}; Peter Paul Spies {Peter Paul Spies Dblpsxpeterpaulspies}
+DB-Cache für UDS | Karl Unterauer {Karl Unterauer Dblpiexegcb}
+Instrumentenrechner für interplanetare Missionen | Fritz Gliem {Fritz Gliem Dblpefxebdc}
+Anforderungen an zukünftige Strukturen von Betriebssystemen am Beispiel der Weiterentwicklung des BS2000 | H. Meißner {H. Meißner Dblpabxjaf}; Helmut G. Stiegler {Helmut G. Stiegler Dblpeixhei}
+Funktionsorientierte Hardware für Datenbanksysteme | Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Höchst-integrierte Rechensysteme für CAE-Arbeitsplätz-Netzwerke | Helmut Schäfer {Helmut Schäfer Dblpbbxgjge}
+MICON-Ein Bausteinsystem für frei konfigurierbare Rechnernetze | Hermann von Issendorff {Hermann von Issendorff Dblpcaxgdgf}
+Multiprozessoren für breite Anwendungsbereiche: Erlangen General Purpose Array | Wolfgang Händler {Wolfgang Händler Dblpgbxffbh}; U. Herzog {U. Herzog Dblpcfxbia}; Fridolin Hofmann {F. Hofmann Dblpffxcbah}; Hans Jürgen Schneider {Hans Jürgen Schneider Dblpafxfejf}
+Ein integriertes System zur Auftags-, Produktions- und Versandsteuerung von Aggregaten | Günter Jahn {Günter Jahn Dblpjexfcdf}; Friedrich Ungnadner {Friedrich Ungnadner Dblpghxdbdi}
+Rechnergestütztes Krankenhauskommunikations- und Steuerungssystem: Verfügbarkeits- und Leistungsanforderungen | E. Wilde {E. Wilde Dblpiaxegbd}
+Das System CTM9032 - ein leistungsfähiger Verbund intelligenter Bildschirmarbeitsplätze | D. Krause {D. Krause Dblpffxdcid}
+Das fehlertolerante DELTA-System | Wolfgang Blau {Wolfgang Blau Dblpdbxbjdi}; Karl May {Karl May Dblpdexcfjh}; Claus Schirmer {Claus Schirmer Dblpdgxhaai}
+Peripherieanschluß über Vorprozessoren: Auswirkungen auf Struktur und Verhalten von HW/SW-Systemen | D. Schölzke {D. Schölzke Dblpggxbddg}
+Zuverlässigkeit von DV-Systemen - Eine systemtechnische Aufgabe | Heinz H. Trauboth {Heinz H. Trauboth Dblpcfxbdca}
+Ein Transaktionskonzept für ein Betriebssystem mit virtuellem Speicher | Wolfgang Ballin {Wolfgang Ballin Dblpicxcibh}; E. Vogel {E. Vogel Dblpchxefeh}
+Kurze Ausfälle tolerierende Rechensysteme | Klaus D. Heidtmann {Klaus D. Heidtmann Dblpgcxeef}
+Fehlermaskierende verteilte Systeme zur Erfüllung hoher Zuverlässigkeit-Anforderungen in Prozeßrechner-Netzen | Klaus Echtle {Klaus Echtle Dblpcjxdjag}
+Synchron-Duplex-Rechner | Christoph Schmees-van Zadelhoff {Christoph Schmees-van Zadelhoff Dblpiixdbhg}
+The Problem of Confidence in Fault-Tolerant Computer Design | Jack Goldberg {Jack Goldberg Dblpjjxbidj}
+Festlegung des Ortes und Umfangs von Rücksetzpunkten in Prozeß-Systemen bei der Übersetyung und Berücksichtigung der Programm-Redundanz zur Ausnahmebehandlung | Andreas Pfitzmann {Andreas Pfitzmann Dblppxandreaspfitzmann}
+Möglichkeiten und Verfahren zur schnellen Datenbank-Recovery bei einzelnen zerstörten Datenbankblöcken | Klaus Küspert {Klaus Küspert Dblpkxkkuspert}

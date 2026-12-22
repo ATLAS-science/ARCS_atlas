@@ -1,0 +1,10 @@
+# Many-Cores Workshop 2009 (1st Many-Cores Workshop), held with ARCS 2009
+# source: https://www.vde-verlag.de/proceedings-de/563133001.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Invited talks | 
+@keynote The HiPEAC2 roadmap | Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+@session Papers | 
+Towards Models for Many-Cores: The Case for the Reconfigurable Mesh | Heiner Giefers {Heiner Giefers Dblpebxedih}; Marco Platzner {Marco Platzner Dblpgixdhci}
+Investigation of Shared L2 Cache on Many-Core Processors | Marco A. Z. Alves {Marco A. Z. Alves Dblpehxhjdj}; Henrique C. Freitas {Henrique C. Freitas Dblpbdxegha}; Philippe O. A. Navaux {Philippe O. A. Navaux Dblphexbcgc}
+Performance Evaluation of SAT-Based ATPG on Multi-Core Architectures | Alejandro Czutro {Alejandro Czutro Dblphcxbbbfh}; Bernd Becker {Bernd Becker Dblpbxberndbecker}; Ilia Polian {Ilia Polian Dblpjexeffc}
+A Case Study on Multi-Core Programming Using Threading Building Blocks | Philipp Kegel {Philipp Kegel Dblpdcxicj}; Maraike Schellmann {Maraike Schellmann Dblpdexbfgc}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}

@@ -1,0 +1,12 @@
+# One row per programme item of Organic Computing Workshop. Read by tools/import_items.py.
+year	kind	title	people	source
+2005	session	Papers		https://dblp.org/db/conf/arcs/arcs2005drs.html
+2005	paper	The Bio-Chemical Information Processing Metaphor as a Programming Paradigm for Organic Computing	Peter Dittrich#d/PeterDittrich	https://dblp.org/rec/conf/arcs/Dittrich05
+2005	paper	Towards a Framework and a Design Methodology for Autonomous SoC	Gabriel Mihai Lipsa#30/1900;Andreas Herkersdorf#62/5988;Wolfgang Rosenstiel#r/WRosenstiel;Oliver Bringmann#06/6843;Walter Stechele#37/3374	https://dblp.org/rec/conf/arcs/LipsaHRBS05
+2005	paper	Self-Organizing, Adaptive Data Fusion for 3d Object Tracking	Olaf Kähler#79/6811;Joachim Denzler#d/JoachimDenzler	https://dblp.org/rec/conf/arcs/KahlerD05
+2005	paper	Adaptive Object Acquisition	Gabriele Peters#p/GabrielePeters;Claus-Peter Alberts#46/5142;Markus Briese#50/6402;Sebastian Entian#80/984;Christian Gabriel#70/535;Zhiqiang Gao#40/5417;Alexander Klandt#45/5753;Thomas Leopold#80/6530;Jan Schultze#50/242;Jeremias Spiegel#19/6023;Jürgen Thyen#25/6256;Martina Vaupel#59/6211;Peter Voß#42/2280;Qing Zhu#74/963	https://dblp.org/rec/conf/arcs/PetersABEGGKLSSTVVZ05
+2005	paper	Marching Pixels: A new Organic Computing Prinicple for Smart CMOS Camera Chips	Dietmar Fey#09/4727;Daniel Schmidt#22/1965-3	https://dblp.org/rec/conf/arcs/FeyS05
+2005	paper	Organic Architectures for Large-Scale Environment-Aware Sensor Networks	Paul Lukowicz#l/PaulLukowicz;Erhardt Barth#90/4529;Jan T. Kim#95/4170	https://dblp.org/rec/conf/arcs/LukowiczBK05
+2005	paper	Self-Organization in Sensor Networks using Bio-Inspired Mechanisms	Falko Dressler#d/FalkoDressler;Bettina Krüger#75/2356;Gerhard Fuchs#28/2237;Reinhard German#06/3501	https://dblp.org/rec/conf/arcs/DresslerKFG05
+2007	session	Organizers		https://dblp.org/db/conf/arcs/arcs2007.html
+2007	talk	Organizing committee	Wolfgang Trumler [organizer]#53/986;Theo Ungerer [organizer]#u/TheoUngerer	https://dblp.org/db/conf/arcs/arcs2007.html

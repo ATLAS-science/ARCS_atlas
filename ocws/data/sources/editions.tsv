@@ -1,0 +1,4 @@
+# One row per edition of Organic Computing Workshop. Read by tools/import_items.py. own_number 0: not known.
+n	year	own_number	host	dates	place	web
+1	2005	0	arcs	March 14-17, 2005	Innsbruck, Austria	https://dblp.org/db/conf/arcs/arcs2005drs.html
+2	2007	0	arcs	March 12-15, 2007	Zurich, Switzerland	https://dblp.org/db/conf/arcs/arcs2007.html

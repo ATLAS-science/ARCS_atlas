@@ -1,0 +1,17 @@
+# One row per programme item of CompSpace. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Papers		https://www.vde-verlag.de/proceedings-de/564395001.html
+2017	paper	Radiation-induced SET on Flash-based FPGAs: Analysis and Filtering Methods	Luca Sterpone#66/3508;Sarah Azimi#169/9251	https://www.vde-verlag.de/proceedings-de/564395001.html
+2017	paper	The FLIPPER Fault Injection Platform: Experiences and Knowledge from a Ten-year Project	Monica Alderighi#10/6672;Sergio D'Angelo#04/710;Fabio Casini#76/362;Gabriele Sorrenti#371/5012;David Merodio Codinachs#00/10034;Sara Davin#	https://www.vde-verlag.de/proceedings-de/564395001.html
+2017	paper	Evaluation of MicroPython as Application Layer Programming Language on CubeSats	Sebastian Plamauer#;Martin Langer#159/8419	https://www.vde-verlag.de/proceedings-de/564395001.html
+2017	paper	Computer Architecture of the PPU for Integrated FEEP Propulsion System	Bernhard Seifert#117/9049;Alexander Reissner#;Thomas Hoerbe#	https://www.vde-verlag.de/proceedings-de/564395001.html
+2017	paper	Hardening Approach for the Scheduler's Kernel Data Structures	Alejandro David Velasco#157/9084;Bartolomeo Montrucchio#45/4978;Maurizio Rebaudengo#35/3262	https://www.vde-verlag.de/proceedings-de/564395001.html
+2018	session	Papers		https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Verification of the C++-Operating System RODOS in Context of a Small-Satellite	Rainer Gerlich#74/4334;Ralf Gerlich#70/2361;Karsten Gordon#;Merlin Barschke#;Sergio Montenegro#69/5764-1;Erik Dilger#254/6046;Frank Flederer#154/4205	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	The Use of Different Architectures and Streak Observations Algorithms to Detect Space Debris	Gerard Vives Vallduriola#;Diego Andrés Suárez Trujillo#;Tim Helfers#32/4100;Damien Daens#;Arthur Scharf#;Jens Utzmann#;Jean-Noel Pittet#;Alessandro Vananti#	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	Generating SEL and SEU with a class 1 laser setup – extensions and further investigations relating applicability	Hannes Zöllner#272/1430;Thomas Brömel#;Burkart Voß#21/6956	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	COMET: a Configuration Memory Tool to Analyze, Visualize and Manipulate FPGAs Bitstream	Ludovica Bozzoli#206/3084;Luca Sterpone#66/3508	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2018	paper	The Flying Laptop Satellite as a Low-Threshold Testbed for Computing in Orbit	Phillip Hagel#;Jonas Burgdorf#;Sebastian Wenzel#229/7595	https://www.vde-verlag.de/books/454559/arcs-2018.html
+2020	session	Papers		https://doi.org/10.1007/978-3-030-52794-5
+2020	paper	On the Evaluation of SEU Effects on AXI Interconnect Within AP-SoCs	Corrado De Sio#235/0327;Sarah Azimi#169/9251;Luca Sterpone#66/3508	https://dblp.org/rec/conf/arcs/SioAS20
+2020	paper	Satellite Onboard Data Reduction Using a Risc-V Core Inside an RTG4-Based Data Processing Pipeline	Gasper Skvarc Bozic#270/3113;Thomas Unterlinner#270/2924;Tanja Eraerds#270/3492;Sabine Ott#268/2199;Markus P. Plattner#52/8913	https://dblp.org/rec/conf/arcs/BozicUEOP20

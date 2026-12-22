@@ -1,0 +1,18 @@
+# VERFE 2012 (8th VERFE), held with ARCS 2012
+# source: https://dblp.org/db/conf/arcs/arcs2012w.html; https://dblp.org/rec/conf/arcs/FechnerGWU11; https://dblp.org/rec/conf/arcs/SchirmeierHKLS11; https://dblp.org/rec/conf/arcs/NeuhauserZ11; https://dblp.org/rec/conf/arcs/MaasM11; https://dblp.org/rec/conf/arcs/GrosspietschS11; https://dblp.org/rec/conf/arcs/LillS11; https://dblp.org/rec/conf/arcs/MullerSV11; https://dblp.org/rec/conf/arcs/RauchfussWH11; https://dblp.org/rec/conf/arcs/ObermannB11; https://dblp.org/rec/conf/arcs/Belli11 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jörg Henkel {Jörg Henkel Dblphxjorghenkel} [organizer]; Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid} [organizer]
+@session Invited talks | 
+@invited Invited talk | Mehdi B. Tahoori {Mehdi B. Tahoori Dblpffxdfij}
+@session Papers | 
+Fault Localization in NoCs by Timed Heartbeats | Bernhard Fechner {Bernhard Fechner Dblpeixfcab}; Arne Garbade {Arne Garbade Dblpdbxjdhi}; Sebastian Weis {Sebastian Weis Dblpbhxjdhi}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Fail*: Towards a Versatile Fault Injection Experiment Framework | Horst Schirmeier {Horst Schirmeier Dblpfexggh}; Martin Hoffmann {Martin Hoffmann Dblpjjxehgayb}; Rüdiger Kapitza {Rüdiger Kapitza Dblpchxcgjh}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}; Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}
+Correction of Faulty Signal Transmission for Resilient Designs of Signed-Digit Arithmetic | David Neuhäuser {David Neuhäuser Dblpjexbbaae}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}
+Fault Tolerant and Adaptive Path Planning in Crowded Environments for Mobile Robots Based on Hazard Estimation via Health Signals | Raphael Maas {Raphael Maas Dblpagxbajec}; Erik Maehle {Erik Maehle Dblpfhxehef}
+ART Networks as Flexible Means to Implement Dependability Properties in Autonomous Systems | Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid}; Tanya A. Silayeva {Tanya A. Silayeva Dblpdfxbaef}
+Model-based Testing of Autonomous Systems based on Coloured Petri Nets | Raimar Lill {Raimar Lill Dblpjhxbbaae}; Francesca Saglietti {Francesca Saglietti Dblpadxgiia}
+Hierarchical Self-repair in Heterogeneous Multi-core Systems by Means of a Software-based Reconfiguration | Sebastian Müller {Sebastian Müller Dblpdfxbhgiyf}; Mario Schölzel {Mario Schölzel Dblpacxfdae}; Heinrich Theodor Vierhaus {Heinrich Theodor Vierhaus Dblpgexbchf}
+Enhanced Reliability in Tiled Manycore Architectures through Transparent Task Relocation | Holm Rauchfuss {Holm Rauchfuss Dblpcaxdbah}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Two-Way-Compiler: Additional Data Saving for Generating the Original Source Code of a Binary Program | Dennis Obermann {Dennis Obermann Dblpdjxbbaae}; Josef Börcsök {Josef Börcsök Dblpeaxcecj}
+Verlässlichkeit bei Wiederverwendung von IT-Komponenten - zum Stand der Normungsaktivitäten | Fevzi Belli {Fevzi Belli Dblphexedcb}

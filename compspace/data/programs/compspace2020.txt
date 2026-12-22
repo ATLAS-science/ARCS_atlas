@@ -1,0 +1,6 @@
+# CompSpace 2020 (4th CompSpace), held with ARCS 2020
+# source: https://doi.org/10.1007/978-3-030-52794-5; https://dblp.org/rec/conf/arcs/SioAS20; https://dblp.org/rec/conf/arcs/BozicUEOP20 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+On the Evaluation of SEU Effects on AXI Interconnect Within AP-SoCs | Corrado De Sio {Corrado De Sio Dblpcdfxadch}; Sarah Azimi {Sarah Azimi Dblpbgjxjcfb}; Luca Sterpone {Luca Sterpone Dblpggxdfai}
+Satellite Onboard Data Reduction Using a Risc-V Core Inside an RTG4-Based Data Processing Pipeline | Gasper Skvarc Bozic {Gasper Skvarc Bozic Dblpchaxdbbd}; Thomas Unterlinner {Thomas Unterlinner Dblpchaxcjce}; Tanja Eraerds {Tanja Eraerds Dblpchaxdejc}; Sabine Ott {Sabine Ott Dblpcgixcbjj}; Markus P. Plattner {Markus P. Plattner Dblpfcxijbd}

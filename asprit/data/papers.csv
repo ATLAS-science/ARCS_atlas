@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,session,Papers,,,,asprit2012.txt
+1,2012,paper,QoS-based Testing and Selection of Semantic Services,Jan Schäfer; Reinhold Kröger; Simone Meixler; Uwe Brinkschulte,Papers,,asprit2012.txt
+1,2012,paper,Adaptive Content Distribution Network for Live and On-Demand Streaming,Yuta Miyauchi; Noriko Matsumoto; Norihiko Yoshida; Yuko Kamiya; Toshihiko Shimokawa,Papers,,asprit2012.txt
+1,2012,paper,An Anonymous Efficient Private Set Intersection Protocol for Wireless Sensor Networks,George Moldovan; Anda Ignat,Papers,,asprit2012.txt
+1,2012,paper,A Mobile Sink-initiated Proactive Routing Protocol for Deadline-Aware Data Aggregation Method in Energy-Efficient Wireless Sensor Networks,Tatsuya Abe; Yutaka Arakawa; Shigeaki Tagashira; Akira Fukuda,Papers,,asprit2012.txt
+1,2012,paper,Cellular Location Determination - Reliability and Trustworthiness of GSM Location Data,Richard M. Zahoransky; Klaus Rechert; Konrad Meier; Dennis Wehrle; Dirk von Suchodoletz,Papers,,asprit2012.txt
+1,2012,paper,Physiological Data in Future Livinig Environments,Matthias Pfeiffer; Claudia Stockhausen; Katharina Reitz; Detlef Krömker,Papers,,asprit2012.txt
+1,2012,paper,Goal-Snapping: An Empirical Evaluation of Object Snapping in Tangible and Multi-Touch Interfaces,Sebastian Schmitt; Johannes Luderschmidt; Nadia Haubner; Simon Lehmann; Ralf Dörner; Ulrich Schwanecke,Papers,,asprit2012.txt
+1,2012,paper,A Robust Generation Technique of Common Information Based on Characteristic of Multipath Fading Channel by Shaking Handheld Devices,Tomohiro Iwamoto; Shigeaki Tagashira; Yutaka Arakawa; Akira Fukuda,Papers,,asprit2012.txt
+1,2012,paper,Towards Integration of User Interaction and Context Event Processing in Intelligent Living Environments,Simon Lehmann; Jan Schäfer; Ralf Dörner; Ulrich Schwanecke,Papers,,asprit2012.txt
+1,2012,paper,Perception-influenced Animation,Daniel Schiffner; Detlef Krömker,Papers,,asprit2012.txt
+1,2012,paper,Towards a Top-View Detection of Body Parts in an Interactive Tabletop Environment,Nadia Haubner; Ulrich Schwanecke; Ralf Dörner; Simon Lehmann; Johannes Luderschmidt,Papers,,asprit2012.txt

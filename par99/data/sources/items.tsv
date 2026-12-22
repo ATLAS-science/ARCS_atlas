@@ -1,0 +1,12 @@
+# One row per programme item of ARCS'99 Parallel Systems Workshop. Read by tools/import_items.py.
+year	kind	title	people	source
+1999	session	Papers		https://dblp.org/db/conf/arcs/arcs1999-2.html
+1999	paper	A Framework for Recording and Visualizing Event Traces in Parallel Systems with Load Balancing	Ralf Ebner#73/1244-1;Thomas Erlebach#e/ThomasErlebach;Claudia Gold#47/2462;Clemens Harlfinger#03/3662;Roland Wismüller#73/1383	https://dblp.org/rec/conf/arcs/EbnerEGHW99
+1999	paper	Programmierumgebung für Mobile Agenten in heterogenen Workstation-Clustern	Claus Grewe#57/5178;Wolfgang Obelöer#80/4869;Holger Pals#87/2315	https://dblp.org/rec/conf/arcs/GreweOP99
+1999	paper	Amica: einfache, uniforme Nutzung heterogener, verteilter, dynamischer Ressourcen	Torsten Fink#f/TorstenFink;Thomas Zimmermann#19/3622;Eberhard Zehendner#z/EZehendner	https://dblp.org/rec/conf/arcs/FinkZZ99
+1999	paper	Multiple devices under MPICH	Sven Schindler#35/34;Wolfgang Rehm#13/3897	https://dblp.org/rec/conf/arcs/SchindlerR99
+1999	paper	Parallel Computation of High Voltage Apparatus on Different Architectures	Carsten Trinitis#45/1242;Michael Eberl#30/3148	https://dblp.org/rec/conf/arcs/TrinitisE99
+1999	paper	Parallelizing the Search for Good Linear Codes	Thomas Rehfinger#00/960;N. Suresh Babu#53/2055;Karl-Heinz Zimmermann#05/5338	https://dblp.org/rec/conf/arcs/RehfingerBZ99
+1999	paper	Hybrides Scheduling	Ronald Charles Moore#50/4844;Melanie Klang#73/200;Bernd Klauer#34/2829;Klaus Waldschmidt#28/1016	https://dblp.org/rec/conf/arcs/MooreKKW99
+1999	paper	Almost Optimal Schedules with a Simple Protocol	Ulrich Rehberg#96/781;Klaus Schröder#82/3414	https://dblp.org/rec/conf/arcs/RehbergS99
+1999	paper	Mapping List Algorithms on Parallel Systems	Wolfram Amme#50/2757;Peter Braun#90/1638-1;Welf Löwe#l/WelfLowe;Eberhard Zehendner#z/EZehendner	https://dblp.org/rec/conf/arcs/AmmeBLZ99

@@ -1,0 +1,40 @@
+# One row per programme item of DRS. Read by tools/import_items.py.
+year	kind	title	people	source
+2004	session	Papers		https://dl.gi.de/handle/20.500.12116/29355
+2004	paper	Verbesserte Hardware-Software-Partitionierung für Adaptive Computer	Nico Kasprzyk#34/717;Andreas Koch#84/1948-1	https://dblp.org/rec/conf/arcs/KasprzykK04
+2004	paper	Evaluation of Run-Time Reconfiguration for General-Purpose Computing	Adronis Niyonkuru#64/288;Hans Christoph Zeidler#40/3119	https://dblp.org/rec/conf/arcs/NiyonkuruZ04
+2004	paper	Integration dynamisch rekonfigurierbarer Funktionseinheiten in Prozessoren	Thilo Pionteck#52/851;Thomas Stiefmeier#60/1371;Thorsten Staake#45/5644;Lukusa D. Kabulepa#75/267;Manfred Glesner#g/ManfredGlesner	https://dblp.org/rec/conf/arcs/PionteckSSKG04
+2004	paper	Aufbau- und Strukturkonzepte einer adaptive multigranularen rekonfigurierbaren Hardwarearchitektur	Alexander Thomas#25/5601;Jürgen Becker#b/JurgenBecker	https://dblp.org/rec/conf/arcs/ThomasB04
+2004	paper	Hyperreconfigurable Architectures as Flexible Control Systems	Sebastian Lange#08/4973;Martin Middendorf#m/MartinMiddendorf	https://dblp.org/rec/conf/arcs/LangeM04
+2004	paper	Network-on-Chip basierende Laufzeitsysteme für dynamische rekonfigurierbare Hardware	Ronald Hecht#14/3962;Dirk Timmermann#31/178;Stephan Kubisch#46/2327;Elmar Zeeb#58/1528	https://dblp.org/rec/conf/arcs/HechtTKZ04
+2004	paper	Operating Systems for FPGA Based Computers and Their Memory	Klaus Danne#95/5648	https://dblp.org/rec/conf/arcs/Danne04
+2004	paper	Generation of Distributed Arithmetic Designs for Reconfigurable Application	Christophe Bobda#b/ChristopheBobda;Ali Ahmadinia#70/508;Jürgen Teich#t/JurgenTeich	https://dblp.org/rec/conf/arcs/BobdaAT04
+2004	paper	Wiederverwendungsgerechte Codegenerierung von FEC-Applikationen für dynamisch rekonfigurierbare Systeme	Jörg Schneider#18/5577;Vincent Kotzsch#21/1115	https://dblp.org/rec/conf/arcs/SchneiderK04
+2004	paper	Towards a Dynamically Reconfigurable System-on-Chip Platform for Video Signal Processing	Walter Stechele#37/3374;Stephan Herrmann#61/2837-2;Andreas Herkersdorf#62/5988	https://dblp.org/rec/conf/arcs/StecheleHH04
+2004	paper	Leistungsbewertung unterschiedlicher Einbettungsvariaten dynamisch rekonfigurierbarer Hardware	Heiko Kalte#53/6241;Mario Porrmann#37/4663;Ulrich Rückert#36/3893-1	https://dblp.org/rec/conf/arcs/KaltePR04
+2005	session	Papers		https://dblp.org/db/conf/arcs/arcs2005drs.html
+2005	paper	FPGA-based Crossbar Switch Uses Partial Reconfiguration	Peter Alfke#70/3436	https://dblp.org/rec/conf/arcs/Alfke05
+2005	paper	Implementing core tasks of JPEG2000 Encoder on the Dynamically Reconfigurable Processor	Katsuaki Deguchi#81/5344;Shohei Abe#92/3328;Masayasu Suzuki#59/3385;Kenichiro Anjo#33/2566;Toru Awashima#64/496;Hideharu Amano#59/1558	https://dblp.org/rec/conf/arcs/DeguchiASAAA05
+2005	paper	Adaptable DSP Functions for Dynamically Reconfigurable Communication Systems	Faisal Suleman#24/2387;Dirk Eilers#81/6840;Helmut Steckenbiller#14/3990;Andreas Herkersdorf#62/5988	https://dblp.org/rec/conf/arcs/SulemanESH05
+2005	paper	Dynamic Multi-Context Reconfiguration Scheme for Reconfigurable Parallel Image Processing System with Three Dimensional Structure	Takeaki Sugimura#33/4486;Yuta Konishi#76/4819;Yoshihiro Nakatani#21/4187;Takafumi Fukushima#01/4869;Hiroyuki Kurino#23/3345;Mitsumasa Koyanagi#12/5847	https://dblp.org/rec/conf/arcs/SugimuraKNFKK05
+2005	paper	Ein Zwischenformat-Profiler für das RECAST-Framework	Jens Braunes#60/4229;Steffen Köhler#12/2578;Annett Königsmann#53/1713;Rainer G. Spallek#64/6735	https://dblp.org/rec/conf/arcs/BraunesKKS05
+2005	paper	Novel Seamless Design-Flow for Partial and Dynamic Reconfigurable Systems with Customized Communication Structures based on Xilinx Virtex-II FPGAs	Michael Hübner#56/2900;Katarina Paulsson#05/3213;Marcus Stitz#56/6729;Jürgen Becker#b/JurgenBecker	https://dblp.org/rec/conf/arcs/HubnerPSB05
+2005	paper	Prozessorintegration und Speicheranbindung dynamisch rekonfigurierbarer Funktionseinheiten	Heiko Hinkelmann#33/4012;Thilo Pionteck#52/851;Oliver Kleine#95/950;Manfred Glesner#g/ManfredGlesner	https://dblp.org/rec/conf/arcs/HinkelmannPKG05
+2005	paper	Configuration Caching in Adaptive Computing Systems Using Association Rule Mining (ARM)	Mohamed Taher#44/2899;Esam El-Araby#98/82;Tarek A. El-Ghazawi#e/TarekAElGhazawi	https://dblp.org/rec/conf/arcs/TaherEE05
+2005	paper	Partial Configuration Design and Implementation Challenges on Xilinx Virtex FPGAs	Christophe Bobda#b/ChristopheBobda;Ali Ahmadinia#70/508;Kurapati Rajesham#70/365;Mateusz Majer#91/2870;Adronis Niyonkuru#64/288	https://dblp.org/rec/conf/arcs/BobdaARMN05
+2005	paper	A Y-Chart Based Tool for Reconfigurable System Design	Florian Dittmann#44/5175-1;Achim Rettberg#56/6293;Fabian Schulte#06/2825	https://dblp.org/rec/conf/arcs/DittmannRS05
+2005	paper	Fast Online Placement in FPGAs	Mohamed Taher#44/2899;Tarek A. El-Ghazawi#e/TarekAElGhazawi	https://dblp.org/rec/conf/arcs/TaherE05
+2005	paper	An FPGA Dynamically Reconfigurable Framework for Modular Robotics	Andres Upegui#26/272;Rico Moeckel#73/6552;Elmar Dittrich#85/1220;Auke Jan Ijspeert#73/2851;Eduardo Sanchez#54/1012	https://dblp.org/rec/conf/arcs/UpeguiMDIS05
+2006	session	Papers		https://dblp.org/db/conf/arcs/arcs2006w.html
+2006	paper	IP security and future of reconfigurability in FPGAs	Yankin Tanurhan#58/701	https://dblp.org/rec/conf/arcs/Tanurhan06
+2006	paper	Combitgen: A new approach for creating partial bitstreams in Virtex-II Pro	Christopher Claus#11/2782;Florian Helmut Müller#38/105;Walter Stechele#37/3374	https://dblp.org/rec/conf/arcs/ClausMS06
+2006	paper	Design and Implementation of Reconfigurable Tasks with Minimum Reconfiguration Overhead	Markus Rullmann#02/4253;Renate Merker#69/5634	https://dblp.org/rec/conf/arcs/RullmannM06
+2006	paper	Prototyping and Application Development Framework for Dynamically Reconfigurable DSP Architectures	Steffen Köhler#12/2578;Martin Zimmerling#18/5556;Martin Zabel#29/6004;Rainer G. Spallek#64/6735	https://dblp.org/rec/conf/arcs/KohlerZZS06
+2006	paper	A metric for the energy-efficiency of dynamically reconfigurable systems	Heiko Hinkelmann#33/4012;Peter Zipf#z/PeterZipf;Manfred Glesner#g/ManfredGlesner	https://dblp.org/rec/conf/arcs/HinkelmannZG06
+2006	paper	Predicting Hardware Acceleration Through Object Caching in AMIDAR Processors	Stefan Döbrich#33/1609;Christian Hochberger#h/ChristianHochberger	https://dblp.org/rec/conf/arcs/DobrichH06
+2006	paper	Applications of FPGA Reconfiguration for Experiments in High Energy Physics	Udo Kebschull#82/439	https://dblp.org/rec/conf/arcs/Kebschull06
+2006	paper	COMMA: A Communications Methodology for Dynamic Module-based Reconfiguration of FPGAs	Shannon Koh#45/884;Oliver Diessel#12/3779	https://dblp.org/rec/conf/arcs/KohD06
+2006	paper	A Flexible Reconfiguration Manager for the Erlangen Slot Machine	Mateusz Majer#91/2870;Ali Ahmadinia#70/508;Christophe Bobda#b/ChristopheBobda;Jürgen Teich#t/JurgenTeich	https://dblp.org/rec/conf/arcs/MajerABT06
+2006	paper	Clock Frequency Variation of Partially Reconfigurable Systems	Florian Dittmann#44/5175-1;Tales Heimfarth#32/967	https://dblp.org/rec/conf/arcs/DittmannH06
+2006	paper	A Process Model for Hardware Modules in Reconfigurable System-on-Chip	Neil W. Bergmann#06/5402;John A. Williams#41/2125;Jie Han#09/2621;Yi Chen#49/6574	https://dblp.org/rec/conf/arcs/BergmannWHC06
+2006	paper	An efficient on-line Approach for on-chip HW/SW partitioner and scheduler	Fakhreddine Ghaffari#83/3478;Michel Auguin#26/4667	https://dblp.org/rec/conf/arcs/FakhreddineA06

@@ -1,0 +1,206 @@
+{
+ "year": 2024,
+ "source": "https://easychair.org/smart-program/ARCS2024/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Dietmar Fey {Dietmar Fey Dblpajxehch}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Strategies towards Green HPC – Environmental Analysis and Applied Ecodesign",
+     "authors": [
+      "Lutz Stobbe {Lutz Stobbe Dblpcbcxjcjh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Benno Stabernack {Benno Stabernack Dblpchxchhg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Co-Designing Processor Arrays and their Compiler – \"The whole is greater than the sum of the parts\"",
+     "authors": [
+      "Frank Hannig {Frank Hannig Dblpjexbbed}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Progress in Neural Networks",
+   "chairs": [
+    "Aleksey Koschowoj {Aleksey Koschowoj Dblpdffxahhe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "nAIxt: A Light-Weight Processor Architecture for Efficient Computation of Neuron Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Approach Towards Distributed DNN Training on FPGA Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Power of Training: How Different Neural Network Setups Influence the Energy Demand",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Efficient Multi Quantile Regression Network with Ad Hoc Prevention of Quantile Crossing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modifiable Artificial DNA - Change Your System's ADNA at Any Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Structured to Unstructured: A Comparative Analysis of Computer Vision and Graph Models in Solving Mesh-Based PDEs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Enhancing Maritime Behaviour Analysis Through Novel Feature Engineering and Digital Shadow Modelling: A Case Study in the Kiel Fjord",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synthesizing Training Data for Intelligent Weed Control Systems Using Generative AI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards the Online Reconfiguration of a Dependable Distributed On-Board Computer",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Organic Computing Approach for CARLA Simulator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Architecture Co-Design I",
+   "chairs": [
+    "Mathias Pacher {Mathias Pacher Dblphexfgdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Idle is the New Sleep: Configuration-Aware Alternative to Powering Off FPGA-Based DL Accelerators During Inactivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-the-Fly CT Image Pre-processing on MPSoC-FPGAs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AccProf: Increasing the Accuracy of Embedded Application Profiling Using FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Architecture Co-Design II",
+   "chairs": [
+    "Stéphane Vialle {Stéphane Vialle Dblpdjxeaef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accelerating WebAssembly Interpreters in Embedded Systems Through Hardware-Assisted Dispatching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring the ARM Coherent Mesh Network Topology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparison of a Binary Signed-Digit Adder with Conventional Binary Adder Circuits on Layout Level",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Progress in HPC",
+   "chairs": [
+    "Stefan Lankes {Stefan Lankes Dblpfhxebgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Case Studies on the Impact and Challenges of Heterogeneous NUMA Architectures for HPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hierarchical Modeling Approach for Assessing the Reliability and Performability of Burst Buffers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative-Based Algorithm for Data Clustering on Hybrid Classical-Quantum NISQ Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Architectures",
+   "chairs": [
+    "Thilo Pionteck {Thilo Pionteck Dblpfcxifb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Memory Dependence Prediction with Static Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Atalanta: Open-Source RISC-V Microcontroller for Rust-Based Hard Real-Time Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpajxehch": "09/4727",
+  "Dblpcbcxjcjh": "212/9297",
+  "Dblpchxchhg": "27/2776",
+  "Dblpjexbbed": "94/1143",
+  "Dblpdffxahhe": "355/0774",
+  "Dblphexfgdd": "74/5633",
+  "Dblpdjxeaef": "39/4045",
+  "Dblpfhxebgd": "57/4163",
+  "Dblpfcxifb": "52/851"
+ }
+}

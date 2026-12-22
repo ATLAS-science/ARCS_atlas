@@ -1,0 +1,13 @@
+# MOMAC 2014 (1st MOMAC), held with ARCS 2014
+# source: https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding; https://dblp.org/rec/conf/arcs/HeisswolfZWKSWTHB14; https://dblp.org/rec/conf/arcs/Mohammadian14; https://dblp.org/rec/conf/arcs/YangGRH14; https://dblp.org/rec/conf/arcs/PaulSKA14; https://dblp.org/rec/conf/arcs/RoloffHT14; https://dblp.org/rec/conf/arcs/WaszeckiLC14; https://dblp.org/rec/conf/arcs/BiewerGH14 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Stefan Wildermann {Stefan Wildermann Dblpcexfecc} [organizer]; Michael Glaß {Michael Glaß Dblpfhxgcah} [organizer]
+@session Papers | 
+The Invasive Network on Chip - A Multi-Objective Many-Core Communication Infrastructure | Jan Heisswolf {Jan Heisswolf Dblpigxbabab}; Aurang Zaib {Aurang Zaib Dblpigxbbagb}; Andreas Weichslgartner {Andreas Weichslgartner Dblpdexjjef}; Martin Karle {Martin Karle Dblpbedxeicj}; Maximilian Singh {Maximilian Singh Dblpbebxfijd}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}
+FALP: A Fault Adaptive and Low Power Method for Network on Chip Router | Farhad Mohammadian {Farhad Mohammadian Dblpbedxeife}
+An Approach to Enhance Loop Performance for Multicluster VLIW DSP Processor | Yangzhao Yang {Yangzhao Yang Dblpbcbxbeje}; Naijie Gu {Naijie Gu Dblpgbxdegh}; Kaixin Ren {Kaixin Ren Dblpefxfaje}; Bingqing Hu {Bingqing Hu Dblpbedxeicf}
+Improving Efficiency of Embedded Multi-core Platforms with Scratchpad Memories | Johny Paul {Johny Paul Dblpccxbbagb}; Walter Stechele {Walter Stechele Dblpdhxddhe}; Manfred Kröhnert {Manfred Kröhnert Dblpicxbbaga}; Tamim Asfour {Tamim Asfour Dblpdexggig}
+Towards Actor-oriented Programming on PGAS-based Multicore Architectures | Sascha Roloff {Sascha Roloff Dblpafxbbagb}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Multi-Objective Diagnosis of Non-Permanent Faults in Many-Core Systems | Peter Waszecki {Peter Waszecki Dblpbcdxibdg}; Martin Lukasiewycz {Martin Lukasiewycz Dblphexfdge}; Samarjit Chakraborty {Samarjit Chakraborty Dblpcxsamarjitchakraborty}
+Towards Tight Interaction of ASP and SMT Solving for System-Level Decision Making | Alexander Biewer {Alexander Biewer Dblpbedxeigh}; Jens Gladigau {Jens Gladigau Dblpgcxbgbe}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}

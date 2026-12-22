@@ -1,0 +1,9 @@
+# One row per programme item of Many-Cores Workshop. Read by tools/import_items.py.
+year	kind	title	people	source
+2009	session	Invited talks		https://www.vde-verlag.de/proceedings-de/563133001.html
+2009	keynote	The HiPEAC2 roadmap	Koen De Bosschere#b/KoenraadDeBosschere	https://www.vde-verlag.de/proceedings-de/563133001.html
+2009	session	Papers		https://www.vde-verlag.de/proceedings-de/563133001.html
+2009	paper	Towards Models for Many-Cores: The Case for the Reconfigurable Mesh	Heiner Giefers#41/4387;Marco Platzner#68/3728	https://www.vde-verlag.de/proceedings-de/563133001.html
+2009	paper	Investigation of Shared L2 Cache on Many-Core Processors	Marco A. Z. Alves#47/7939;Henrique C. Freitas#13/4670;Philippe O. A. Navaux#74/1262	https://www.vde-verlag.de/proceedings-de/563133001.html
+2009	paper	Performance Evaluation of SAT-Based ATPG on Multi-Core Architectures	Alejandro Czutro#72/11157;Bernd Becker#b/BerndBecker;Ilia Polian#94/4552	https://www.vde-verlag.de/proceedings-de/563133001.html
+2009	paper	A Case Study on Multi-Core Programming Using Threading Building Blocks	Philipp Kegel#32/829;Maraike Schellmann#34/1562;Sergei Gorlatch#84/5223	https://www.vde-verlag.de/proceedings-de/563133001.html

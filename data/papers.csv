@@ -1,0 +1,1016 @@
+edition,year,kind,title,people,session,track,programme
+1,1970,paper,Rechnerstrukturen und Betriebsprogrammierung,Wolfgang Händler,,,arcs1970.txt
+1,1970,paper,Control Program Modelling Techniques,Heinrich A. Ernst,,,arcs1970.txt
+1,1970,paper,Der Einfluß der Registerstruktur eines Zentralprozessors auf dessen Operationsgeschwindigkeit,P. Müller,,,arcs1970.txt
+1,1970,paper,Die Bedeutung interner Datensammlewege für die Rechnerarchitkektur,Helmut Berndt,,,arcs1970.txt
+1,1970,paper,Zur Parallelverarbeitung von arithmetischen Ausdrücken,K. Hager,,,arcs1970.txt
+1,1970,paper,"Zur Wirksamkeit von ""Look-Ahead""",Joachim Swoboda,,,arcs1970.txt
+1,1970,paper,Überlegungen beim Entwurf eines mikroprogrammmierten Kleinrechners,K. Ebbinghaus,,,arcs1970.txt
+1,1970,paper,Verkehrstheoretische Untersuchungen für die Zugriffe von Rechnerkernen auf einen verschränkten Arbeitsspeicher,J. Hofmann,,,arcs1970.txt
+1,1970,paper,Struktur einer Rechenanlage mit der Fähigkeit zu adapativem Verhalten,Peter Paul Spies,,,arcs1970.txt
+1,1970,paper,Hardware-Messungen und ihre Anwendungen auf die Ermittlung von Befehlsstatstiken,Rainer Klar,,,arcs1970.txt
+1,1970,paper,Software-Messungen von Prgorammparametern unter MASTER,M. Lange,,,arcs1970.txt
+1,1970,paper,"A Short History of Computer System Modeling and Measurements at the University of California, Los Angeles",Robert C. Uzgalis,,,arcs1970.txt
+1,1970,paper,Laborautomation und Prozeßrechensysteme,Gerhard Krüger,,,arcs1970.txt
+1,1970,paper,Eine Taskorganisation für reaktionsschnelle Prozeßrechensysteme,Wulf Werum; Jürgen Nehmer,,,arcs1970.txt
+1,1970,paper,Eine virtuelle Speicherorganisation für Prozeßrechner mit mittlerer Wortlänge,Jürgen Nehmer; Wulf Werum,,,arcs1970.txt
+1,1970,paper,Anforderungen an Betriebssysteme für Prozeßrechner und Wege zu ihrer Realisierung,K. Herzog,,,arcs1970.txt
+1,1970,paper,"Subrechnerkonzept, ein Weg zur Anpassung von Rechnerstrukturen an die systemtechnischen Eigenschaften von integrierten Großschaltungen",D. von der Pfordten; A. Deis,,,arcs1970.txt
+1,1970,paper,Erfahrungen mit einer Implementierungssprache für Grundprogramme,Klaus Lagally,,,arcs1970.txt
+1,1970,paper,Über die EA-Programmierung bei einem Zweiprozessorsystem,Norbert Ramsperger,,,arcs1970.txt
+1,1970,paper,Kommunkationsorientierte Datenverarbeitungsanlagen - Anforderungen und Realisierungsmöglichkeiten,F. Röscheisen,,,arcs1970.txt
+1,1970,paper,Über die Realisierung der automatischen Programmunterbrechung aus der Sicht des Betriebssystems,Martin A. Graef,,,arcs1970.txt
+1,1970,paper,Interrupt-Oganisation bei Realzeit-Datenverarbeitunsanlagen,M. Prasser,,,arcs1970.txt
+1,1970,paper,Optimale Zuteilung von Rechnerkern und Arbeitsspeicher in einem einfachen Modell eines Teilnehmerrechensystems,Hans-Jürgen Küspert,,,arcs1970.txt
+1,1970,paper,Deadlock Problems in Computer Systems,Edward G. Coffman Jr.; M. J. Elphick; Arie Shoshani,,,arcs1970.txt
+1,1970,paper,Ein Algorithmus zur Deadlock-Entdeckung,W. Witzel,,,arcs1970.txt
+3,1974,paper,Perspectives on Computers: What they are and what they do (invited),Robert R. Johnson,,,arcs1974.txt
+3,1974,paper,Konzepte der Mikroprogrammierung,Reiner W. Hartenstein,,,arcs1974.txt
+3,1974,paper,Parallelverarbeitung und modularer Systemaufbau,Viktor Kudielka,,,arcs1974.txt
+3,1974,paper,Ein Multi- Mini- Prozessor- Konzept mit Hardware- Multitasking,E.-L. Bohnen,,,arcs1974.txt
+3,1974,paper,Vorschläge für die Organisation einer flexiblen Multiprozessoranlage,Heinz Schecher,,,arcs1974.txt
+3,1974,paper,Ein Rechnerkonzept mit assoziativem Arbeitsspeicher - Prinzip und Organisation,Hans-Otto Leilich; Ingo H. Karlowsky; W. Lawrenz; Hans Christoph Zeidler,,,arcs1974.txt
+3,1974,paper,Ein Rechnerkonzept mit assoziativem Arbeitsspeicher - Speicher- und Namensverwaltung,Ingo H. Karlowsky,,,arcs1974.txt
+3,1974,paper,Ein Rechnerkonzept mit assoziativem Arbeitsspeicher - Programmorganisation,W. Lawrenz,,,arcs1974.txt
+3,1974,paper,Higher Level System Interfaces (Invited),J. K. Iliffe,,,arcs1974.txt
+3,1974,paper,Der Einfluss; eines Pufferspeichers auf die Operationsgeschwindigkeit kommerzieller Datenverarbeitungsanlagen,Wolfgang Feißel,,,arcs1974.txt
+3,1974,paper,Leistungsvergleich von zwei Organisationsmethoden für Multi-Befehlsstrom-Prozessoren,G. Regenspurg; Joachim Swoboda; W. Theissen,,,arcs1974.txt
+3,1974,paper,Steuerung von Ein/Ausgabeschnittstellen in Zusammenarbeit mit mikroprogrammierten Ein/Ausgabeprozessoren,Veit Rensch,,,arcs1974.txt
+3,1974,paper,Ein Ansatz zur Standardisierung von Betriebssoftware,Jürgen Nehmer,,,arcs1974.txt
+3,1974,paper,The Power and Efficiency of a Computer System ( invited ),Leo Hellerman,,,arcs1974.txt
+3,1974,paper,Leistungsmessung bei Realzeitsystemen,A. Ege,,,arcs1974.txt
+3,1974,paper,Beschreibung eines synthetischen Jobmix für verschiedene Benmark- Test,H. Schreiber; B. Thomas; F. Wolf,,,arcs1974.txt
+3,1974,paper,Durchführung und Auswertung von CPU- orientierten Bench- marktest,Wolf-Dieter Mell; Peter Sandner,,,arcs1974.txt
+3,1974,paper,Analytic Models for Computer System Performance Analysis (invited),Richard R. Muntz,,,arcs1974.txt
+3,1974,paper,Analyse von Betriebssystem- Modellen für Rechnersysteme mit Multiprogramming and Paging,Ulrich Herzog; W. Krämer; Paul Julius Kühn; M. Wizgall,,,arcs1974.txt
+3,1974,paper,Eine Methode zur Untersuchung von Programmen bezüglich eines Betriebssystems mit virtuellem Speicher - Anwendung zur Vorhersage des Programmverhaltens,P. Wolf,,,arcs1974.txt
+3,1974,paper,"Simulation und Rechnung bei der Durchsatzoptimierung für gemessene, technisch-wissenschaftliche Aufgabenprofile",Bernhard Walke,,,arcs1974.txt
+3,1974,paper,Ein mathematisches Modell zur Bestimmung der Ausnutzung und des Durchsatzes eines Betriebsmittelvergabesystems,Günther Zeisel,,,arcs1974.txt
+3,1974,paper,Optimalitätsbedingungen für Strategien der Betriebsmittelzuteilung - Eine Beweismethode,Hans-Jürgen Küspert,,,arcs1974.txt
+6,1980,paper,Entwurf und Bewertung von Rechensystemen,Eike Jessen,,,arcs1980.txt
+6,1980,paper,COPE (Computer Performance Evaluator) - Ein Instrumentarium zur quantitativen Bewertung von Rechensystemen,C. Goerdt; Winfried Materna,,,arcs1980.txt
+6,1980,paper,Monitoring in der Prozessrechentechnik,Norbert Schmitt,,,arcs1980.txt
+6,1980,paper,Offene Kommunikationssysteme: Eine Übersicht,Sigram Schindler,,,arcs1980.txt
+6,1980,paper,Die virtuelle Netzwerkmaschine - Ein Werkzeug zur Entwicklung verteilter Betriebssysteme,Harald Kemen,,,arcs1980.txt
+6,1980,paper,Input Tools as a Basis for Communicating Processes,Jan van den Bos,,,arcs1980.txt
+6,1980,paper,Aktivierung und Zuordnung von kooperierenden Prozessen im ASSKO-Mehrprozessorsystem,Christoph Steigner; Klaus Waldschmidt,,,arcs1980.txt
+6,1980,paper,Experiences and Opportunities in Vertical Migration of Function,A. Heller,,,arcs1980.txt
+6,1980,paper,Probleme bei der vertikalen Verlagerung auf einem Großrechner,Raimund T. Kölsch,,,arcs1980.txt
+6,1980,paper,Probleme der Emulation unkonventioneller Rechnerarchitekturen: pseudoassoziative Verarbeitung im Projekt EGPA,Arndt Bode,,,arcs1980.txt
+6,1980,talk,"Rechnergestützter Entwurf digitaler systeme: Stand, Probleme, Aussichten",Robert Piloty,,,arcs1980.txt
+6,1980,paper,APL*DS - Ein Programmsystem zur Spezifikation und Simulation von Computerhardware auf der Registertransferebene,Peter M. Behr; Wolfgang K. Giloi,,,arcs1980.txt
+6,1980,paper,The Design of a Subprocessor with Dynamic Microprogramming with MIMOLA,Peter Marwedel,,,arcs1980.txt
+6,1980,paper,Kombinatorische Beschreibung und Lösung von Organisationsproblemen,Werner E. Kluge; Kurt Lautenbach,,,arcs1980.txt
+6,1980,paper,On the Partitioning of Computing Systems into Communicating Agencies,Siegfried Wendt,,,arcs1980.txt
+6,1980,paper,"Entwurf, Beschreibung und Implementierung von Systemen mit Hilfe der nebenläufigen Programmiersprache CAP",Franz J. Rammig,,,arcs1980.txt
+6,1980,paper,Ein Kalkül zur Konstruktion deadlockfreier Systeme,S. Keramidis; L. Mackert,,,arcs1980.txt
+6,1980,talk,"Einführung in die Sitzung ""Betriebssysteme""",Hans-Jürgen Siegert,,,arcs1980.txt
+6,1980,paper,Implementierungstechniken für Monitore,Jürgen Nehmer,,,arcs1980.txt
+6,1980,paper,Entwurf eines portablen Realzeit-Betriebssystems für Kleinrechner-Konfigurationen,Günter Valdorf,,,arcs1980.txt
+6,1980,paper,Domänen und Lokalitäten im DAS-Betriebssystem,Klaus-Peter Löhr; Dieter Schuh; Peter Walter,,,arcs1980.txt
+6,1980,paper,Untersuchungen zu Prepaging-Verfahren,D. Conrads,,,arcs1980.txt
+8,1984,paper,Über die Grenzen der Einsicht im Computerwesen,Heinz Zemanek,,,arcs1984.txt
+8,1984,paper,TREE-Computers: A Survey and Implications for Practise,Wolfgang Wöst,,,arcs1984.txt
+8,1984,paper,Lastverteilung in eng gekoppelten Mehrrechnersystemen mit beschränkter Nachbarschaft,Hermann Mierendorff,,,arcs1984.txt
+8,1984,paper,New Multiparallel Systems - Cyberplus,Wayne A. Ray,,,arcs1984.txt
+8,1984,paper,Ein Signalprozessor mit Wirt-Gast-Kopplung über gemeinsame Speicherbereiche,Peter Strobach; Ulrich Appel,,,arcs1984.txt
+8,1984,paper,"Leistungsfähigkeit von Mehrrechnerprozessorsystemen mit iAPX 432-Prozessoren, Kreuzzschienenverteiler und Pufferspeichern",Werner Hoffmann; Axel Lehmann,,,arcs1984.txt
+8,1984,paper,Eine Architektur für Höchstleistungsrechner mit Cache-Speicher,Ulf Hollberg; Peter Paul Spies,,,arcs1984.txt
+8,1984,paper,DB-Cache für UDS,Karl Unterauer,,,arcs1984.txt
+8,1984,paper,Instrumentenrechner für interplanetare Missionen,Fritz Gliem,,,arcs1984.txt
+8,1984,paper,Anforderungen an zukünftige Strukturen von Betriebssystemen am Beispiel der Weiterentwicklung des BS2000,H. Meißner; Helmut G. Stiegler,,,arcs1984.txt
+8,1984,paper,Funktionsorientierte Hardware für Datenbanksysteme,Hans Christoph Zeidler,,,arcs1984.txt
+8,1984,paper,Höchst-integrierte Rechensysteme für CAE-Arbeitsplätz-Netzwerke,Helmut Schäfer,,,arcs1984.txt
+8,1984,paper,MICON-Ein Bausteinsystem für frei konfigurierbare Rechnernetze,Hermann von Issendorff,,,arcs1984.txt
+8,1984,paper,Multiprozessoren für breite Anwendungsbereiche: Erlangen General Purpose Array,Wolfgang Händler; U. Herzog; Fridolin Hofmann; Hans Jürgen Schneider,,,arcs1984.txt
+8,1984,paper,"Ein integriertes System zur Auftags-, Produktions- und Versandsteuerung von Aggregaten",Günter Jahn; Friedrich Ungnadner,,,arcs1984.txt
+8,1984,paper,Rechnergestütztes Krankenhauskommunikations- und Steuerungssystem: Verfügbarkeits- und Leistungsanforderungen,E. Wilde,,,arcs1984.txt
+8,1984,paper,Das System CTM9032 - ein leistungsfähiger Verbund intelligenter Bildschirmarbeitsplätze,D. Krause,,,arcs1984.txt
+8,1984,paper,Das fehlertolerante DELTA-System,Wolfgang Blau; Karl May; Claus Schirmer,,,arcs1984.txt
+8,1984,paper,Peripherieanschluß über Vorprozessoren: Auswirkungen auf Struktur und Verhalten von HW/SW-Systemen,D. Schölzke,,,arcs1984.txt
+8,1984,paper,Zuverlässigkeit von DV-Systemen - Eine systemtechnische Aufgabe,Heinz H. Trauboth,,,arcs1984.txt
+8,1984,paper,Ein Transaktionskonzept für ein Betriebssystem mit virtuellem Speicher,Wolfgang Ballin; E. Vogel,,,arcs1984.txt
+8,1984,paper,Kurze Ausfälle tolerierende Rechensysteme,Klaus D. Heidtmann,,,arcs1984.txt
+8,1984,paper,Fehlermaskierende verteilte Systeme zur Erfüllung hoher Zuverlässigkeit-Anforderungen in Prozeßrechner-Netzen,Klaus Echtle,,,arcs1984.txt
+8,1984,paper,Synchron-Duplex-Rechner,Christoph Schmees-van Zadelhoff,,,arcs1984.txt
+8,1984,paper,The Problem of Confidence in Fault-Tolerant Computer Design,Jack Goldberg,,,arcs1984.txt
+8,1984,paper,Festlegung des Ortes und Umfangs von Rücksetzpunkten in Prozeß-Systemen bei der Übersetyung und Berücksichtigung der Programm-Redundanz zur Ausnahmebehandlung,Andreas Pfitzmann,,,arcs1984.txt
+8,1984,paper,Möglichkeiten und Verfahren zur schnellen Datenbank-Recovery bei einzelnen zerstörten Datenbankblöcken,Klaus Küspert,,,arcs1984.txt
+9,1986,paper,Multi-Prozessoren: Effizienz und Fehlertoleranz,Wolfgang Händler,,,arcs1986.txt
+9,1986,paper,Ein modulares homogenes Multiprozessorsystem mit privaten Instruktions-Cache-Speichern,Wilhelm E. Haller,,,arcs1986.txt
+9,1986,paper,Systematischer Entwurf eines 32-Bit Mikroprozessors als Ausbildungsaufgabe,Franz J. Rammig,,,arcs1986.txt
+9,1986,paper,Flagorientierte Arithmetik-Logik-Einheiten für Inhaltsadressierbare Daten,Djamshid Tavangarian,,,arcs1986.txt
+9,1986,paper,Der Instrumentenrechner der Halley Multicolour Camera,E. Krahn; Fritz Gliem; Harald Michalik; Peter Rüffer,,,arcs1986.txt
+9,1986,paper,Ein Assoziativprozessor auf der Basis eines modularen vollparallelen Assoziativspeicherfeldes,Georg Roll; Michael Strugala; Djamshid Tavangarian; Klaus Waldschmidt,,,arcs1986.txt
+9,1986,paper,"MUTABOR, ein Co-Prozessor zur objektorientierten Speicherverwaltung",Jörg Kaiser; Reinhold Kröger; Edgar Nett,,,arcs1986.txt
+9,1986,paper,Entwurf eines Betriebssystems mit Selfchecking-Eigenschaften,Andreas Damm,,,arcs1986.txt
+9,1986,paper,Recovery Management in a Transaction Oriented Distributed Operating System,Jörg Kaiser; Reinhold Kröger; Edgar Nett,,,arcs1986.txt
+9,1986,paper,Mehrprozessor-Datenbanksysteme - Ein Überblick über die wichtigsten Entwurfsprobleme,Andreas Reuter,,,arcs1986.txt
+9,1986,paper,"DB-Sharing vs. DB-Distribution, die Frage nach dem Systemkonzept künftiger DB/DC-Systeme",Theo Härder,,,arcs1986.txt
+9,1986,paper,Nah gekoppelte Rechnerarchitekturen für ein DB-Sharing System,Erhard Rahm,,,arcs1986.txt
+9,1986,paper,Kooperierende Transaktionensysteme: Vorausschau auf eine Nutzungsform globaler Rechnernetze,Jürgen M. Janas; Hans-Rüdiger Wiehle,,,arcs1986.txt
+9,1986,paper,Grundzüge eines Vorschlags zur Erweiterung des KDCS-TAS-Kerns für die verteilte Transaktionsverarbeitung,Jörg Gonschorek; H. Sattler,,,arcs1986.txt
+9,1986,paper,Object-Oriented Synchronization in Distributed Multi-Processor Systems,Stefan Jähnichen; Clemens Kordecki,,,arcs1986.txt
+9,1986,paper,Ein Modularisierungskonzept für parallele Systeme,Johannes Röhrich,,,arcs1986.txt
+9,1986,paper,"Verwendungsschnittstellen zur Beschreibung modulstrukturierter, verteilter Systeme und ihr Einsatz beim Entwurf",Uwe Baumgarten,,,arcs1986.txt
+9,1986,paper,Degradble Computer Ssytems: Performance and Reliability Trade-offs during Design,Halim M. Khelalfa; Anneliese von Mayrhauser,,,arcs1986.txt
+9,1986,paper,Reliability Aspects of the Smallest Self-Diagnosable Distributed System Monitor,Winfrid G. Schneeweiss,,,arcs1986.txt
+9,1986,paper,Über hardware-implementierbare Fehlertoleranz bei industriellen Automatisierungssystemen mit sehr hoch integrierten Prozessoren,Albrecht Weinert,,,arcs1986.txt
+9,1986,invited,Trends in Local Communication Systems,Karl Kümmerle,,,arcs1986.txt
+9,1986,paper,"HOLOLINK: Ein konfliktfreies, holographisches Verbindungsnetzwerk hoher Übertragungsbandbreite für hochparallele Rechensysteme",Dirk Heger; P.-J. Becker; H. Bolle; W. Heil; P. Peschke,,,arcs1986.txt
+9,1986,paper,Remote Service Call (RCS): An Network Operating System Kernel for Heterogeneous Distributed Systems,Manfred H. Seifert; Herbert Eberle,,,arcs1986.txt
+9,1986,paper,Validation of a Protocol for Application Layer Services,Kurt Geihs; Manfred H. Seifert,,,arcs1986.txt
+9,1986,paper,Ein Orientierungsdienst im Informationsverarbeitungsverbund,Heiko von Drachenfels,,,arcs1986.txt
+9,1986,paper,Degrees of Single System Image,Hans Diel,,,arcs1986.txt
+9,1986,paper,Distribution in the BirliX Operating System,Hermann Härtig; Winfried E. Kühnhauser,,,arcs1986.txt
+9,1986,paper,Konfigurationsmanagement in verteilten Betriebssystemen,F.-J. Stamen,,,arcs1986.txt
+10,1988,paper,"Das SUPRENUM-System: Architektur, Software und Anwendungen (eingeladener Vortrag)",Hans P. Zima,,,arcs1988.txt
+10,1988,paper,Parallele Ausführung sequentieller Programme auf Multiple Processing Systems,Markus Caspar,,,arcs1988.txt
+10,1988,paper,Optimizing the Peak-Performance of Vector Units with Dynamically Allocatable Vector Registers,Hermann Mierendorff,,,arcs1988.txt
+10,1988,paper,Connection Structures - a Component of Parallel Programming Languages,Eckehart Hotzel,,,arcs1988.txt
+10,1988,paper,A Multigrid Algorithm on Hypercube Systems,Otto Kolp,,,arcs1988.txt
+10,1988,paper,A Systolic Algorithm for the Generalized Transitive Closure,Claudio Moraga,,,arcs1988.txt
+10,1988,paper,Prozeßkommunikation mit asynchronem Empfangen,Rainer Oechsle,,,arcs1988.txt
+10,1988,paper,Baumorientierte Kommuninkation in verteilten Systemen,Heiko von Drachenfels,,,arcs1988.txt
+10,1988,paper,Linda integriert in Modula-2 - ein Sprachkonzept für portable parallele Software,Lothar Borrmann; Martin Herdieckerhoff,,,arcs1988.txt
+10,1988,paper,Code Generation and RISC Architectures (eingeladener Vortrag),Susan L. Graham,,,arcs1988.txt
+10,1988,paper,Colibri: Ein Testfall für die RISC-Philosophie,Christian Müller-Schloer; Thomas Niedermeier; Doris Rauh,,,arcs1988.txt
+10,1988,paper,Die Befehlspipeline des COLIBRI-Systems,Christoph Legutko; Eberhard Schäfer; Jürgen Tappe,,,arcs1988.txt
+10,1988,paper,Reorganisieren von Basisblöcken für Pipeline-Prozessoren,Arnd Poetzsch-Heffter,,,arcs1988.txt
+10,1988,paper,Eine flexible Entwurfsumgebung für RISC-änliche Prozessorarchitekturen,Thomas Bergstraesser; Jürgen Gessner; Karlheinz Hafner; Stefan Wallstab,,,arcs1988.txt
+10,1988,paper,System Architectures for Functional Programming Languages: Problems and Solutions(eingeladener Vortrag),Klaus J. Berkling,,,arcs1988.txt
+10,1988,paper,Complied Graph Reduction on a Processor Network,Martin Raber; Thomas Remmel; Erwin Hoffmann; Dieter Maurer; Fritz Müller; Hans-Georg Oberhauser; Reinhard Wilhelm,,,arcs1988.txt
+10,1988,paper,An Or-Parallel Logic Programming Machine for Non-shared Memory Architectures,Johannes Engels,,,arcs1988.txt
+10,1988,paper,Konzept eines flagorientierten vollparallelen Assoziativprozessors auf der Basis der Flagalgebra,Djamshid Tavangarian,,,arcs1988.txt
+10,1988,paper,Transaktionsorientierte Datenverwaltung in einem intelligenten Disk Controller,Jürgen Kreyßig; Horst Schukat; Hans Christoph Zeidler,,,arcs1988.txt
+10,1988,paper,Überlegungen zu einer Hardware-Architektur zur schnellen Analyse von Programmiersprachen,Klaus-Dieter Lewke,,,arcs1988.txt
+10,1988,paper,Alternative Recherarchitektur für Datenübertragungs-Controller mit hohen Datenraten,Felix Fehlau; Michael Rupprecht,,,arcs1988.txt
+10,1988,paper,"Rechnernetze - Realisierung, Standardisierung, weitere Entwicklung (eingeladener Vortrag)",Udo Dierk,,,arcs1988.txt
+10,1988,paper,A Tool for measuring and Monitoring Distributed Systems During Operation,Dieter Haban; Dieter Wybranietz,,,arcs1988.txt
+10,1988,paper,Workload Modeling for Computer Networks,Maria Calzarossa; Günter Haring; Giuseppe Serazzi,,,arcs1988.txt
+10,1988,paper,Automatische Codegenerierung für Protokolle in der ISO-Syntax ASN.1,Walter Gora; R. Speyerer,,,arcs1988.txt
+10,1988,paper,Microprocessor Features a la Carte (eingeladener Vortrag),Edward M. McCreight,,,arcs1988.txt
+10,1988,paper,Validation in Top Down Design Including Test Pattern Generation,Reinhard Reisig,,,arcs1988.txt
+10,1988,paper,SAMP: A General Purpose Processor Based on a Self-Timed VLIW Structure,Lothar Nowak,,,arcs1988.txt
+10,1988,paper,Gezielte Erzeugung von Zugriffskonflikten zu Testzwecken,Jürgen Hülsemann,,,arcs1988.txt
+11,1990,paper,Neuronale Netze - Soft - und Hardwarelösungen hochdimensionaler Approximationsprobleme,Wolfram Büttner,,,arcs1990.txt
+11,1990,paper,A Knowledge Crunching System,Hans Benker; Michel Dorochevsky; Jacques Noyé; Alan P. Sexton,,,arcs1990.txt
+11,1990,paper,COLIBRI: Ein RISC-LISP-System,Christian Hafer; Josef Plankl; F. J. Schmitt,,,arcs1990.txt
+11,1990,paper,Ein Assoziativspeicherfeld hoher Kapazität im Slice-Prozessor AM3,M. Darianian; Ch. Schönfeld; Klaus Waldschmidt,,,arcs1990.txt
+11,1990,paper,Xputers: An Open Family of Non-Von Neumann Architectures,Reiner W. Hartenstein; Alexander G. Hirschbiel; Michael Weber,,,arcs1990.txt
+11,1990,paper,Designüberlegegungen und Konzept eines konfigurierbaren lokalen Busses für Spezialprozessoren,K. Braun; Erwin M. Thurner,,,arcs1990.txt
+11,1990,paper,FLIP-FLOP: Ein Stack-orientiertes Multiprozessorsystem,Peter Grabienski,,,arcs1990.txt
+11,1990,paper,Serialization in the Vectorizing PASCAL-XT Compiler,Guillermo Raebel,,,arcs1990.txt
+11,1990,paper,Ein Coprocessor Communication System als Basis für modulare Workstations,T. H. Jensen; Christian Müller-Schloer,,,arcs1990.txt
+11,1990,paper,Eine objektorientierte Architektur für paralleles LISP,Florian Höpfl; M. Trent; J. Schirrmacher,,,arcs1990.txt
+11,1990,paper,Nutzung neuer Speicherarchitekturen in Hochleistungs-Transaktionssystemen,Theo Härder; Erhard Rahm,,,arcs1990.txt
+11,1990,paper,Parallelrechner aus wissenschaftlicher und kommerzieller Sicht,Wolfgang J. Paul,,,arcs1990.txt
+11,1990,paper,Erweiterbarkeit und Layouts des Cube Connected Cycles-Netzwerkes,Michael Franzen,,,arcs1990.txt
+11,1990,paper,Ein leistungsfähiges Kommunikationssystem für Multiprozessor-Systeme,Jochen Gries; Axel Hahlweg; Ralf Harneit; Axel Kern; Hans Christoph Zeidler,,,arcs1990.txt
+11,1990,paper,Entwicklung eines Parallelrechner-Modells ausgehend vom Entwurf paralleler Programme,Michael Friedrich,,,arcs1990.txt
+11,1990,paper,Parallelrechner und physikalische Experimente,Friedrich Hertweck,,,arcs1990.txt
+11,1990,paper,Die Architektur einer parallelen Ausbildungsmaschine,Helfried Broer; Dirk Emde,,,arcs1990.txt
+11,1990,paper,"Leistungsbewertung der Parallelrechner von Cray, IBM, Alliant und Convex",Wolfgang Gentzsch,,,arcs1990.txt
+11,1990,paper,Generierung und analytische Auswertung stochastischer Petri-Netz-Modelle zur Bewertung komplexer Rechensysteme,Roland Lepold; Guenter Klas,,,arcs1990.txt
+11,1990,paper,Lastmodellierung mit stochastischen Graphen zur Verbesserung paralleler Programme auf Multiprozessoren mit Fallstudie,Franz Sötz; Gerhard Werner,,,arcs1990.txt
+11,1990,paper,LAPAS: A Performance Evaluation Tool for Large Parallel Systems,Hermann Mierendorff; R. Schwarzwald,,,arcs1990.txt
+11,1990,paper,Evaluierung von Architekturparametern verschiedener Rechnerstrukturen mit Hilfe von CAE-Workstations,Thomas Bemmerl; Wolfgang Karl; Peter Luksch,,,arcs1990.txt
+11,1990,paper,Performance Evaluation for High-Performance Interconnection Networks,Erwin Reyzl; Horst Eckardt,,,arcs1990.txt
+11,1990,paper,Analyse eines LAN Netzverkehrs im Hinblick auf Modellierbarkeit von Protokollabläufen,Werner Kremer,,,arcs1990.txt
+11,1990,paper,OSI-Internetzwerkprotokoll auf Transputer-Netzwerken,Martina Zitterbart,,,arcs1990.txt
+11,1990,paper,Ein Transputer-System mit hybrider Kopplung als Kommunikationswerk für HSLAN-Anwendungen,Roya Ulrich; Heinrich Dietsch,,,arcs1990.txt
+11,1990,paper,Einige Thesen zur zukünftigen Entwicklung verteilter Systemarchitekturen,Jürgen Nehmer,,,arcs1990.txt
+11,1990,paper,The Architecture of the BIRLIX Operating System,Hermann Härtig; Winfried E. Kühnhauser; Oliver C. Kowalski; Wolfgang Lux; W. Reck; Hermann Streich; Gerhard Goos,,,arcs1990.txt
+11,1990,paper,A Virtually Shared Memory Model with Customized Coherency,Lothar Borrmann,,,arcs1990.txt
+11,1990,paper,"A Priority-Driven, Consistency-Preserving Strategy for the Relocation Problem of Replicated Files",Uwe M. Borghoff,,,arcs1990.txt
+11,1990,paper,"Integration von Multiprozessorarchitektur, Systemsoftware und Werkzeugumgebung",Thomas Bemmerl,,,arcs1990.txt
+11,1990,paper,Gesicherte Zeitbezüge beim Monitoring von Multiprozessoren,Richard Hofmann,,,arcs1990.txt
+11,1990,paper,The Decentralized Non-Blocking RelaX Commit Protocol,Ralf Schumann; Reinhold Kröger; Michael Mock,,,arcs1990.txt
+11,1990,paper,Verteilte Systeme - Eine noch zu nutzende Chance,Peter Paul Spies,,,arcs1990.txt
+12,1992,paper,Declarative Computing: A Technology Driver,Peter M. Kogge,,,arcs1992.txt
+12,1992,paper,CAST: A Processor Architecture for the Efficient Execution of Functional Programs,Claus Aßmann,,,arcs1992.txt
+12,1992,paper,π-Red+ - ein codeausführendes Reduktionssystem zur Transformation von Programmen eines angewandten λ-Kalküls,Dietmar Gärtner,,,arcs1992.txt
+12,1992,paper,Schnelle Ein-/Ausgabe für RISC Mikroprozessoren,Clemens Hardewig; Hans Christoph Zeidler,,,arcs1992.txt
+12,1992,paper,"Der assoziative Universalprozessor AM3: Architektur, Befehlssatz und objekt-orientiertes Programmierinterface",Klaus Waldschmidt; Mario Schulz,,,arcs1992.txt
+12,1992,paper,Architectural Considerations for Integrating Video in a Workstation,Katrin Braun,,,arcs1992.txt
+12,1992,paper,Ein Hardware-Monitor zur Durchsetzung von Zugriffsschutz in objektorientierten Systemen,Karol Czaja; Jörg Kaiser; Uwe Kleinhans,,,arcs1992.txt
+12,1992,paper,Autonome Replikationssteuerung für Verteilte Systeme,Franz Vojik; Uwe M. Borghoff,,,arcs1992.txt
+12,1992,paper,Architekturansätze zur Unterstützung heterogener Datenbanken,Karl-Ludwig Butsch; Erhard Rahm,,,arcs1992.txt
+12,1992,paper,Einbindung einer intelligenten Massenspeicher-Schnittstelle in Unix,Karl-Ragmar Riemschneider; Hans Christoph Zeidler,,,arcs1992.txt
+12,1992,paper,Architectural Implications of Optical Computing,Miles Murdocca,,,arcs1992.txt
+12,1992,paper,Realisierung eines 8-bit-parallelen optoelektronischen Backplanes mit kreisförmigen Lichtleiterplatten,J. Jiang,,,arcs1992.txt
+12,1992,paper,Anwendbarkeitsanalyse eines rechnerinternen Bussystems mit optisch parallelen Streifenleitern (OPSP),Udo Kraemer,,,arcs1992.txt
+12,1992,paper,"Architekturkonzepte für massiv-parallele, opto-elektronische Rechnersysteme",Dietmar Fey; Konrad Zürl; A. Hetzner,,,arcs1992.txt
+12,1992,paper,Parallelrechnernetzwerke mit zyklischer Topologieumschaltung,Thomas Beth; Volker Hatz; Stephan Teiwes,,,arcs1992.txt
+12,1992,paper,Communication Performance of Advanced Transputer Networks for Universal Message--Passing,Axel Klein,,,arcs1992.txt
+12,1992,paper,"Fehlerbehebung, Sicherung und Nebenläufigkeit in Verteilten Systemen",Ralf Schumann,,,arcs1992.txt
+12,1992,paper,Performance Parameters for Parallel Machines,Hermann Mierendorff; Helmut Schwamborn,,,arcs1992.txt
+12,1992,paper,Intelligent Networks: Evolution and Future Trends,Thomas Magedanz,,,arcs1992.txt
+12,1992,paper,Flexibles Design von Hochleistungsprotokollen mittels höherer Petri-Netze,Christian Engel; Bernd Heinrichs,,,arcs1992.txt
+12,1992,paper,Portabilität zu welchem Preis? Experimentelle Untersuchungen an einer Linda-Implementierung,Jean-Daniel Pouget; Helmar Burkhart,,,arcs1992.txt
+12,1992,paper,Schrittweise Verfeinerung von Konzepten - Konstruktion Verteilter Systeme am Beispiel OlDiLa und Mach,Uwe Baumgarten,,,arcs1992.txt
+12,1992,paper,Rechnerstrukturen und Steuergeräte-Netzwerke im Kraftfahrzeug,Detlef Kaminski,,,arcs1992.txt
+12,1992,paper,Eine dienstbasierte Sicherheitsarchitektur für Verteilte Systeme,Matthias Käding,,,arcs1992.txt
+12,1992,paper,Clans & Chiefs,Jochen Liedtke,,,arcs1992.txt
+12,1992,paper,Security in a Persistent Distributed Operating System,James Leslie Keedy; Karin Vosseberg,,,arcs1992.txt
+12,1992,paper,Developing a Processing Node Architecture for a Parallel Computer,Sabine Canditt; Franz Hutner; Winfried Glaeser,,,arcs1992.txt
+12,1992,paper,Implementing Locks in Distributed-Memory Multiprocessors,E. Ammann,,,arcs1992.txt
+12,1992,paper,UNIX-basierte Betriebssysteme für Multiprozessoren mit globalem Speicher,Hermann Jung,,,arcs1992.txt
+12,1992,paper,Autonomes mehrstufiges Busverbindungsnetz für einen Multirechner,Andreas Penningsfeld,,,arcs1992.txt
+13,1993,paper,Strukturen zukünftiger kommerzieller Hochleistungsrechensysteme,Ulrich Lang,,,arcs1993.txt
+13,1993,paper,MMK/X — Using a Network of Workstations as a Supercomputer,Georg Stellner,,,arcs1993.txt
+13,1993,paper,Technology for TeraFLOPS Architectures,Thomas Bemmerl,,,arcs1993.txt
+13,1993,paper,Der Einfluß der Kommunikationszeiten auf die Effizienz von Parallelrechnern,Jochen Gries; Axel Kern; Hans-Otto Leilich,,,arcs1993.txt
+13,1993,paper,Analysis and application of local/global multistage interconnection architectures,Josef Giglmayr,,,arcs1993.txt
+13,1993,paper,Eine neue HW-Architektur für BS2000-Systeme,M. Köhler,,,arcs1993.txt
+13,1993,paper,XCS Cross Coupled System Die Basis für verteilte Anwendungssysteme im BS2000,H. Boellner,,,arcs1993.txt
+13,1993,paper,MANTRA I: An SIMD Processor Array for Neural Computation,Marc A. Viredaz,,,arcs1993.txt
+13,1993,paper,Simulation Neuronaler Netze auf SIMD- und MIMD-Parallelrechnern,Andreas Zell; Günter Mamier; Niels Mache; Michael Vogt,,,arcs1993.txt
+13,1993,paper,Simulation und Visualisierung künstlicher neuronaler Netze unter Verwendung paralleler Hardware mit NeuroGraph,Peter Wilke; Ralf Scholz,,,arcs1993.txt
+13,1993,paper,Multiprozessor- und Speicher-Architektur des Neurocomputer SYNAPSE-1,U. Ramacher; W. Raab; J. Anlauf; U. Hachmann; J. Beichter; N. Brüls; M. Weßeling; E. Sicheneder; R. Männer; J. Gläß; A. Wurz,,,arcs1993.txt
+13,1993,paper,The MANTRA Center for Neuro-Mimetic Systems of the Swiss Federal Institute of Technology of Lausanne,J. D. Nicoud,,,arcs1993.txt
+13,1993,paper,The PAN System and the WINA Project,G. Palm,,,arcs1993.txt
+13,1993,paper,NERVES and ELENA : the Basic Research on Artificial Neural Networks in Europe,M. Verleysen,,,arcs1993.txt
+13,1993,paper,RACE BANK — a Multimedia Broadband Cooperation Project in the Banking Business Sector,Norbert Luttenberger; Rainer Oechsle; Wolfgang Johannsen; Matthias Kloidt; Andreas Henrich; Thomas Humer-Hager; Diethelm Bauer,,,arcs1993.txt
+13,1993,paper,Architecture of Distributed Multimedia Systems,Lothar Mackert,,,arcs1993.txt
+13,1993,paper,An Object-Oriented Character Recognition Engine,Bernd Klauer; Klaus Waldschmidt; R. Heinrich,,,arcs1993.txt
+13,1993,paper,Spool & Print: Service and Management in Distributed Environment,Jean-Marc Bodart,,,arcs1993.txt
+13,1993,paper,Replication Algorithms for Highly-Available Systems,Barbara Liskov,,,arcs1993.txt
+13,1993,paper,REMO Referenzmodell für sichere IT-Systeme - Überblick -,H. Atzmüller,,,arcs1993.txt
+13,1993,paper,Sicherheitsmodelle in Theorie und Praxis,Esther Amann; Volker Kessler,,,arcs1993.txt
+13,1993,paper,Das TELES.VISION System Sicherheitsanforderungen und Sicherheitsmoduln,J. Schulze,,,arcs1993.txt
+13,1993,paper,"Building Persistent Application Systems in Fully Integrated Data Environments: Modularization, Abstraction and Interoperability",Joachim W. Schmidt; Florian Matthes; Patrick Valduriez,,,arcs1993.txt
+13,1993,paper,Programming in Persistent Higher-Order Languages,R. C. H. Connor; R. Morrison; M. P. Atkinson; Florian Matthes; Joachim W. Schmidt,,,arcs1993.txt
+13,1993,paper,"System Construction in the Tycoon Environment: Architectures, Interfaces and Gateways",Florian Matthes; Joachim W. Schmidt,,,arcs1993.txt
+13,1993,paper,Fehlertolerantes Koordinieren verteilter autonomer Dienste,Eva Kühn,,,arcs1993.txt
+13,1993,paper,An Intrusion Detection Architecture for System Security,Lucas Hui; Siu Leung Chung; Kwok-Yan Lam,,,arcs1993.txt
+13,1993,paper,Entwurf sicherer verteilter Systeme: Formalisierte Sicherheitspolitiken und abstrakte Implementierung,Claudia Eckert,,,arcs1993.txt
+13,1993,paper,Industrial Needs For Time-Critical Wireless Communication & Wireless Data Transmission And Application Layer Support For Time-Critical Communication,Ivan Izikowitz; Michael Solvie,,,arcs1993.txt
+13,1993,paper,Ein Konzept zum rechnergestützten Entwurf von Steuerungssoftware,H. Wolf,,,arcs1993.txt
+13,1993,paper,Architectural Aspects of Future Private Communication Systems,Dieter Wybranietz,,,arcs1993.txt
+13,1993,paper,Design and Assessment of a Parallel High Performance Transport System,Georg Carle; Martin Siegel,,,arcs1993.txt
+13,1993,paper,Design Optimisation in Multichannel Lightwave Networks With Grouping Property,S. Z. Guo; B. Quatember,,,arcs1993.txt
+13,1993,paper,Adaptive QOS driven Communication Architecture,Bernd Heinrichs; Wilko Reinhardt,,,arcs1993.txt
+13,1993,paper,The EuroBridge Platform - Support Of An EnhancedMultimedia Mail Service,Kai Jakobs; Klaus Lenßen,,,arcs1993.txt
+13,1993,paper,Efficient and Order-Preserving Shifting of Data Streams,Rainer Oechsle; Hong Linh Truong,,,arcs1993.txt
+13,1993,paper,Design and Implementation of Distributed C++,Markus U. Mock; Alexander B. Schill,,,arcs1993.txt
+13,1993,paper,Managing Failures in Distributed Systems,Kwok-Yan Lam; Siu Leung Chung,,,arcs1993.txt
+13,1993,paper,Konzeptionell strukturierte Verteilte Systeme,Peter Paul Spies; Claudia Eckert; D. Marek; H.-M. Windisch,,,arcs1993.txt
+13,1993,paper,Schwerpunktprogramm Informatikforschung des Schweizer Nationalfonds: Massive parallele Systeme,Helmar Burkhart,,,arcs1993.txt
+13,1993,paper,Tupelorientiertes Programmieren am Beispiel von YAPPE,Jean-Daniel Pouget; Helmar Burkhart,,,arcs1993.txt
+13,1993,paper,High Performance Computing Applications for Industrial Embedded Systems,Joachim K. Irion,,,arcs1993.txt
+13,1993,paper,Automatic Parallelization for Distributed-Memory Systems: Experiences and Current Research,Hans P. Zima; Peter Brezany; Barbara M. Chapman; Jan Hulman,,,arcs1993.txt
+13,1993,paper,Ziele und Aufbau des Sonderforschungsbereichs „Multiprozessor- und Netzwerkkonfigurationen“der Universität Erlangen-Nürnberg,H. Wedekind,,,arcs1993.txt
+13,1993,paper,Das Querschnittsprojekt „MEMSY“ Ein Modulares Erweiterbares Multiprozessor SYstem,Fridolin Hofmann,,,arcs1993.txt
+13,1993,paper,"Das Querschnittsprojekt “HEDAS”Heterogene, durchgängige Anwendungssysteme",Thomas Ruf,,,arcs1993.txt
+13,1993,paper,A Formalization of a Hierarchical Model for RISC Processors,Sofiène Tahar; Ramayya Kumar,,,arcs1993.txt
+13,1993,paper,Ein neuer Ansatz für den integrierten Entwurf komplexer heterogener Systeme,Stefan Kahlert; Dieter Monjau,,,arcs1993.txt
+13,1993,paper,Software-Roboter Aufzeichnen und Wiedergeben von Benutzereingaben bei interaktiven Programmen,Bernd Waldbauer,,,arcs1993.txt
+13,1993,paper,Methods and Tools for the Use of Parallel Computer Architectures,Arndt Bode,,,arcs1993.txt
+13,1993,paper,HOPSA — a High-level Programming Language for Parallel Computations,Manfred Broy; Claus Dendorfer; Ketil Stølen,,,arcs1993.txt
+13,1993,paper,HEUROPA Heuristic Optimization of Parallel Computations,Christian B. Suttner; Christoph Goller,,,arcs1993.txt
+13,1993,paper,UPAS — Universally Programmable Architecture and Basic Software,Thomas Ludwig,,,arcs1993.txt
+14,1997,paper,Time and Area Optimization in Processor Architecture,Michael J. Flynn,,,arcs1997.txt
+14,1997,paper,Hardware-Supported Fault Tolerance for Multiprocessors,Mario Dal Cin; Wolfgang Hohl; Volkmar Sieh,,,arcs1997.txt
+14,1997,paper,Modulare Multiprozessor-Parallelrechnerarchitektur für ein Fuzzy-System,Dieter Brökelmann,,,arcs1997.txt
+14,1997,paper,Compiler Technology for Two Novel Computer Architectures,Ronald Charles Moore; Bernd Klauer; Klaus Waldschmidt,,,arcs1997.txt
+14,1997,paper,Architektur eines flexiblen Routers für Hochleistungsnetzwerke,Andreas C. Döring; Wolfgang Obelöer; Gunther Lustig,,,arcs1997.txt
+14,1997,paper,History-Based Batch Job Scheduling on Workstation Clusters,Andreas Wespi; Ernst H. Rothauser,,,arcs1997.txt
+14,1997,paper,Architecture and Modelling of a Fault-tolerant Workstation Cluster,Holger Küfner; H. Baehring,,,arcs1997.txt
+14,1997,paper,HeaRT: High Performance Routing Table Look up,Martina Zitterbart; Till Harbaum; Detlef Meier; Dieter Brökelmann,,,arcs1997.txt
+14,1997,paper,Object-oriented Software Architecture for Distributed Systems,Manuel Duque-Antón; Ralf Günther; Thomas Meuser; Josef Wasel; Raschid Karabek,,,arcs1997.txt
+14,1997,paper,HighRobot: Distributed Objekt-Oriented Real-Time Systems,Wolfgang Küchlin; Gerhard Gruhler; Andreas Speck; Thomas Lumpp,,,arcs1997.txt
+14,1997,paper,Digit-On-Line-Architekturen und VHDL-Cores für die Umsetzung von schnellen seriellen MSD-First-Signalverarbeitungsalgorithmen,Steffen Dolling; Dirk Timmermann; Andreas Wassatsch,,,arcs1997.txt
+14,1997,paper,Online-Prozessor für ein Echtzeit-Bildverarbeitungssystem,Steffen Dolling; Rüdiger Ide; Dirk Timmermann; Gerhard Kutschke,,,arcs1997.txt
+14,1997,paper,Design of Peripheral Interfaces for Embedded Control Systems,Matjaz Colnaric; Wolfgang A. Halang; Markus Wannemacher,,,arcs1997.txt
+14,1997,paper,Der>S<puter: Ein dynamisch rekonfigurierbares Mikroarchitekturmodell zur Erreichung des maximalen Instruktionsparallelitätsgrades,Christian Siemers; Dietmar P. F. Möller,,,arcs1997.txt
+14,1997,paper,A Novel Universal Sequencer Hardware,Reiner W. Hartenstein; Jürgen Becker; Michael Herz; Ulrich Nageldinger,,,arcs1997.txt
+14,1997,paper,Der File Controller - Schnittstelle zu einem dateiorientierten Massenspeicher,Jens-Peter Akelbein; Hans Christoph Zeidler,,,arcs1997.txt
+14,1997,paper,A RISC Processor with Extended Forwarding,Gert Markwardt; Günter Kemnitz; Rainer G. Spallek,,,arcs1997.txt
+14,1997,paper,Die mehrfädige Prozessorarchitektur Rhamma,Winfried Grünewald; Theo Ungerer,,,arcs1997.txt
+14,1997,paper,Features of optical interconnects in distributed-shared memory organized MIMD architectures: the ultimate goal,Edward E. E. Frietman; Ramon J. Ernst; Roy E. Crosbie; Masao Shimoji,,,arcs1997.txt
+14,1997,paper,Modelling Massively Parallel Scientific Codes,Jürgen Brehm,,,arcs1997.txt
+14,1997,paper,A parallel hybrid approach to hard optimization problems,Uwe Hinsberger; Reiner Kolla; Markus Wild,,,arcs1997.txt
+14,1997,paper,Sicherheit und Effizienz in einer Active-Message-Kommunikationsschicht,Michael Eberl; Hermann Hellwagner; Wolfgang Karl; Markus Leberecht,,,arcs1997.txt
+14,1997,paper,A Language for Concurrent Processing based on Petri Nets,Claus Aßmann,,,arcs1997.txt
+14,1997,paper,Integration von Softwarefehlertoleranz in mit LIPS verteilten Anwendungen,Thomas Setz,,,arcs1997.txt
+14,1997,paper,BPAFrame Phase 2 - a Framework for Workflow Management,Christian Mittasch,,,arcs1997.txt
+14,1997,paper,Kapselung mobiler Programme,Lars Reuther; Hermann Härtig,,,arcs1997.txt
+14,1997,paper,"EVASCAN: Methodik zur Evaluierung, Analyse und zum Test von Echtzeitsystemen und Echtzeitbetriebssystemen",Frank Golatowski; Dirk Timmermann,,,arcs1997.txt
+14,1997,paper,Flexible und Effiziente Kommunikationsunterstützung für die Programmierung von Rechnerverbunden,Jörg Cordsen,,,arcs1997.txt
+14,1997,paper,Parallel Simulation of Oil Production using explicit and implicit Algorithms,Natalia Gennadievna Churbanova; Marina A. Trapeznikova,,,arcs1997.txt
+14,1997,paper,Information Agency Framework: A Novel Architecture of Internet Information Service,Weifeng Lu; Wei Li,,,arcs1997.txt
+14,1997,paper,Architectural Issues and Preliminary Benchmarking of a Low-cost Network of Workstations based on Active Messages,Giovanni Chiola; Giuseppe Ciaccio,,,arcs1997.txt
+15,1999,invited,Ist der Parallelrechner tot?,Wolfgang K. Giloi,,,arcs1999.txt
+15,1999,invited,Quantum Challenges for Computing,Jozef Gruska,,,arcs1999.txt
+15,1999,invited,Error and Flow Control in Terabit Intelligent Optical Backplanes,Ted Symanski,,,arcs1999.txt
+15,1999,paper,Hardware Realisierung einer JAVA Virtual Machine für High Performance Multimedia-Anwendungen,Helge Kloos; Mladen Berekovic; Peter Pirsch,,,arcs1999.txt
+15,1999,paper,HiPAR-DSP: Ein 1.3 GOPS Multimedia Signalprozessor,Jens Peter Wittenburg; Willm Hinrichs; Martin Ohmacht; Hanno Lieske; Helge Kloos; Peter Pirsch,,,arcs1999.txt
+15,1999,paper,DCMA-DSP: Ein fehlertolerantes Digitales Signalverarbeitung-System,P. Buschhorn; H. Bähring,,,arcs1999.txt
+15,1999,paper,Eine Architektur für Hochleistungs-Datenverarbeitung in Weitverkehrs-Workstation-Netzwerken,Ulrike Kleinau; Jörg Schulz; Djamshid Tavangarian,,,arcs1999.txt
+15,1999,paper,Einfluß von Sicherheitsanforderungen auf die Kommunikationsleistung im Metacomputing-System Amica,Torsten Fink; Andreas Krause; Werner Erhard,,,arcs1999.txt
+15,1999,paper,Automatisiertes Management CORBA-basierter Anwendungen,Markus Debusmann; Christoph Weyer; Erik Brossler,,,arcs1999.txt
+15,1999,paper,The Impact of Hardware Scheduling Mechanismus on the Performance and Cost of Processor Designs,Silvia M. Müller; Holger W. Leister; Peter Dell; Nikolaus Gerteis; Daniel Kroening,,,arcs1999.txt
+15,1999,paper,Simultaneous Speculation Scheduling - A Technique for Speculative Dual Path Execution,Andreas Unger; Eberhard Zehendner; Theo Ungerer,,,arcs1999.txt
+15,1999,paper,Evaluierung mehrfädiger Prozessortechniken zur Weiterentwicklung von Multimediaprozessoren,Heiko Oehring; Ulrich Sigmund; Theo Ungerer,,,arcs1999.txt
+15,1999,paper,"CORBA, Java, C++ and ODBMS for Distributed Web Computing - The Taming of the Shrew",Steffen Rothkugel; Peter Sturm,,,arcs1999.txt
+15,1999,paper,"Design, Structure and Applications of UniMon in Network Traffic Monitoring",Werner Erhard; Michael M. Gutzmann; Hastings M. Libati,,,arcs1999.txt
+15,1999,paper,AEM: Availability Enhancing Middleware - An Approach for Enhancing the Availability of Software Applications,Soufiane Noureddine; Axel Lehmann; Markus E. Lautenbacher,,,arcs1999.txt
+15,1999,paper,Petri-Netz-basierter Entwurf asynchroner rekonfigurierbarer Systeme,Werner Erhard; Andreas Reinsch; Torsten Schober,,,arcs1999.txt
+15,1999,paper,Flexible Hardware Support for Interworking Systems,Till Harbaum; Detlef Meier; Matthias Prinke; Martina Zitterbart,,,arcs1999.txt
+15,1999,paper,Parallel Hardware Compilation in Complex Hardware/Software Systems based on High-Level Code Transformations,Marc Theisen; Jürgen Becker; Manfred Glesner; Tri Caohuu,,,arcs1999.txt
+15,1999,paper,Ein Modell zur Erzeugung minimaler applikationsspezifischer Betriebssystemstrukturen durch dynamische Adaption,Jörg Baumgart; Bernd Freisleben,,,arcs1999.txt
+15,1999,paper,Die ISO/DIN-Methode zur DV-Leistungsmessung: Eine Herausforderung für Rechnerarchitekten,Werner Dirlewanger,,,arcs1999.txt
+15,1999,paper,Leistungsanalyse für lokale dateiorientierte Massenspeicher auf der Basis des linearen Dateisystems,Jens-Peter Akelbein; Hans Christoph Zeidler,,,arcs1999.txt
+15,1999,paper,Massively Parallel Volume Rendering by Exploiting a 3d Optoelectronic Arithmetic Logical Unit,Bernd Kasche; Dietmar Fey; T. Höhn; Werner Erhard,,,arcs1999.txt
+15,1999,paper,Probabilistische Sensorbewertung für autonome mobile Roboter,Martin Soika,,,arcs1999.txt
+15,1999,paper,RUBIN-Lab: Eine Simulationsumgebung für regelbasierte Routing-Algorithmen,Gunther Lustig; Wolfgang Obelöer; Andreas C. Döring,,,arcs1999.txt
+15,1999,paper,A Platform for Supporting Integrated Human and Agent Based Cooperation,Michael Becht; Jürgen Klarmann; Ottokar Kulendik; Paul Levi; Matthias Muscholl,,,arcs1999.txt
+15,1999,paper,Feingranulare dynamische Migration bei mobilen Agenten,Peter Braun,,,arcs1999.txt
+15,1999,invited,Bluetooth and Short Range Wireless Data Networks - the promise of ubiquitous data access,Petri Mähönen,,,arcs1999.txt
+15,1999,paper,SAMoA: An experimental platform for Situation-Aware Mobile Assistance,Esteban Chávez; Rüdiger Ide; Thomas Kirste,,,arcs1999.txt
+15,1999,paper,Messung der Netzlast und Bewertung der Bildqualität bei Videokommunikation über Paketvermittlungsnetze,Klaus D. Heidtmann; Cecil Kohlhaas; Martin Zaddach,,,arcs1999.txt
+15,1999,paper,Entwurf und Validierung virtueller Prototypen heterogener eingebetteter Systeme in einer Workstation-Umgebung,Jochen Bruns; Christian Müller-Schloer; Stefan Scherber,,,arcs1999.txt
+15,1999,paper,Einsatz eines integrierten Visualisierungstools für Ingenieuranwendungen auf der Basis von CORBA,Karlheinz Lehner; Frank Eiffert,,,arcs1999.txt
+15,1999,paper,Das Projekt VIVALDI (VIsualisierung Von Ausgewählten Lehrinhalten Der Informatik),Rainer Oechsle; Ralf Becker,,,arcs1999.txt
+15,1999,paper,"""Companion"" - eine multimediale, webbasierte Lehr- und Lernumgebung",Sebastian Abeck; Jodok Batlogg; Dirk Feuerhelm; D. Pracht,,,arcs1999.txt
+15,1999,paper,Effizienzverbesserungen durch schlüssel-optimierte Ver- und Entschlüsselung in Workstations,Ingrid Biehl; Jörg Keller,,,arcs1999.txt
+16,2002,keynote,Communicating Cars: A Case for Ubiquitous Computing in the Automotive Domain,Ralf Guido Herrtwich,,,arcs2002.txt
+16,2002,keynote,Microprocessor Architectures for the Mobile Internet Era,Marc Fleischmann,,,arcs2002.txt
+16,2002,paper,An Architecture for the Integration of Physical and Informational Spaces,Scott M. Thayer; Peter Steenkiste,,,arcs2002.txt
+16,2002,paper,A Context System for a Mobile Service Platform,Fritz Hohl; Lars Mehrmann; Amen Hamdan,,,arcs2002.txt
+16,2002,paper,Detecting Context in Distributed Sensor Networks by Using Smart Context-Aware Packets,Florian Michahelles; Michael Samulowitz; Bernt Schiele,,,arcs2002.txt
+16,2002,paper,A Ubiquitous Control Architecture for Low Power Systems,"James ""Wez"" Weatherall; Duncan Grisby",,,arcs2002.txt
+16,2002,paper,Software Architecture-Based Adaptation for Pervasive Systems,Shang-Wen Cheng; David Garlan; Bradley R. Schmerl; João Pedro Sousa; Bridget Spitznagel; Peter Steenkiste; Ningning Hu,,,arcs2002.txt
+16,2002,paper,KECho - Event Communication for Distributed Kernel Services,Christian Poellabauer; Karsten Schwan; Greg Eisenhauer; Jiantao Kong,,,arcs2002.txt
+16,2002,paper,A Fine-Grained Addressing Concept for GeoCast,Peter Coschurba; Kurt Rothermel; Frank Dürr,,,arcs2002.txt
+16,2002,paper,Data Paths in Wearable Communication Networks,Christian Decker; Michael Beigl,,,arcs2002.txt
+16,2002,paper,Location and Network Quality Issues in Local Area Wireless Networks,Georgi Tonev; Vaidy S. Sunderam; Roger J. Loader; James S. Pascoe,,,arcs2002.txt
+16,2002,paper,Design Tradeoffs for Embedded Network Processors,Tilman Wolf; Mark A. Franklin,,,arcs2002.txt
+16,2002,paper,Reconfigurable RISC - A New Approach for Space-Efficient Superscalar Microprocessor Architecture,Sascha Wennekers; Christian Siemers,,,arcs2002.txt
+16,2002,paper,Cached Two-Level Adaptive Branch Predictors with Multiple Stages,Colin Egan; Gordon B. Steven; Lucian N. Vintan,,,arcs2002.txt
+16,2002,paper,On the Combination of Assertions and Virtual Prototyping for the Design of Safety-Critical Systems,Tim Oodes; Holger Krisp; Christian Müller-Schloer,,,arcs2002.txt
+16,2002,paper,Ubiquitous Access to Wide-Area High-Performance Computing,Frank Burchert; Stephan Gatzka; Christian Hochberger; Chang-Kun Lee; Ulrike Lucke; Djamshid Tavangarian,,,arcs2002.txt
+16,2002,paper,Filter Similarities in Content-Based Publish/Subscribe Systems,Gero Mühl; Ludger Fiege; Alejandro P. Buchmann,,,arcs2002.txt
+16,2002,paper,A Bluetooth Remote Control System,Fridtjof Feldbusch; Alexander Paar; Manuel Odendahl; Ivan Ivanov,,,arcs2002.txt
+16,2002,paper,Rendezvous Layer Protocols for Bluetooth-Enabled Smart Devices,Frank Siegemund; Michael Rohs,,,arcs2002.txt
+16,2002,paper,A Robust Header Compression Simulator & Visualizer,Xiaoyuan Gu; Hannes Hartenstein; Stefan Fischer,,,arcs2002.txt
+17,2004,keynote,Autonomic Computing Initiative,Andreas Maier,,,arcs2004.txt
+17,2004,keynote,"Multithreading for Low-Cost, Low-Power Applications",Erik Norden,,,arcs2004.txt
+17,2004,paper,The SDVM: A Self Distributing Virtual Machine for Computer Clusters,Jan Haase; Frank Eschmann; Bernd Klauer; Klaus Waldschmidt,,,arcs2004.txt
+17,2004,paper,Heterogenous Data Fusion via a Probabilistic Latent-Variable Model,Kai Yu; Volker Tresp,,,arcs2004.txt
+17,2004,paper,Self-Stabilizing Microprocessor - Analyzing and Overcoming Soft-Errors (Extended Abstract),Shlomi Dolev; Yinnon A. Haviv,,,arcs2004.txt
+17,2004,paper,Enforcement of Architectural Safety Guards to Deter Malicious Code Attacks through Buffer Overflow Vulnerabilities,Lynn Choi; Yong Shin,,,arcs2004.txt
+17,2004,paper,Latent Semantic Indexing in Peer-to-Peer Networks,Xuezheng Liu; Ming Chen; Guangwen Yang,,,arcs2004.txt
+17,2004,paper,A Taxonomy for Resource Discovery,Koen Vanthournout; Geert Deconinck; Ronnie Belmans,,,arcs2004.txt
+17,2004,paper,Oasis: An Architecture for Simplified Data Management and Disconnected Operation,Anthony LaMarca; Maya Rodrig,,,arcs2004.txt
+17,2004,paper,Towards a General Approach to Mobile Profile Based Distributed Grouping,Christian Seitz; Michael Berger,,,arcs2004.txt
+17,2004,paper,A Dynamic Scheduling and Placement Algorithm for Reconfigurable Hardware,Ali Ahmadinia; Christophe Bobda; Jürgen Teich,,,arcs2004.txt
+17,2004,paper,Definition of a Configurable Architecture for Implementation of Global Cellular Automaton,Christian Wiegand; Christian Siemers; Harald Richter,,,arcs2004.txt
+17,2004,paper,RECAST: An Evaluation Framework for Coarse-Grain Reconfigurable Architectures,Jens Braunes; Steffen Köhler; Rainer G. Spallek,,,arcs2004.txt
+17,2004,paper,Component-Based Hardware-Software Co-design,Péter Arató; Zoltán Ádám Mann; András Orbán,,,arcs2004.txt
+17,2004,paper,Cryptonite - A Programmable Crypto Processor Architecture for High-Bandwidth Applications,Rainer Buchty; Nevin Heintze; Dino Oliva,,,arcs2004.txt
+17,2004,paper,STAFF: State Transition Applied Fast Flash Translation Layer,Tae-Sun Chung; Stein Park; Myung-Jin Jung; Bumsoo Kim,,,arcs2004.txt
+17,2004,paper,"Simultaneously Exploiting Dynamic Voltage Scaling, Execution Time Variations, and Multiple Methods in Energy-Aware Hard Real-Time Scheduling",Markus Ramsauer,,,arcs2004.txt
+17,2004,paper,Application Characterization for Wireless Network Power Management,Andreas Weissel; Matthias Faerber; Frank Bellosa,,,arcs2004.txt
+17,2004,paper,Frame of Interest Approach on Quality of Prediction for Agent-Based Network Monitoring,Stefan Schulz; Michael Schulz; Andreas Tanner,,,arcs2004.txt
+17,2004,paper,Bluetooth Scatternet Formation - State of the Art and a New Approach,Markus Augel; Rudi Knorr,,,arcs2004.txt
+17,2004,paper,A Note on Certificate Path Verification in Next Generation Mobile Communications,Matthias Enzmann; Elli Giessler; Michael Haisch; Brian Hunter; Mohammad Ilyas; Markus Schneider,,,arcs2004.txt
+17,2004,paper,The Value of Handhelds in Smart Environments,Frank Siegemund; Christian Floerkemeier; Harald Vogt,,,arcs2004.txt
+17,2004,paper,Extending the MVC Design Pattern towards a Task-Oriented Development Approach for Pervasive Computing Applications,Patrick Sauter; Gabriel Vögler; Günther Specht; Thomas Flor,,,arcs2004.txt
+17,2004,paper,Adaptive Workload Balancing for Storage Management Applications in Multi Node Environments,Jens-Peter Akelbein; Ute Schröfel,,,arcs2004.txt
+18,2005,paper,Energy Management for Embedded Multithreaded Processors with Integrated EDF Scheduling,Sascha Uhrig; Theo Ungerer,,,arcs2005.txt
+18,2005,paper,Reducing System Level Power Consumption for Mobile and Embedded Platforms,Ripal Nathuji; Karsten Schwan,,,arcs2005.txt
+18,2005,paper,Implementing Control Algorithms Within a Multithreaded Java Microcontroller,Uwe Brinkschulte; Mathias Pacher,,,arcs2005.txt
+18,2005,paper,Adaptivity for Quality and Timeliness Flexible Real-Time Systems,Thomas Schwarzfischer,,,arcs2005.txt
+18,2005,paper,Apricot Agent Platform for User-Friendly Mobile Service Development,Petteri Alahuhta; Henri Löthman; Heli Helaakoski; Arto Koskela; Juha Röning,,,arcs2005.txt
+18,2005,paper,Support of Reflective Mobile Agents in a Smart Office Environment,Faruk Bagci; Holger Schick; Jan Petzold; Wolfgang Trumler; Theo Ungerer,,,arcs2005.txt
+18,2005,paper,Learning Action Sequences Through Imitation in Behavior Based Architectures,Willi Richert; Bernd Kleinjohann; Lisa Kleinjohann,,,arcs2005.txt
+18,2005,paper,Self-healing Execution of Business Processes Based on a Peer-to-Peer Service Architecture,Thomas Friese; Jörg P. Müller; Bernd Freisleben,,,arcs2005.txt
+18,2005,paper,Runtime Adaptation of Applications Through Dynamic Recomposition of Components,Arun Mukhija; Martin Glinz,,,arcs2005.txt
+18,2005,paper,An Observer/Controller Architecture for Adaptive Reconfigurable Stacks,Thorsten Schöler; Christian Müller-Schloer,,,arcs2005.txt
+18,2005,paper,The Organic Features of the AMIDAR Class of Processors,Stephan Gatzka; Christian Hochberger,,,arcs2005.txt
+18,2005,paper,Reusable Design of Inter-chip Communication Interfaces for Next Generation of Adaptive Computing Systems,Vincent Kotzsch; Jörg Schneider; Günther Döring,,,arcs2005.txt
+18,2005,paper,DESCOMP: A New Design Space Exploration Approach,Mario Schölzel; Peter Bachmann,,,arcs2005.txt
+18,2005,paper,Design Space Navigation for Neighboring Power-Performance Efficient Microprocessor Configurations,Pedro Trancoso,,,arcs2005.txt
+18,2005,paper,An Efficient Frequency Scaling Approach for Energy-Aware Embedded Real-Time Systems,Christian Poellabauer; Tao Zhang; Santosh Pande; Karsten Schwan,,,arcs2005.txt
+18,2005,paper,Towards Autonomic Networking Using Overlay Routing Techniques,Kendy Kutzner; Curt Cramer; Thomas Fuhrmann,,,arcs2005.txt
+18,2005,paper,Context-Based Storage Management for Wearable and Portable Devices,Alexandros Karypidis; Spyros Lalis,,,arcs2005.txt
+18,2005,paper,A File System for System Programming in Ubiquitous Computing,Christian Decker; Michael Beigl; Albert Krohn,,,arcs2005.txt
+19,2006,paper,Life-Inspired Systems and Their Quality-Driven Design,Lech Józwiak,,,arcs2006.txt
+19,2006,paper,The Robustness of Resource Allocations in Parallel and Distributed Computing Systems,Vladimir Shestak; Howard Jay Siegel; Anthony A. Maciejewski; Shoukat Ali,,,arcs2006.txt
+19,2006,paper,FingerMouse - A Button Size Visual Hand Tracking and Segmentation Device,Patrick de la Hamette; Gerhard Tröster,,,arcs2006.txt
+19,2006,paper,An Ad-Hoc Wireless Network Architecture for Face-to-Face Mobile Collaborative Applications,Gustavo Zurita; Miguel Nussbaum,,,arcs2006.txt
+19,2006,paper,Background Data Acquisition and Carrying: The BlueDACS Project,Thomas Wieland; Martin Fenne; Benjamin Stöcker,,,arcs2006.txt
+19,2006,paper,Prototypical Implementation of Location-Aware Services Based on Super-Distributed RFID Tags,Jürgen Bohn,,,arcs2006.txt
+19,2006,paper,Combined Resource and Context Model for QoS-Aware Mobile Middleware,Sten Lundesgaard Amundsen; Frank Eliassen,,,arcs2006.txt
+19,2006,paper,Distributed Modular Toolbox for Multi-modal Context Recognition,David Bannach; Kai Kunze; Paul Lukowicz; Oliver Amft,,,arcs2006.txt
+19,2006,paper,Dynamic Dictionary-Based Data Compression for Level-1 Caches,Georgios Keramidas; Konstantinos Aisopos; Stefanos Kaxiras,,,arcs2006.txt
+19,2006,paper,A Case for Dual-Mapping One-Way Caches,Arul Sandeep Gade; Yul Chu,,,arcs2006.txt
+19,2006,paper,Cache Write-Back Schemes for Embedded Destructive-Read DRAM,Haakon Dybdahl; Marius Grannæs; Lasse Natvig,,,arcs2006.txt
+19,2006,paper,A Processor Architecture with Effective Memory System for Sort-Last Parallel Rendering,Woo-Chan Park; Duk-Ki Yoon; Kil-Whan Lee; Il-San Kim; Kyung-Su Kim; Won-Jong Lee; Tack-Don Han; Sung-Bong Yang,,,arcs2006.txt
+19,2006,paper,Controller Synthesis for Mapping Partitioned Programs on Array Architectures,Hritam Dutta; Frank Hannig; Jürgen Teich,,,arcs2006.txt
+19,2006,paper,"M2E: A Multiple-Input, Multiple-Output Function Extension for RISC-Based Extensible Processors",Xiaoyong Chen; Douglas L. Maskell,,,arcs2006.txt
+19,2006,paper,An Operating System Infrastructure for Fault-Tolerant Reconfigurable Networks,Dirk Koch; Thilo Streichert; Steffen Dittrich; Christian Strengert; Christian Haubelt; Jürgen Teich,,,arcs2006.txt
+19,2006,paper,Architectural Tradeoffs in Wearable Systems,Nagendra Bhargava Bharatula; Urs Anliker; Paul Lukowicz; Gerhard Tröster,,,arcs2006.txt
+19,2006,paper,"Do Trace Cache, Value Prediction and Prefetching Improve SMT Throughput?",Chen-Yong Cher; Il Park; T. N. Vijaykumar,,,arcs2006.txt
+19,2006,paper,Scalable and Partitionable Asynchronous Arbiter for Micro-threaded Chip Multiprocessors,Nabil Hasasneh; Ian M. Bell; Chris R. Jesshope,,,arcs2006.txt
+19,2006,paper,GigaNetIC - A Scalable Embedded On-Chip Multiprocessor Architecture for Network Applications,Jörg-Christian Niemann; Christoph Puttmann; Mario Porrmann; Ulrich Rückert,,,arcs2006.txt
+19,2006,paper,Efficient System-on-Chip Energy Management with a Segmented Bloom Filter,Mrinmoy Ghosh; Emre Özer; Stuart Biles; Hsien-Hsin S. Lee,,,arcs2006.txt
+19,2006,paper,Estimating Energy Consumption for an MPSoC Architectural Exploration,Rabie Ben Atitallah; Smaïl Niar; Alain Greiner; Samy Meftali; Jean-Luc Dekeyser,,,arcs2006.txt
+19,2006,paper,An Energy Consumption Model for an Embedded Java Virtual Machine,Sébastien Lafond; Johan Lilius,,,arcs2006.txt
+19,2006,paper,PASCOM: Power Model for Supercomputers,Arrvindh Shriraman; Nagarajan Venkateswaran; Niranjan Soundararajan,,,arcs2006.txt
+19,2006,paper,Power-Aware Collective Tree Exploration,Miroslaw Dynia; Miroslaw Korzeniowski; Christian Schindelhauer,,,arcs2006.txt
+19,2006,paper,Biologically-Inspired Optimization of Circuit Performance and Leakage: A Comparative Study,Ralf Salomon; Frank Sill,,,arcs2006.txt
+19,2006,paper,"A Synchronous Multicast Application for Asymmetric Intra-campus Networks: Definition, Analysis and Evaluation",Pilar Manzanares-Lopez; Juan Carlos Sánchez-Aarnoutse; Josemaria Malgosa-Sanahuja; Joan García-Haro,,,arcs2006.txt
+19,2006,paper,A Real-Time MAC Protocol for Wireless Sensor Networks: Virtual TDMA for Sensors (VTS),Esteban Egea-López; Javier Vales-Alonso; Alejandro S. Martínez-Sala; Joan García-Haro; Pablo Pavón-Mariño; M. Victoria Bueno-Delgado,,,arcs2006.txt
+19,2006,paper,An Effective Video Streaming Method for Video on Demand Services in Vertical Handoff,Jae-Won Kim; Hye-Soo Kim; Jae-Woong Yun; Sung-Jea Ko,,,arcs2006.txt
+19,2006,paper,A High-Throughput System Architecture for Deep Packet Filtering in Network Intrusion Prevention,Dae Y. Kim; Sunil Kim; Lynn Choi; Hyogon Kim,,,arcs2006.txt
+19,2006,paper,A Hierarchical Key Management Approach for Secure Multicast,Jian Wang; Miodrag J. Mihaljevic; Lein Harn; Hideki Imai,,,arcs2006.txt
+19,2006,paper,A Cache Design for a Security Architecture for Microprocessors (SAM),Jörg Platte; Edwin Naroska; Kai Grundmann,,,arcs2006.txt
+19,2006,paper,Constraint-Based Deployment of Distributed Components in a Dynamic Network,Didier Hoareau; Yves Mahéo,,,arcs2006.txt
+19,2006,paper,Comparative Analysis of Ad-Hoc Networks Oriented to Collaborative Activities,Sebastián Echeverría; Raúl A. Santelices; Miguel Nussbaum,,,arcs2006.txt
+19,2006,paper,Fault Tolerant Time Synchronization for Wireless Sensor Networks,Soyoung Hwang; Yunju Baek,,,arcs2006.txt
+20,2007,paper,A Reconfigurable Processor for Forward Error Correction,Afshin Niktash; Hooman Parizi; Nader Bagherzadeh,,,arcs2007.txt
+20,2007,paper,FPGA-Accelerated Deletion-Tolerant Coding for Reliable Distributed Storage,Peter Sobe; Volker Hampel,,,arcs2007.txt
+20,2007,paper,LIRAC: Using Live Range Information to Optimize Memory Access,Peng Li; Dongsheng Wang; Haixia Wang; Meijuan Lu; Weimin Zheng,,,arcs2007.txt
+20,2007,paper,Optimized Register Renaming Scheme for Stack-Based x86 Operations,Xuehai Qian; He Huang; Zhenzhong Duan; Junchao Zhang; Nan Yuan; Yongbin Zhou; Hao Zhang; Huimin Cui; Dongrui Fan,,,arcs2007.txt
+20,2007,paper,A Customized Cross-Bar for Data-Shuffling in Domain-Specific SIMD Processors,Praveen Raghavan; Satyakiran Munaga; Estela Rey Ramos; Andy Lambrechts; Murali Jayapala; Francky Catthoor; Diederik Verkest,,,arcs2007.txt
+20,2007,paper,Customized Placement for High Performance Embedded Processor Caches,Subramanian Ramaswamy; Sudhakar Yalamanchili,,,arcs2007.txt
+20,2007,paper,A Multiprocessor Cache for Massively Parallel SoC Architectures,Jörg-Christian Niemann; Christian Liß; Mario Porrmann; Ulrich Rückert,,,arcs2007.txt
+20,2007,paper,Improving Resource Discovery in the Arigatoni Overlay Network,Raphaël Chand; Luigi Liquori; Michel Cosnard,,,arcs2007.txt
+20,2007,paper,An Effective Multi-hop Broadcast in Vehicular Ad-Hoc Network,Tae-Hwan Kim; Won-Kee Hong; Hiecheol Kim,,,arcs2007.txt
+20,2007,paper,Functional Knowledge Exchange Within an Intelligent Distributed System,Oliver Buchtala; Bernhard Sick,,,arcs2007.txt
+20,2007,paper,Architecture for Collaborative Business Items,Till Riedel; Christian Decker; Phillip Scholl; Albert Krohn; Michael Beigl,,,arcs2007.txt
+20,2007,paper,Autonomic Management Architecture for Flexible Grid Services Deployment Based on Policies,Edgar Magaña; Laurent Lefèvre; Joan Serrat,,,arcs2007.txt
+20,2007,paper,Variations and Evaluations of an Adaptive Accrual Failure Detector to Enable Self-healing Properties in Distributed Systems,Benjamin Satzger; Andreas Pietzowski; Wolfgang Trumler; Theo Ungerer,,,arcs2007.txt
+20,2007,paper,Self-organizing Software Components in Distributed Systems,Ichiro Satoh,,,arcs2007.txt
+20,2007,paper,Toward Self-adaptive Embedded Systems: Multi-objective Hardware Evolution,Paul Kaufmann; Marco Platzner,,,arcs2007.txt
+20,2007,paper,Measurement and Control of Self-organised Behaviour in Robot Swarms,Moez Mnif; Urban Richter; Jürgen Branke; Hartmut Schmeck; Christian Müller-Schloer,,,arcs2007.txt
+20,2007,paper,Autonomous Learning of Load and Traffic Patterns to Improve Cluster Utilization,Andrew Sohn; Hukeun Kwak; Kyusik Chung,,,arcs2007.txt
+20,2007,paper,Parametric Architecture for Function Calculation Improvement,María Teresa Signes Pont; Juan Manuel García Chamizo; Higinio Mora Mora; Gregorio de Miguel Casado,,,arcs2007.txt
+20,2007,paper,Design Space Exploration of Media Processors: A Generic VLIW Architecture and a Parameterized Scheduler,Guillermo Payá-Vayá; Javier Martín-Langerwerf; Piriya Taptimthong; Peter Pirsch,,,arcs2007.txt
+20,2007,paper,Modeling of Interconnection Networks in Massively Parallel Processor Architectures,Alexey Kupriyanov; Frank Hannig; Dmitrij Kissler; Jürgen Teich; Julien Lallet; Olivier Sentieys; Sébastien Pillement,,,arcs2007.txt
+20,2007,invited,Expanding Software Product Families: From Integration to Composition,Jan Bosch,,,arcs2007.txt
+21,2008,keynote,Grand Challenges of Computer Engineering,Theo Ungerer,,,arcs2008.txt
+21,2008,keynote,The Impact of Operating Systems on Modern CPU Designs (and Vice Versa),Chris Schläger,,,arcs2008.txt
+21,2008,paper,System Level Simulation of Autonomic SoCs with TAPES,Andreas Lankes; Thomas Wild; Johannes Zeppenfeld,,,arcs2008.txt
+21,2008,paper,Topology-Aware Replica Placement in Fault-Tolerant Embedded Networks,Thilo Streichert; Michael Glaß; Rolf Wanka; Christian Haubelt; Jürgen Teich,,,arcs2008.txt
+21,2008,paper,Design of Gate Array Circuits Using Evolutionary Algorithms,Peter Bungert; Sanaz Mostaghim; Hartmut Schmeck; Jürgen Branke,,,arcs2008.txt
+21,2008,paper,Direct Backtracking: An Advanced Adaptation Algorithm for Pervasive Applications,Stephan Schuhmann; Klaus Herrmann; Kurt Rothermel,,,arcs2008.txt
+21,2008,paper,Intelligent Vehicle Handling: Steering and Body Postures While Cornering,Andreas Riener; Alois Ferscha; Michael Matscheko,,,arcs2008.txt
+21,2008,paper,A Hardware Packet Re-Sequencer Unit for Network Processors,Michael Meitinger; Rainer Ohlendorf; Thomas Wild; Andreas Herkersdorf,,,arcs2008.txt
+21,2008,paper,Self-aware Memory: Managing Distributed Memory in an Autonomous Multi-master Environment,Rainer Buchty; Oliver Mattes; Wolfgang Karl,,,arcs2008.txt
+21,2008,paper,Dynamic Reconfiguration of FlexRay Schedules for Response Time Reduction in Asynchronous Fault-Tolerant Networks,Robert Brendle; Thilo Streichert; Dirk Koch; Christian Haubelt; Jürgen Teich,,,arcs2008.txt
+21,2008,paper,Synthesis of Multi-dimensional High-Speed FIFOs for Out-of-Order Communication,Joachim Keinert; Christian Haubelt; Jürgen Teich,,,arcs2008.txt
+21,2008,paper,A Novel Routing Architecture for Field-Programmable Gate-Arrays,Alexander Danilin; Martijn T. Bennebroek; Sergei Sawitzki,,,arcs2008.txt
+21,2008,paper,A Predictable Simultaneous Multithreading Scheme for Hard Real-Time,Jonathan Barre; Christine Rochange; Pascal Sainrat,,,arcs2008.txt
+21,2008,paper,Soft Real-Time Scheduling on SMT Processors with Explicit Resource Allocation,Carlos Boneti; Francisco J. Cazorla; Roberto Gioiosa; Mateo Valero,,,arcs2008.txt
+21,2008,paper,A Hardware/Software Codesign of a Co-processor for Real-Time Hyperelliptic Curve Cryptography on a Spartan3 FPGA,Alexander Klimm; Oliver Sander; Jürgen Becker; Sylvain Subileau,,,arcs2008.txt
+21,2008,paper,A Reference Architecture for Self-organizing Service-Oriented Computing,Lei Liu; Stefan Thanheiser; Hartmut Schmeck,,,arcs2008.txt
+21,2008,paper,Towards Self-organising Smart Camera Systems,Martin Hoffmann; Jörg Hähner; Christian Müller-Schloer,,,arcs2008.txt
+21,2008,paper,Using Organic Computing to Control Bunching Effects,Oliver Ribock; Urban Richter; Hartmut Schmeck,,,arcs2008.txt
+21,2008,paper,A Generic Network Interface Architecture for a Networked Processor Array (NePA),Seung Eun Lee; Jun Ho Bahn; Yoon Seok Yang; Nader Bagherzadeh,,,arcs2008.txt
+21,2008,paper,Constructing Optimal XOR-Functions to Minimize Cache Conflict Misses,Hans Vandierendonck; Koen De Bosschere,,,arcs2008.txt
+21,2008,paper,Potentials of Branch Predictors: From Entropy Viewpoints,Takashi Yokota; Kanemitsu Ootsu; Takanobu Baba,,,arcs2008.txt
+22,2009,keynote,Life on the Treadmill,Krisztián Flautner,,,arcs2009.txt
+22,2009,keynote,Key Microarchitectural Innovations for Future Microprocessors,Antonio González,,,arcs2009.txt
+22,2009,keynote,The Challenges of Multicore: Information and Mis-Information,Yale N. Patt,,,arcs2009.txt
+22,2009,paper,Extracting Coarse-Grained Pipelined Parallelism Out of Sequential Applications for Parallel Processor Arrays,Dimitris Syrivelis; Spyros Lalis,,,arcs2009.txt
+22,2009,paper,Parallelization Approaches for Hardware Accelerators - Loop Unrolling Versus Loop Partitioning,Frank Hannig; Hritam Dutta; Jürgen Teich,,,arcs2009.txt
+22,2009,paper,Evaluating Sampling Based Hotspot Detection,Qiang Wu; Oskar Mencer,,,arcs2009.txt
+22,2009,paper,A Reconfigurable Bloom Filter Architecture for BLASTN,Yupeng Chen; Bertil Schmidt; Douglas L. Maskell,,,arcs2009.txt
+22,2009,paper,SoCWire: A Robust and Fault Tolerant Network-on-Chip Approach for a Dynamic Reconfigurable System-on-Chip in FPGAs,Björn Osterloh; Harald Michalik; Björn Fiethe,,,arcs2009.txt
+22,2009,paper,"A Light-Weight Approach to Dynamical Runtime Linking Supporting Heterogenous, Parallel, and Reconfigurable Architectures",Rainer Buchty; David Kramer; Mario Kicherer; Wolfgang Karl,,,arcs2009.txt
+22,2009,paper,Ultra-Fast Downloading of Partial Bitstreams through Ethernet,Pierre Bomel; Jérémie Crenne; Linfeng Ye; Jean-Philippe Diguet; Guy Gogniat,,,arcs2009.txt
+22,2009,paper,SCOPE - Sensor Mote Configuration and Operation Enhancement,Harun Özturgut; Christian Scholz; Thomas Wieland; Christoph Niedermeier,,,arcs2009.txt
+22,2009,paper,Generated Horizontal and Vertical Data Parallel GCA Machines for the N-Body Force Calculation,Johannes Jendrsczok; Rolf Hoffmann; Thomas Lenck,,,arcs2009.txt
+22,2009,paper,Hybrid Resource Discovery Mechanism in Ad Hoc Grid Using Structured Overlay,Tariq Abdullah; Luc Onana Alima; Vassiliy Sokolov; David Calomme; Koen Bertels,,,arcs2009.txt
+22,2009,paper,Marketplace-Oriented Behavior in Semantic Multi-Criteria Decision Making Autonomous Systems,Ghadi Mahmoudi; Christian Müller-Schloer; Jörg Hähner,,,arcs2009.txt
+22,2009,paper,Self-organized Parallel Cooperation for Solving Optimization Problems,Sanaz Mostaghim; Hartmut Schmeck,,,arcs2009.txt
+22,2009,paper,Improving Memory Subsystem Performance Using ViVA: Virtual Vector Architecture,Joseph Gebis; Leonid Oliker; John Shalf; Samuel Williams; Katherine A. Yelick,,,arcs2009.txt
+22,2009,paper,An Enhanced DMA Controller in SIMD Processors for Video Applications,Guillermo Payá-Vayá; Javier Martín-Langerwerf; Sören Moch; Peter Pirsch,,,arcs2009.txt
+22,2009,paper,Cache Controller Design on Ultra Low Leakage Embedded Processors,Lei Zhao; Hui Xu; Naomi Seki; Yoshiki Saito; Yohei Hasegawa; Kimiyoshi Usami; Hideharu Amano,,,arcs2009.txt
+22,2009,paper,Autonomous DVFS on Supply Islands for Energy-Constrained NoC Communication,Liang Guang; Ethiopia Nigussie; Lauri Koskinen; Hannu Tenhunen,,,arcs2009.txt
+22,2009,paper,Energy Management System as an Embedded Service: Saving Energy Consumption of ICT,Francisco Maciá Pérez; Diego Marcos-Jorquera; Virgilio Gilart-Iglesias,,,arcs2009.txt
+22,2009,paper,A Garbage Collection Technique for Embedded Multithreaded Multicore Processors,Sascha Uhrig; Theo Ungerer,,,arcs2009.txt
+22,2009,paper,Empirical Performance Models for Java Workloads,Pradeep Rao; Kazuaki J. Murakami,,,arcs2009.txt
+22,2009,paper,Performance Matching of Hardware Acceleration Engines for Heterogeneous MPSoC Using Modular Performance Analysis,Hritam Dutta; Frank Hannig; Jürgen Teich,,,arcs2009.txt
+22,2009,paper,Evaluating CMPs and Their Memory Architecture,Chris R. Jesshope; Mike Lankamp; Li Zhang,,,arcs2009.txt
+23,2010,keynote,HyVM - Hybrid Virtual Machines - Efficient Use of Future Heterogeneous Chip Multiprocessors,Karsten Schwan; Ada Gavrilovska; Sudhakar Yalamanchili,,,arcs2010.txt
+23,2010,paper,How to Enhance a Superscalar Processor to Provide Hard Real-Time Capable In-Order SMT,Jörg Mische; Irakli Guliashvili; Sascha Uhrig; Theo Ungerer,,,arcs2010.txt
+23,2010,paper,Complexity-Effective Rename Table Design for Rapid Speculation Recovery,Görkem Asilioglu; Emine Merve Kaya; Oguz Ergin,,,arcs2010.txt
+23,2010,paper,An Embedded GC Module with Support for Multiple Mutators and Weak References,Thomas B. Preußer; Peter Reichel; Rainer G. Spallek,,,arcs2010.txt
+23,2010,paper,A Hierarchical Distributed Control for Power and Performances Optimization of Embedded Systems,Patrick Bellasi; William Fornaciari; David Siorpaes,,,arcs2010.txt
+23,2010,paper,Autonomic Workload Management for Multi-core Processor Systems,Johannes Zeppenfeld; Andreas Herkersdorf,,,arcs2010.txt
+23,2010,paper,Firefly Flashing Synchronization as Inspiration for Self-synchronization of Walking Robot Gait Patterns Using a Decentralized Robot Control Architecture,Bojan Jakimovski; Benjamin Meyer; Erik Maehle,,,arcs2010.txt
+23,2010,paper,The JoSchKa System: Organic Job Distribution in Heterogeneous and Unreliable Environments,Matthias Bonn; Hartmut Schmeck,,,arcs2010.txt
+23,2010,paper,On Deadlocks and Fairness in Self-organizing Resource-Flow Systems,Jan-Philipp Steghöfer; Pratik Mandrekar; Florian Nafz; Hella Seebach; Wolfgang Reif,,,arcs2010.txt
+23,2010,paper,Ad-Hoc Information Spread between Mobile Devices: A Case Study in Analytical Modeling of Controlled Self-organization in IT Systems,Kamil Kloch; Jan W. Kantelhardt; Paul Lukowicz; Patrick Wüchner; Hermann de Meer,,,arcs2010.txt
+23,2010,paper,MLP-Aware Instruction Queue Resizing: The Key to Power-Efficient Performance,Pavlos Petoumenos; Georgia Psychou; Stefanos Kaxiras; Juan Manuel Cebrian Gonzalez; Juan L. Aragón,,,arcs2010.txt
+23,2010,paper,Exploiting Inactive Rename Slots for Detecting Soft Errors,Mehmet Kayaalp; Oguz Ergin; Osman S. Ünsal; Mateo Valero,,,arcs2010.txt
+23,2010,paper,Efficient Transaction Nesting in Hardware Transactional Memory,Yi Liu; Yangming Su; Cui Zhang; Mingyu Wu; Xin Zhang; He Li; Depei Qian,,,arcs2010.txt
+23,2010,paper,Decentralized Energy-Management to Control Smart-Home Architectures,Birger Becker; Florian Allerding; Ulrich Reiner; Matthias Kahl; Urban Richter; Daniel Pathmaperuma; Hartmut Schmeck; Thomas Leibfried,,,arcs2010.txt
+23,2010,paper,EnergySaving Cluster Roll: Power Saving System for Clusters,Manuel F. Dolz; Juan Carlos Fernández; Rafael Mayo; Enrique S. Quintana-Ortí,,,arcs2010.txt
+23,2010,paper,Effect of the Degree of Neighborhood on Resource Discovery in Ad Hoc Grids,Tariq Abdullah; Koen Bertels; Luc Onana Alima; Zubair Nawaz,,,arcs2010.txt
+23,2010,paper,Compiler-Directed Performance Model Construction for Parallel Programs,Martin Schindewolf; David Kramer; Marcelo Cintra,,,arcs2010.txt
+23,2010,paper,A Method for Accurate High-Level Performance Evaluation of MPSoC Architectures Using Fine-Grained Generated Traces,Roman Plyaskin; Andreas Herkersdorf,,,arcs2010.txt
+23,2010,paper,JetBench: An Open Source Real-time Multiprocessor Benchmark,Muhammad Yasir Qadri; Dorian Matichard; Klaus D. McDonald-Maier,,,arcs2010.txt
+23,2010,paper,A Tightly Coupled Accelerator Infrastructure for Exact Arithmetics,Fabian Nowak; Rainer Buchty,,,arcs2010.txt
+23,2010,paper,Optimizing Stencil Application on Multi-thread GPU Architecture Using Stream Programming Model,Xudong Fang; Yuhua Tang; Guibin Wang; Tao Tang; Ying Zhang,,,arcs2010.txt
+24,2011,paper,A Code-Based Analytical Approach for Using Separate Device Coprocessors in Computing Systems,Volker Hampel; Grigori Goronzy; Erik Maehle,,,arcs2011.txt
+24,2011,paper,Scalability Evaluation of a Polymorphic Register File: A CG Case Study,Catalin Bogdan Ciobanu; Xavier Martorell; Georgi Kuzmanov; Alex Ramírez; Georgi Gaydadjiev,,,arcs2011.txt
+24,2011,paper,Experiences with String Matching on the Fermi Architecture,Antonino Tumeo; Simone Secchi; Oreste Villa,,,arcs2011.txt
+24,2011,paper,Using Amdahl's Law for Performance Analysis of Many-Core SoC Architectures Based on Functionally Asymmetric Processors,Hao Shen; Frédéric Pétrot,,,arcs2011.txt
+24,2011,paper,Application-Aware Power Saving for Online Transaction Processing Using Dynamic Voltage and Frequency Scaling in a Multicore Environment,Yuto Hayamizu; Kazuo Goda; Miyuki Nakano; Masaru Kitsuregawa,,,arcs2011.txt
+24,2011,paper,Frameworks for Multi-core Architectures: A Comprehensive Evaluation Using 2D/3D Image Registration,Richard Membarth; Frank Hannig; Jürgen Teich; Mario Körner; Wieland Eckert,,,arcs2011.txt
+24,2011,paper,Emulating Transactional Memory on FPGA Multiprocessors,Matteo Pusceddu; Simone Ceccolini; Antonino Tumeo; Gianluca Palermo; Donatella Sciuto,,,arcs2011.txt
+24,2011,paper,Architecture of an Adaptive Test System Built on FPGAs,Jörg Sachße; Heinz-Dietrich Wuttke; Steffen Ostendorff; Jorge H. Meza Escobar,,,arcs2011.txt
+24,2011,paper,An Extensible Framework for Context-Aware Smart Environments,Angham A. Abdulahad Sabagh; Adil Al-Yasiri,,,arcs2011.txt
+24,2011,paper,Analysis of Execution Efficiency in the Microthreaded Processor UTLEON3,Jaroslav Sykora; Leos Kafka; Martin Danek; Lukas Kohout,,,arcs2011.txt
+24,2011,paper,A Dynamic Instruction Scratchpad Memory for Embedded Processors Managed by Hardware,Stefan Metzlaff; Irakli Guliashvili; Sascha Uhrig; Theo Ungerer,,,arcs2011.txt
+24,2011,paper,Exploring the Prefetcher/Memory Controller Design Space: An Opportunistic Prefetch Scheduling Strategy,Marius Grannæs; Magnus Jahre; Lasse Natvig,,,arcs2011.txt
+24,2011,paper,Compiler-Assisted Selection of a Software Transactional Memory System,Martin Schindewolf; Alexander Esselson; Wolfgang Karl,,,arcs2011.txt
+24,2011,paper,An Instruction to Accelerate Software Caches,Arnaldo Azevedo; Ben H. H. Juurlink,,,arcs2011.txt
+24,2011,paper,"Memory-, Bandwidth-, and Power-Aware Multi-core for a Graph Database Workload",Pedro Trancoso; Norbert Martínez-Bazan; Josep Lluís Larriba-Pey,,,arcs2011.txt
+24,2011,paper,A Light-Weight Approach for Online State Classification of Self-organizing Parallel Systems,David Kramer; Rainer Buchty; Wolfgang Karl,,,arcs2011.txt
+24,2011,paper,Towards Organic Active Vision Systems for Visual Surveillance,Michael Wittke; Carsten Grenz; Jörg Hähner,,,arcs2011.txt
+24,2011,paper,Emergent Behaviour in Collaborative Indoor Localisation: An Example of Self-organisation in Ubiquitous Sensing Systems,Kamil Kloch; Gerald Pirkl; Paul Lukowicz; Carl Fischer,,,arcs2011.txt
+24,2011,paper,An Improvement of Router Throughput for On-Chip Networks Using On-the-fly Virtual Channel Allocation,Son Truong Nguyen; Shigeru Oyanagi,,,arcs2011.txt
+24,2011,paper,Energy-Optimized On-Chip Networks Using Reconfigurable Shortcut Paths,Nasibeh Teimouri; Mehdi Modarressi; Arash Tavakkol; Hamid Sarbazi-Azad,,,arcs2011.txt
+24,2011,paper,A Learning-Based Approach to the Automated Design of MPSoC Networks,Oscar Almer; Nigel P. Topham; Björn Franke,,,arcs2011.txt
+24,2011,paper,Gateway Strategies for Embedding of Automotive CAN-Frames into Ethernet-Packets and Vice Versa,Andreas Kern; Dominik Reinhard; Thilo Streichert; Jürgen Teich,,,arcs2011.txt
+25,2012,session,Keynotes,,,,arcs2012.txt
+25,2012,keynote,Computing Systems Research Challenges Ahead: The HiPEAC Vision 2011/2012,Koen De Bosschere,Keynotes,,arcs2012.txt
+25,2012,keynote,Learning from experimental silicon like the SCC,Sebastian Steibl,Keynotes,,arcs2012.txt
+25,2012,keynote,Restoring Computing's former Glory,David I. August,Keynotes,,arcs2012.txt
+25,2012,session,Robustness and Fault Tolerance,Christian Müller-Schloer,,,arcs2012.txt
+25,2012,paper,Classification-Based Improvement of Application Robustness and Quality of Service in Probabilistic Computer Systems,Andreas Heinig; Vincent John Mooney; Florian Schmoll; Peter Marwedel; Krishna V. Palem; Michael Engel,Robustness and Fault Tolerance,,arcs2012.txt
+25,2012,paper,A Case Study on Error Resilient Architectures for Wireless Communication,Christian Brehm; Matthias May; Christina Gimmler; Norbert Wehn,Robustness and Fault Tolerance,,arcs2012.txt
+25,2012,paper,Using Dynamic Task Level Redundancy for OpenMP Fault Tolerance,Oussama Tahan; Mohamed Shawky,Robustness and Fault Tolerance,,arcs2012.txt
+25,2012,session,Power Aware Processing,William Fornaciari,,,arcs2012.txt
+25,2012,paper,A Very Fast and Quasi-accurate Power-State-Based System-Level Power Modeling Methodology,Yang Xu; Rafael Rosales; Bo Wang; Martin Streubühr; Ralph Hasholzner; Christian Haubelt; Jürgen Teich,Power Aware Processing,,arcs2012.txt
+25,2012,paper,Static Task Mapping for Tiled Chip Multiprocessors with Multiple Voltage Islands,Nikita Nikitin; Jordi Cortadella,Power Aware Processing,,arcs2012.txt
+25,2012,paper,An Architecture for Power Management in Automotive Systems,Andreas Barthels; Joachim Fröschl; Hans-Ulrich Michel; Uwe Baumgarten,Power Aware Processing,,arcs2012.txt
+25,2012,session,Parallel Processing,Jürgen Teich,,,arcs2012.txt
+25,2012,paper,Invasive MPI on Intel's Single-Chip Cloud Computer,Isaías A. Comprés Ureña; Michael Riepen; Michael Konow; Michael Gerndt,Parallel Processing,,arcs2012.txt
+25,2012,paper,A Low-Overhead Heuristic for Mixed Workload Resource Partitioning in Cluster-Based Architectures,Davide Zoni; Patrick Bellasi; William Fornaciari,Parallel Processing,,arcs2012.txt
+25,2012,paper,Deterministic Execution Model on COTS Hardware,Frédéric Boniol; Hugues Cassé; Eric Noulard; Claire Pagetti,Parallel Processing,,arcs2012.txt
+25,2012,session,Processor Cores,Klaus Waldschmidt,,,arcs2012.txt
+25,2012,paper,Design Principles for Synthesizable Processor Cores,Pascal Schleuniger; Sally A. McKee; Sven Karlsson,Processor Cores,,arcs2012.txt
+25,2012,paper,HPC Performance Domains on Multi-core Processors with Virtualization,Panayiotis Petrides; George Nicolaides; Pedro Trancoso,Processor Cores,,arcs2012.txt
+25,2012,paper,A Generic and Non-intrusive Profiling Methodology for SystemC Multi-core Platform Simulation Models,Jens Brandenburg; Benno Stabernack,Processor Cores,,arcs2012.txt
+25,2012,session,Optimization,Olaf Spinczyk,,,arcs2012.txt
+25,2012,paper,Dynamic Task-Scheduling and Resource Management for GPU Accelerators in Medical Imaging,Richard Membarth; Jan-Hugo Lupp; Frank Hannig; Jürgen Teich; Mario Körner; Wieland Eckert,Optimization,,arcs2012.txt
+25,2012,paper,An Approach for Performance Estimation of Hybrid Systems with FPGAs and GPUs as Coprocessors,Volker Hampel; Thilo Pionteck; Erik Maehle,Optimization,,arcs2012.txt
+25,2012,paper,Work Stealing Strategies for Parallel Stream Processing in Soft Real-Time Systems,Sebastian Mattheis; Tobias Schüle; Andreas Raabe; Thomas Henties; Urs Gleim,Optimization,,arcs2012.txt
+25,2012,paper,Design Space Exploration of Hybrid Ultra Low Power Branch Predictors,Matthew Bielby; Miles Gould; Nigel P. Topham,Optimization,,arcs2012.txt
+25,2012,session,Communication and Memory,Benno Stabernack,,,arcs2012.txt
+25,2012,paper,New Memory Organizations for 3D DRAM and PCMs,Ademola Fawibe; Jared Sherman; Krishna M. Kavi; Mike Ignatowski; David Mayhew,Communication and Memory,,arcs2012.txt
+25,2012,paper,Vertical Link On/Off Control Methods for Wireless 3-D NoCs,Hao Zhang; Hiroki Matsutani; Yasuhiro Take; Tadahiro Kuroda; Hideharu Amano,Communication and Memory,,arcs2012.txt
+25,2012,paper,SADmote: A Robust and Cost-Effective Device for Environmental Monitoring,Atis Elsts; Rihards Balass; Janis Judvaitis; Reinholds Zviedris; Girts Strazdins; Artis Mednis; Leo Selavo,Communication and Memory,,arcs2012.txt
+25,2012,paper,Streamlined Network-on-Chip for Multicore Embedded Architectures,Gadi Oxman; Shlomo Weiss; Yitzhak (Tsahi) Birk,Communication and Memory,,arcs2012.txt
+25,2012,session,Tutorials,,,,arcs2012.txt
+25,2012,talk,Tutorial: Organic Computing: Status and Outlook,Christian Müller-Schloer; Sanaz Mostaghim; Hartmut Schmeck,Tutorials,,arcs2012.txt
+25,2012,talk,Tutorial: Partial Reconfiguration of FPGAs in Practice - Tools and Applications,Dirk Koch; Jim Tørresen; Christian Beckhoff; Daniel Ziener; Christopher Dennl; Volker Breuer; Jürgen Teich; Michael Feilen; Walter Stechele,Tutorials,,arcs2012.txt
+26,2013,paper,An Unstructured Termination Detection Algorithm Using Gossip in Cloud Computing Environments,JongBeom Lim; Kwang-Sik Chung; Joon-Min Gil; Taeweon Suh; Heon-Chang Yu,,,arcs2013.txt
+26,2013,paper,Power Monitoring for Mixed-Criticality on a Many-Core Platform,Boris Motruk; Jonas Diemer; Rainer Buchty; Mladen Berekovic,,,arcs2013.txt
+26,2013,paper,On Confident Task-Accurate Performance Estimation,Yang Xu; Bo Wang; Rafael Rosales; Ralph Hasholzner; Jürgen Teich,,,arcs2013.txt
+26,2013,paper,Iwazaru: The Byzantine Sequencer,Maciej Zbierski,,,arcs2013.txt
+26,2013,paper,Exploiting Thermal Coupling Information in MPSoC Dynamic Thermal Management,Simone Corbetta; William Fornaciari,,,arcs2013.txt
+26,2013,paper,A Multi-core Memory Organization for 3-D DRAM as Main Memory,Jared Sherman; Krishna M. Kavi; Brandon Potter; Mike Ignatowski,,,arcs2013.txt
+26,2013,paper,Synthetic Aperture Radar Data Processing on an FPGA Multi-core System,Pascal Schleuniger; Anders Kusk; Jørgen Dall; Sven Karlsson,,,arcs2013.txt
+26,2013,paper,Virtual Register Renaming,Mageda Sharafeddine; Haitham Akkary; Doug Carmean,,,arcs2013.txt
+26,2013,paper,Load-Adaptive Monitor-Driven Hardware for Preventing Embedded Real-Time Systems from Overloads Caused by Excessive Interrupt Rates,Josef Strnadel,,,arcs2013.txt
+26,2013,paper,Producer-Consumer: The Programming Model for Future Many-Core Processors,Arnau Prat-Pérez; David Dominguez-Sal; Josep Lluís Larriba-Pey; Pedro Trancoso,,,arcs2013.txt
+26,2013,paper,A Highly Dependable Self-adaptive Mixed-Signal Multi-core System-on-Chip,Benjamin Betting; Julius von Rosen; Lars Hedrich; Uwe Brinkschulte,,,arcs2013.txt
+26,2013,paper,Inter-warp Instruction Temporal Locality in Deep-Multithreaded GPUs,Ahmad Lashgar; Amirali Baniasadi; Ahmad Khonsari,,,arcs2013.txt
+26,2013,paper,GALS-CMP: Chip-Multiprocessor for GALS Embedded Systems,Muhammad Nadeem; HeeJong Park; Zhenmin Li; Morteza Biglari-Abhari; Zoran Salcic,,,arcs2013.txt
+26,2013,paper,HW/SW Tradeoffs for Dynamic Message Scheduling in Controller Area Network (CAN),Tobias Ziermann; Zoran Salcic; Jürgen Teich,,,arcs2013.txt
+26,2013,paper,A Data-Driven Approach for Executing the CG Method on Reconfigurable High-Performance Systems,Fabian Nowak; Ingo Besenfelder; Wolfgang Karl; Mareike Schmidtobreick; Vincent Heuveline,,,arcs2013.txt
+26,2013,paper,Custom Reconfigurable Architecture Based on Virtex 5 Lookup Tables,Rico Backasch; Christian Hochberger,,,arcs2013.txt
+26,2013,paper,Profiling Energy Consumption of I/O Functions in Embedded Applications,Shiao-Li Tsao; Cheng-Kun Yu; Yi-Hsin Chang,,,arcs2013.txt
+26,2013,paper,An Application-Aware Cache Replacement Policy for Last-Level Caches,Tripti S. Warrier; B. Anupama; Madhu Mutyam,,,arcs2013.txt
+26,2013,paper,Deploying Hardware Locks to Improve Performance and Energy Efficiency of Hardware Transactional Memory,Epifanio Gaona-Ramírez; José L. Abellán; Manuel E. Acacio; Juan Fernández,,,arcs2013.txt
+26,2013,paper,Self-adaptation for Mobile Robot Algorithms Using Organic Computing Principles,Jan Hartmann; Walter Stechele; Erik Maehle,,,arcs2013.txt
+26,2013,paper,Self-virtualized CAN Controller for Multi-core Processors in Real-Time Applications,Christian Herber; Andre Oliver Richter; Holm Rauchfuss; Andreas Herkersdorf,,,arcs2013.txt
+26,2013,paper,Shrinking L1 Instruction Caches to Improve Energy-Delay in SMT Embedded Processors,Alexandra Ferrerón-Labari; Marta Ortín-Obón; Darío Suárez Gracia; Jesús Alastruey-Benedé; Víctor Viñals Yúfera,,,arcs2013.txt
+26,2013,paper,Arithmetic Unit for Computations in GF(p) with the Left-Shifting Multiplicative Inverse Algorithm,Josef Hlavác; Róbert Lórencz,,,arcs2013.txt
+26,2013,paper,HW-OSQM: Reducing the Impact of Event Signaling by Hardware-Based Operating System Queue Manipulation,Stefan Wallentowitz; Thomas Wild; Andreas Herkersdorf,,,arcs2013.txt
+26,2013,paper,Comparison of GPU and FPGA Implementation of SVM Algorithm for Fast Image Segmentation,Marcin Pietron; Maciej Wielgosz; Dominik Zurek; Ernest Jamro; Kazimierz Wiatr,,,arcs2013.txt
+26,2013,paper,Automatic Floorplanning and Interface Synthesis of Island Style Reconfigurable Systems with GoAhead,Christian Beckhoff; Dirk Koch; Jim Tørresen,,,arcs2013.txt
+26,2013,paper,Separable 2D Convolution with Polymorphic Register Files,Catalin Bogdan Ciobanu; Georgi Gaydadjiev,,,arcs2013.txt
+26,2013,paper,Architecture of a Parallel MOSFET Parameter Extraction System,Tomás Zahradnický; Róbert Lórencz,,,arcs2013.txt
+26,2013,paper,Predictable Two-Level Bus Arbitration for Heterogeneous Task Sets,Roman Bourgade; Christine Rochange; Pascal Sainrat,,,arcs2013.txt
+27,2014,paper,Resource-Aware Harris Corner Detection Based on Adaptive Pruning,Johny Paul; Walter Stechele; Manfred Kröhnert; Tamim Asfour; Benjamin Oechslein; Christoph Erhardt; Jens Schedel; Daniel Lohmann; Wolfgang Schröder-Preikschat,,,arcs2014.txt
+27,2014,paper,Victim Selection Policies for Intel TBB: Overheads and Energy Footprint,Alexandru C. Iordan; Magnus Jahre; Lasse Natvig,,,arcs2014.txt
+27,2014,paper,Non-preemptive Scheduling of Real-Time Software Transactional Memory,Antonio Barros; Luís Miguel Pinho,,,arcs2014.txt
+27,2014,paper,Trust-Enhanced Self-configuration for Organic Computing Systems,Nizar Msadek; Rolf Kiefhaber; Bernhard Fechner; Theo Ungerer,,,arcs2014.txt
+27,2014,paper,Estimation of Reward and Decision Making for Trust-Adaptive Agents in Normative Environments,Jan Kantert; Yvonne Bernard; Lukas Klejnowski; Christian Müller-Schloer,,,arcs2014.txt
+27,2014,paper,An Adaptive Personal Learning Environment Architecture,Alexander Kiy; Ulrike Lucke; Dietmar Zoerner,,,arcs2014.txt
+27,2014,paper,Middleware for Dynamically Adaptive Systems,Sihem Loukil; Slim Kallel; Mohamed Jmaiel,,,arcs2014.txt
+27,2014,paper,Mahler: Sketch-Based Model-Driven Virtual Prototyping,Rafael Rosales; Michael Glaß; Jürgen Teich,,,arcs2014.txt
+27,2014,paper,Formal Architecture Specification for Time Analysis,Hajer Herbegue; Mamoun Filali; Hugues Cassé,,,arcs2014.txt
+27,2014,paper,Hardware APIs: A Software-Centric Approach for Automated Derivation of MPSoC Hardware Structures Based on Static Code Analysis,Matthias Meier; Mark Breddemann; Olaf Spinczyk,,,arcs2014.txt
+27,2014,paper,uBuild: Automated Testing and Performance Evaluation of Embedded Linux Systems,Fabio Erculiani; Luca Abeni; Luigi Palopoli,,,arcs2014.txt
+27,2014,paper,A Two-Tier Design Space Exploration Algorithm to Construct a GPU Performance Predictor,Sayyed Ali Mirsoleimani; Ali Karami; Farshad Khunjush,,,arcs2014.txt
+27,2014,paper,A Sensor Network Architecture for Urban Traffic State Estimation with Mixed Eulerian/Lagrangian Sensing Based on Distributed Computing,Edward S. Canepa; Enas Odat; Ahmad H. Dehwah; Mustafa Mousa; Jiming Jiang; Christian G. Claudel,,,arcs2014.txt
+27,2014,paper,"From Smart Clothing to Smart Table Cloth: Design and Implementation of a Large Scale, Textile Pressure Matrix Sensor",Bo Zhou; Jingyuan Cheng; Mathias Sundholm; Paul Lukowicz,,,arcs2014.txt
+27,2014,paper,Performance Isolation Exposure in Virtualized Platforms with PCI Passthrough I/O Sharing,Andre Oliver Richter; Christian Herber; Holm Rauchfuss; Thomas Wild; Andreas Herkersdorf,,,arcs2014.txt
+27,2014,paper,3D DRAM and PCMs in Processor Memory Hierarchy,Krishna M. Kavi; Stefano Pianelli; Giandomenico Pisano; Giuseppe Regina; Mike Ignatowski,,,arcs2014.txt
+27,2014,paper,A Service-Oriented Architecture for Virtualizing Robots in Robot-as-a-Service Clouds,Anis Koubaa,,,arcs2014.txt
+27,2014,paper,Towards Code Safety with High Performance,Ghazaleh Nazarian; Luigi Carro; Georgi Gaydadjiev,,,arcs2014.txt
+27,2014,paper,Detecting Compromised Programs for Embedded System Applications,Xiaojun Zhai; Kofi Appiah; Shoaib Ehsan; Wah M. Cheung; Gareth Howells; Huosheng Hu; Dongbing Gu; Klaus D. McDonald-Maier,,,arcs2014.txt
+27,2014,paper,Independent Kernel/Process Checkpointing on Non-Volatile Main Memory for Quick Kernel Rejuvenation,Shuichi Oikawa,,,arcs2014.txt
+28,2015,session,Hardware,,,,arcs2015.txt
+28,2015,paper,Parallel-Operation-Oriented Optically Reconfigurable Gate Array,Takumi Fujimori; Minoru Watanabe,Hardware,,arcs2015.txt
+28,2015,paper,SgInt: Safeguarding Interrupts for Hardware-Based I/O Virtualization for Mixed-Criticality Embedded Real-Time Systems Using Non Transparent Bridges,Daniel Münch; Michael Paulitsch; Oliver Hanka; Andreas Herkersdorf,Hardware,,arcs2015.txt
+28,2015,session,Design,,,,arcs2015.txt
+28,2015,paper,Exploiting Outer Loops Vectorization in High Level Synthesis,Marco Lattuada; Fabrizio Ferrandi,Design,,arcs2015.txt
+28,2015,paper,Processing-in-Memory: Exploring the Design Space,Marko Scrbak; Mahzabeen Islam; Krishna M. Kavi; Mike Ignatowski; Nuwan Jayasena,Design,,arcs2015.txt
+28,2015,paper,Cache- and Communication-aware Application Mapping for Shared-cache Multicore Processors,Thomas Canhao Xu; Ville Leppänen,Design,,arcs2015.txt
+28,2015,session,Applications,,,,arcs2015.txt
+28,2015,paper,Parallelizing Convolutional Neural Networks on Intel $$^{\textregistered }$$ Many Integrated Core Architecture,Junjie Liu; Haixia Wang; Dongsheng Wang; Yuan Gao; Zuofeng Li,Applications,,arcs2015.txt
+28,2015,paper,Mobile Ecosystem Driven Dynamic Pipeline Adaptation for Low Power,Garo Bournoutian; Alex Orailoglu,Applications,,arcs2015.txt
+28,2015,paper,FTRFS: A Fault-Tolerant Radiation-Robust Filesystem for Space Use,Christian M. Fuchs; Martin Langer; Carsten Trinitis,Applications,,arcs2015.txt
+28,2015,paper,CPS-Xen: A Virtual Execution Environment for Cyber-Physical Applications,Boguslaw Jablkowski; Olaf Spinczyk,Applications,,arcs2015.txt
+28,2015,session,Trust and Privacy,,,,arcs2015.txt
+28,2015,paper,Trustworthy Self-optimization in Organic Computing Environments,Nizar Msadek; Rolf Kiefhaber; Theo Ungerer,Trust and Privacy,,arcs2015.txt
+28,2015,paper,Improving Reliability and Endurance Using End-to-End Trust in Distributed Low-Power Sensor Networks,Jan Kantert; Sergej Wildemann; Georg von Zengen; Sarah Edenhofer; Sven Tomforde; Lars C. Wolf; Jörg Hähner; Christian Müller-Schloer,Trust and Privacy,,arcs2015.txt
+28,2015,paper,Anonymous-CPABE: Privacy Preserved Content Disclosure for Data Sharing in Cloud,Sabitha S; M. S. Rajasree,Trust and Privacy,,arcs2015.txt
+28,2015,session,Real-Time Issues,,,,arcs2015.txt
+28,2015,paper,A Synthesizable Temperature Sensor on FPGA Using DSP-Slices for Reduced Calibration Overhead and Improved Stability,Christopher Bartels; Chao Zhang; Guillermo Payá-Vayá; Holger Blume,Real-Time Issues,,arcs2015.txt
+28,2015,paper,Virtualized Communication Controllers in Safety-Related Automotive Embedded Systems,Dominik Reinhardt; Maximilian Güntner; Simon Obermeir,Real-Time Issues,,arcs2015.txt
+28,2015,paper,Network Interface with Task Spawning Support for NoC-Based DSM Architectures,Aurang Zaib; Jan Heißwolf; Andreas Weichslgartner; Thomas Wild; Jürgen Teich; Jürgen Becker; Andreas Herkersdorf,Real-Time Issues,,arcs2015.txt
+28,2015,session,Best Papers Session,,,,arcs2015.txt
+28,2015,paper,"Utility-Based Scheduling of (m, k) -Firm Real-Time Task Sets",Florian Kluge; Markus Neuerburg; Theo Ungerer,Best Papers Session,,arcs2015.txt
+28,2015,paper,MESI-Based Cache Coherence for Hard Real-Time Multicore Systems,Sascha Uhrig; Lillian Tadros; Arthur Pyka,Best Papers Session,,arcs2015.txt
+28,2015,paper,Allocation of Parallel Real-Time Tasks in Distributed Multi-core Architectures Supported by an FTT-SE Network,Ricardo Garibay-Martínez; Geoffrey Nelissen; Luis Lino Ferreira; Luís Miguel Pinho,Best Papers Session,,arcs2015.txt
+28,2015,paper,Speeding up Static Probabilistic Timing Analysis,Suzana Milutinovic; Jaume Abella; Damien Hardy; Eduardo Quiñones; Isabelle Puaut; Francisco J. Cazorla,Best Papers Session,,arcs2015.txt
+29,2016,session,Keynotes,,,,arcs2016.txt
+29,2016,keynote,Knights Landing Intel Xeon Phi CPU: Path to Parallelism with General Purpose Programming,Avinash Sodani,Keynotes,,arcs2016.txt
+29,2016,keynote,Massive Parallelism - C++ and OpenMP Parallel Programming Models of Today and Tomorrow,Michael Wong,Keynotes,,arcs2016.txt
+29,2016,keynote,Heterogeneous Systems Era,John Glossner,Keynotes,,arcs2016.txt
+29,2016,session,Configurable and In-Memory Accelerators,,,,arcs2016.txt
+29,2016,paper,Towards Multicore Performance with Configurable Computing Units,Anita Tino; Kaamran Raahemifar,Configurable and In-Memory Accelerators,,arcs2016.txt
+29,2016,paper,Design and Evaluation of a Processing-in-Memory Architecture for the Smart Memory Cube,Erfan Azarkhish; Davide Rossi; Igor Loi; Luca Benini,Configurable and In-Memory Accelerators,,arcs2016.txt
+29,2016,session,Network-on-Chip and Secure Computing Architectures,,,,arcs2016.txt
+29,2016,paper,CASCADE: Congestion Aware Switchable Cycle Adaptive Deflection Router,Gnaneswara Rao Jonna; Vamana Murthi Thuniki; Madhu Mutyam,Network-on-Chip and Secure Computing Architectures,,arcs2016.txt
+29,2016,paper,An Alternating Transmission Scheme for Deflection Routing Based Network-on-Chips,Armin Runge; Reiner Kolla,Network-on-Chip and Secure Computing Architectures,,arcs2016.txt
+29,2016,paper,Exzess: Hardware-Based RAM Encryption Against Physical Memory Disclosure,Alexander Würstlein; Michael Gernoth; Johannes Götzfried; Tilo Müller,Network-on-Chip and Secure Computing Architectures,,arcs2016.txt
+29,2016,paper,Hardware-Assisted Context Management for Accelerator Virtualization: A Case Study with RSA,Ying Gao; Timothy Sherwood,Network-on-Chip and Secure Computing Architectures,,arcs2016.txt
+29,2016,session,Cache Architectures and Protocols,,,,arcs2016.txt
+29,2016,paper,Adaptive Cache Structures,Carsten Tradowsky; Enrique Cordero; Christoph Orsinger; Malte Vesper; Jürgen Becker,Cache Architectures and Protocols,,arcs2016.txt
+29,2016,paper,Optimization of a Linked Cache Coherence Protocol for Scalable Manycore Coherence,Ricardo Fernández-Pascual; Alberto Ros; Manuel E. Acacio,Cache Architectures and Protocols,,arcs2016.txt
+29,2016,session,Mapping of Applications on Heterogeneous Architectures and Real-Time Tasks on Multiprocessors,,,,arcs2016.txt
+29,2016,paper,Generic Algorithmic Scheme for 2D Stencil Applications on Hybrid Machines,Stéphane Vialle; Sylvain Contassot-Vivier; Patrick P. Mercier,Mapping of Applications on Heterogeneous Architectures and Real-Time Tasks on Multiprocessors,,arcs2016.txt
+29,2016,paper,GPU-Accelerated BWA-MEM Genomic Mapping Algorithm Using Adaptive Load Balancing,Ernst Joachim Houtgast; Vlad Mihai Sima; Koen Bertels; Zaid Al-Ars,Mapping of Applications on Heterogeneous Architectures and Real-Time Tasks on Multiprocessors,,arcs2016.txt
+29,2016,paper,Task Variants with Different Scratchpad Memory Consumption in Multi-Task Environments,Martin Böhnert; Christoph Scholl,Mapping of Applications on Heterogeneous Architectures and Real-Time Tasks on Multiprocessors,,arcs2016.txt
+29,2016,paper,Feedback-Based Admission Control for Hard Real-Time Task Allocation Under Dynamic Workload on Many-Core Systems,Piotr Dziurzanski; Amit Kumar Singh; Leandro Soares Indrusiak,Mapping of Applications on Heterogeneous Architectures and Real-Time Tasks on Multiprocessors,,arcs2016.txt
+29,2016,session,"Timing, Tracing, and Performance Modeling",,,,arcs2016.txt
+29,2016,paper,Data Age Diminution in the Logical Execution Time Model,Christian Bradatsch; Florian Kluge; Theo Ungerer,"Timing, Tracing, and Performance Modeling",,arcs2016.txt
+29,2016,paper,Accurate Sample Time Reconstruction for Sensor Data Synchronization,Sebastian Stieber; Rainer Dorsch; Christian Haubelt,"Timing, Tracing, and Performance Modeling",,arcs2016.txt
+29,2016,paper,DiaSys: On-Chip Trace Analysis for Multi-processor System-on-Chip,Philipp Wagner; Thomas Wild; Andreas Herkersdorf,"Timing, Tracing, and Performance Modeling",,arcs2016.txt
+29,2016,paper,Analysis of Intel's Haswell Microarchitecture Using the ECM Model and Microbenchmarks,Johannes Hofmann; Dietmar Fey; Jan Eitzinger; Georg Hager; Gerhard Wellein,"Timing, Tracing, and Performance Modeling",,arcs2016.txt
+29,2016,paper,Measurement-Based Probabilistic Timing Analysis for Graphics Processor Units,Kostiantyn Berezovskyi; Fabrice Guet; Luca Santinelli; Konstantinos Bletsas; Eduardo Tovar,"Timing, Tracing, and Performance Modeling",,arcs2016.txt
+29,2016,session,Approximate and Energy-Efficient Computing,,,,arcs2016.txt
+29,2016,paper,Reducing Energy Consumption of Data Transfers Using Runtime Data Type Conversion,Michael Bromberger; Vincent Heuveline; Wolfgang Karl,Approximate and Energy-Efficient Computing,,arcs2016.txt
+29,2016,paper,Balancing High-Performance Parallelization and Accuracy in Canny Edge Detector,Valery Kritchallo; Billy Braithwaite; Erik Vermij; Koen Bertels; Zaid Al-Ars,Approximate and Energy-Efficient Computing,,arcs2016.txt
+29,2016,paper,Analysis and Exploitation of CTU-Level Parallelism in the HEVC Mode Decision Process Using Actor-Based Modeling,Rafael Rosales; Christian Herglotz; Michael Glaß; André Kaup; Jürgen Teich,Approximate and Energy-Efficient Computing,,arcs2016.txt
+29,2016,paper,Low-Cost Hardware Infrastructure for Runtime Thread Level Energy Accounting,Marius Marcu; Oana Boncalo; Madalin Ghenea; Alexandru Amaricai; Jan Weinstock; Rainer Leupers; Zheng Wang; Giorgis Georgakoudis; Dimitrios S. Nikolopoulos; Cosmin Cernazanu-Glavan; Lucian Bara; Marian Ionascu,Approximate and Energy-Efficient Computing,,arcs2016.txt
+29,2016,session,Allocation: From Memories to FPGA Hardware Modules,,,,arcs2016.txt
+29,2016,paper,Reducing NoC and Memory Contention for Manycores,Vishwanathan Chandru; Frank Mueller,Allocation: From Memories to FPGA Hardware Modules,,arcs2016.txt
+29,2016,paper,An Efficient Data Structure for Dynamic Two-Dimensional Reconfiguration,Sándor P. Fekete; Jan-Marc Reinhardt; Christian Scheffer,Allocation: From Memories to FPGA Hardware Modules,,arcs2016.txt
+29,2016,session,Organic Computing Systems,,,,arcs2016.txt
+29,2016,paper,Runtime Clustering of Similarly Behaving Agents in Open Organic Computing Systems,Jan Kantert; Richard Scharrer; Sven Tomforde; Sarah Edenhofer; Christian Müller-Schloer,Organic Computing Systems,,arcs2016.txt
+29,2016,paper,Comparison of Dependency Measures for the Detection of Mutual Influences in Organic Computing Systems,Stefan Rudolph; Rainer Hihn; Sven Tomforde; Jörg Hähner,Organic Computing Systems,,arcs2016.txt
+29,2016,paper,Augmenting the Algorithmic Structure of XCS by Means of Interpolation,Anthony Stein; Dominik Rauh; Sven Tomforde; Jörg Hähner,Organic Computing Systems,,arcs2016.txt
+29,2016,session,"Reliability Aspects in NoCs, Caches, and GPUs",,,,arcs2016.txt
+29,2016,paper,Estimation of End-to-End Packet Error Rates for NoC Multicasts,Michael Vonbun; Thomas Wild; Andreas Herkersdorf,"Reliability Aspects in NoCs, Caches, and GPUs",,arcs2016.txt
+29,2016,paper,Protecting Code Regions on Asymmetrically Reliable Caches,Sanem Arslan; Haluk Rahmi Topcuoglu; Mahmut Taylan Kandemir; Oguz Tosun,"Reliability Aspects in NoCs, Caches, and GPUs",,arcs2016.txt
+29,2016,paper,A New Simulation-Based Fault Injection Approach for the Evaluation of Transient Errors in GPGPUs,Sarah Azimi; Boyang Du; Luca Sterpone,"Reliability Aspects in NoCs, Caches, and GPUs",,arcs2016.txt
+30,2017,session,Keynotes,,,,arcs2017.txt
+30,2017,keynote,Exploring New Worlds: The Rosetta/Philae Mission and its Challenges to Computer Architecture,Stephan Ulamec,Keynotes,,arcs2017.txt
+30,2017,keynote,ARM HPC: Supercomputing on a Lower Power Budget,Chris Goodyer,Keynotes,,arcs2017.txt
+30,2017,keynote,Parallel Heterogeneous Node Programming: A Work in Progress,Barbara M. Chapman,Keynotes,,arcs2017.txt
+30,2017,session,Resilience,,,,arcs2017.txt
+30,2017,paper,Effectiveness of Software-Based Hardening for Radiation-Induced Soft Errors in Real-Time Operating Systems,Thiago Santini; Christoph Borchert; Christian Dietrich; Horst Schirmeier; Martin Hoffmann; Olaf Spinczyk; Daniel Lohmann; Flávio Rech Wagner; Paolo Rech,Resilience,,arcs2017.txt
+30,2017,paper,Fault-Tolerant Execution on COTS Multi-core Processors with Hardware Transactional Memory Support,Florian Haas; Sebastian Weis; Theo Ungerer; Gilles Pokam; Youfeng Wu,Resilience,,arcs2017.txt
+30,2017,session,Accelerators,,,,arcs2017.txt
+30,2017,paper,OpenCL-Based 6D-Vision on Heterogeneous System on Chips,Michael Bromberger; Steffen Ehrle; Michael Scharrer; Lukas Erlinghagen; Jens Schick,Accelerators,,arcs2017.txt
+30,2017,paper,Hardware-Accelerated Radix-Tree Based String Sorting for Big Data Applications,Christopher Blochwitz; Julian Wolff; Jan Moritz Joseph; Stefan Werner; Dennis Heinrich; Sven Groppe; Thilo Pionteck,Accelerators,,arcs2017.txt
+30,2017,paper,Boosting Java Performance Using GPGPUs,James Clarkson; Christos Kotselidis; Gavin Brown; Mikel Luján,Accelerators,,arcs2017.txt
+30,2017,session,Performance,,,,arcs2017.txt
+30,2017,paper,A Low Noise Unikernel for Extrem-Scale Systems,Stefan Lankes; Simon Pickartz; Jens Breitbart,Performance,,arcs2017.txt
+30,2017,paper,A New Approach to Detecting Execution Phases Using Performance Monitoring Counters,Saman Khoshbakht; Nikitas Dimopoulos,Performance,,arcs2017.txt
+30,2017,session,Memory systems,,,,arcs2017.txt
+30,2017,paper,Adaptive and Scalable Predictive Page Policies for High Core-Count Server CPUs,Tameesh Suri; Aneesh Aggarwal,Memory systems,,arcs2017.txt
+30,2017,paper,A Method for Fast Evaluation of Sharing Set Management Strategies in Cache Coherence Protocols,Julie Dumas; Eric Guthmuller; César Fuguet Tortolero; Frédéric Pétrot,Memory systems,,arcs2017.txt
+30,2017,paper,HBM-Resident Prefetching for Heterogeneous Memory System,Mahzabeen Islam; Krishna M. Kavi; Mitesh R. Meswani; Soumik Banerjee; Nuwan Jayasena,Memory systems,,arcs2017.txt
+30,2017,session,Parallelism and many-core,,,,arcs2017.txt
+30,2017,paper,Reduced Complexity Many-Core: Timing Predictability Due to Message-Passing,Jörg Mische; Martin Frieb; Alexander Stegmeier; Theo Ungerer,Parallelism and many-core,,arcs2017.txt
+30,2017,paper,Parallel Forwarding for Efficient Bandwidth Utilization in Networks-on-Chip,Elham Momenzadeh; Mehdi Modarressi; Abbas Mazloumi; Masoud Daneshtalab,Parallelism and many-core,,arcs2017.txt
+30,2017,paper,PLSS: A Scheduler for Multi-core Embedded Systems,Solomon Abera; M. Balakrishnan; Anshul Kumar,Parallelism and many-core,,arcs2017.txt
+30,2017,paper,Exploring ILP and TLP on a Polymorphic VLIW Processor,Anthony Brandon; Joost Hoozemans; Jeroen van Straten; Stephan Wong,Parallelism and many-core,,arcs2017.txt
+30,2017,session,Scheduling,,,,arcs2017.txt
+30,2017,paper,Scheduling of Datacompression on Distributed Systems with Time- and Event-Triggered Messages,Damian Ludwig; Roman Obermaisser,Scheduling,,arcs2017.txt
+30,2017,paper,Semi-partitioned Mixed-Criticality Scheduling,Muhammad Ali Awan; Konstantinos Bletsas; Pedro F. Souto; Eduardo Tovar,Scheduling,,arcs2017.txt
+30,2017,session,Power/energy,,,,arcs2017.txt
+30,2017,paper,DVFS Space Exploration in Power Constrained Processing-in-Memory Systems,Marko Scrbak; Joseph L. Greathouse; Nuwan Jayasena; Krishna M. Kavi,Power/energy,,arcs2017.txt
+30,2017,paper,Reducing Data Center Resource Over-Provisioning Through Dynamic Load Management for Virtualized Network Functions,Andreas Oeldemann; Thomas Wild; Andreas Herkersdorf,Power/energy,,arcs2017.txt
+30,2017,paper,Dynamic Power Management in a Heterogeneous Processor Architecture,Frehiwot Melak Arega; Markus Hähnel; Waltenegus Dargie,Power/energy,,arcs2017.txt
+31,2018,session,Embedded Systems,,,,arcs2018.txt
+31,2018,paper,"Trade-Off Between Performance, Fault Tolerance and Energy Consumption in Duplication-Based Taskgraph Scheduling",Patrick Eitschberger; Simon Holmbacka; Jörg Keller,Embedded Systems,,arcs2018.txt
+31,2018,paper,Lipsi: Probably the Smallest Processor in the World,Martin Schoeberl,Embedded Systems,,arcs2018.txt
+31,2018,paper,"Superlinear Scalability in Parallel Computing and Multi-robot Systems: Shared Resources, Collaboration, and Network Topology",Heiko Hamann,Embedded Systems,,arcs2018.txt
+31,2018,session,Multicore Systems,,,,arcs2018.txt
+31,2018,paper,Closed Loop Controller for Multicore Real-Time Systems,Johannes Freitag; Sascha Uhrig,Multicore Systems,,arcs2018.txt
+31,2018,paper,Optimization of the GNU OpenMP Synchronization Barrier in MPSoC,Maxime France-Pillois; Jérôme Martin; Frédéric Rousseau,Multicore Systems,,arcs2018.txt
+31,2018,session,Analysis and Optimization,,,,arcs2018.txt
+31,2018,paper,Ampehre: An Open Source Measurement Framework for Heterogeneous Compute Nodes,Achim Lösch; Alex Wiens; Marco Platzner,Analysis and Optimization,,arcs2018.txt
+31,2018,paper,A Hybrid Approach for Runtime Analysis Using a Cycle and Instruction Accurate Model,Sebastian Rachuj; Christian Herglotz; Marc Reichenbach; André Kaup; Dietmar Fey,Analysis and Optimization,,arcs2018.txt
+31,2018,session,On-Chip and Off-Chip Networks,,,,arcs2018.txt
+31,2018,paper,A CAM-Free Exascalable HPC Router for Low-Energy Communications,Caroline Concatto; Jose Antonio Pascual; Javier Navaridas; Joshua Lant; Andrew Attwood; Mikel Luján; John Goodacre,On-Chip and Off-Chip Networks,,arcs2018.txt
+31,2018,paper,Lightweight Hardware Synchronization for Avoiding Buffer Overflows in Network-on-Chips,Martin Frieb; Alexander Stegmeier; Jörg Mische; Theo Ungerer,On-Chip and Off-Chip Networks,,arcs2018.txt
+31,2018,paper,Network Optimization for Safety-Critical Systems Using Software-Defined Networks,Cora Lisa Perner,On-Chip and Off-Chip Networks,,arcs2018.txt
+31,2018,paper,CaCAO: Complex and Compositional Atomic Operations for NoC-Based Manycore Platforms,Sven Rheindt; Andreas Schenk; Akshay Srivatsa; Thomas Wild; Andreas Herkersdorf,On-Chip and Off-Chip Networks,,arcs2018.txt
+31,2018,session,Memory Models and Systems,,,,arcs2018.txt
+31,2018,paper,Redundant Execution on Heterogeneous Multi-cores Utilizing Transactional Memory,Rico Amslinger; Sebastian Weis; Christian Piatka; Florian Haas; Theo Ungerer,Memory Models and Systems,,arcs2018.txt
+31,2018,paper,Improving the Performance of STT-MRAM LLC Through Enhanced Cache Replacement Policy,Pierre-Yves Péneau; David Novo; Florent Bruguier; Lionel Torres; Gilles Sassatelli; Abdoulaye Gamatié,Memory Models and Systems,,arcs2018.txt
+31,2018,paper,On Automated Feedback-Driven Data Placement in Multi-tiered Memory,T. Chad Effler; Adam P. Howard; Tong Zhou; Michael R. Jantz; Kshitij A. Doshi; Prasad A. Kulkarni,Memory Models and Systems,,arcs2018.txt
+31,2018,paper,Operational Characterization of Weak Memory Consistency Models,Maximilian Senftleben; Klaus Schneider,Memory Models and Systems,,arcs2018.txt
+31,2018,session,Energy Efficient Systems,,,,arcs2018.txt
+31,2018,paper,A Tightly Coupled Heterogeneous Core with Highly Efficient Low-Power Mode,Yasumasa Chidai; Kojiro Izuoka; Ryota Shioya; Masahiro Goshima; Hideki Ando,Energy Efficient Systems,,arcs2018.txt
+31,2018,paper,Performance-Energy Trade-off in CMPs with Per-Core DVFS,Solomon Abera; M. Balakrishnan; Anshul Kumar,Energy Efficient Systems,,arcs2018.txt
+31,2018,paper,Towards Fine-Grained DVFS in Embedded Multi-core CPUs,Giuseppe Massari; Federico Terraneo; Michele Zanella; Davide Zoni,Energy Efficient Systems,,arcs2018.txt
+31,2018,session,Partial Reconfiguration,,,,arcs2018.txt
+31,2018,paper,Evaluating Auto-adaptation Methods for Fine-Grained Adaptable Processors,Joost Hoozemans; Jeroen van Straten; Zaid Al-Ars; Stephan Wong,Partial Reconfiguration,,arcs2018.txt
+31,2018,paper,HLS Enabled Partially Reconfigurable Module Implementation,Nicolae Bogdan Grigore; Charalampos Kritikakis; Dirk Koch,Partial Reconfiguration,,arcs2018.txt
+31,2018,paper,Hardware Acceleration in Genode OS Using Dynamic Partial Reconfiguration,Alexander Dörflinger; Mark Albers; Björn Fiethe; Harald Michalik,Partial Reconfiguration,,arcs2018.txt
+31,2018,session,Large Scale Computing,,,,arcs2018.txt
+31,2018,paper,Do Iterative Solvers Benefit from Approximate Computing? An Evaluation Study Considering Orthogonal Approximation Methods,Michael Bromberger; Markus Hoffmann; Robin Rehrmann,Large Scale Computing,,arcs2018.txt
+31,2018,paper,A Flexible FPGA-Based Inference Architecture for Pruned Deep Neural Networks,Thorbjörn Posewsky; Daniel Ziener,Large Scale Computing,,arcs2018.txt
+32,2019,session,Dependable Systems,,,,arcs2019.txt
+32,2019,paper,Hardware/Software Co-designed Security Extensions for Embedded Devices,Maja Malenko; Marcel Baunach,Dependable Systems,,arcs2019.txt
+32,2019,paper,S ^3 DES - Scalable Software Support for Dependable Embedded Systems,Lukas Osinski; Jürgen Mottok,Dependable Systems,,arcs2019.txt
+32,2019,session,Real-Time Systems,,,,arcs2019.txt
+32,2019,paper,A Hybrid NoC Enabling Fail-Operational and Hard Real-Time Communication in MPSoC,Max Koenen; Nguyen Anh Vu Doan; Thomas Wild; Andreas Herkersdorf,Real-Time Systems,,arcs2019.txt
+32,2019,paper,Resource-Aware Parameter Tuning for Real-Time Applications,Dirk Gabriel; Walter Stechele; Stefan Wildermann,Real-Time Systems,,arcs2019.txt
+32,2019,paper,Asynchronous Critical Sections in Real-Time Multiprocessor Systems,Michael Schmid; Jürgen Mottok,Real-Time Systems,,arcs2019.txt
+32,2019,session,Special Applications,,,,arcs2019.txt
+32,2019,paper,"DSL-Based Acceleration of Automotive Environment Perception and Mapping Algorithms for Embedded CPUs, GPUs, and FPGAs",Jörg Fickenscher; Frank Hannig; Jürgen Teich,Special Applications,,arcs2019.txt
+32,2019,paper,Applying the Concept of Artificial DNA and Hormone System to a Low-Performance Automotive Environment,Uwe Brinkschulte; Felix Fastnacht,Special Applications,,arcs2019.txt
+32,2019,paper,A Parallel Adaptive Swarm Search Framework for Solving Black-Box Optimization Problems,Romeo Shuka; Jürgen Brehm,Special Applications,,arcs2019.txt
+32,2019,session,Architecture,,,,arcs2019.txt
+32,2019,paper,Leros: The Return of the Accumulator Machine,Martin Schoeberl; Morten Borup Petersen,Architecture,,arcs2019.txt
+32,2019,paper,A Generic Functional Simulation of Heterogeneous Systems,Sebastian Rachuj; Marc Reichenbach; Dietmar Fey,Architecture,,arcs2019.txt
+32,2019,paper,Evaluating Dynamic Task Scheduling in a Task-Based Runtime System for Heterogeneous Architectures,Thomas Becker; Wolfgang Karl; Tobias Schüle,Architecture,,arcs2019.txt
+32,2019,paper,Dynamic Scheduling of Pipelined Functional Units in Coarse-Grained Reconfigurable Array Elements,Philipp S. Käsgen; Markus Weinhardt; Christian Hochberger,Architecture,,arcs2019.txt
+32,2019,session,Memory Hierarchy,,,,arcs2019.txt
+32,2019,paper,CyPhOS - A Component-Based Cache-Aware Multi-core Operating System,Hendrik Borghorst; Olaf Spinczyk,Memory Hierarchy,,arcs2019.txt
+32,2019,paper,Investigation of L2-Cache Interferences in a NXP QorIQ T4240 Multi-core Processor,Jonathan Fish; Alfred Bognar,Memory Hierarchy,,arcs2019.txt
+32,2019,paper,MEMPower: Data-Aware GPU Memory Power Model,Jan Lucas; Ben H. H. Juurlink,Memory Hierarchy,,arcs2019.txt
+32,2019,session,FPGA,,,,arcs2019.txt
+32,2019,paper,Effective FPGA Architecture for General CRC,Lukás Kekely; Jakub Cabal; Jan Korenek,FPGA,,arcs2019.txt
+32,2019,paper,Receive-Side Notification for Enhanced RDMA in FPGA Based Networks,Joshua Lant; Andrew Attwood; Javier Navaridas; Mikel Luján; John Goodacre,FPGA,,arcs2019.txt
+32,2019,paper,An Efficient FPGA Accelerator Design for Optimized CNNs Using OpenCL,Manoj Rohit Vemparala; Alexander Frickenstein; Walter Stechele,FPGA,,arcs2019.txt
+32,2019,session,Energy Awareness,,,,arcs2019.txt
+32,2019,paper,The Return of Power Gating: Smart Leakage Energy Reductions in Modern Out-of-Order Processor Architectures,Elbruz Ozen; Alex Orailoglu,Energy Awareness,,arcs2019.txt
+32,2019,paper,A Heterogeneous and Reconfigurable Embedded Architecture for Energy-Efficient Execution of Convolutional Neural Networks,Konstantin Lübeck; Oliver Bringmann,Energy Awareness,,arcs2019.txt
+32,2019,paper,An Energy Efficient Embedded Processor for Hard Real-Time Java Applications,Manish Tewary; Avinash Malik; Zoran Salcic; Morteza Biglari-Abhari,Energy Awareness,,arcs2019.txt
+32,2019,session,NoC/SoC,,,,arcs2019.txt
+32,2019,paper,A Minimal Network Interface for a Simple Network-on-Chip,Martin Schoeberl; Luca Pezzarossa; Jens Sparsø,NoC/SoC,,arcs2019.txt
+32,2019,paper,Network Coding in Networks-on-Chip with Lossy Links,Michael Vonbun; Nguyen Anh Vu Doan; Thomas Wild; Andreas Herkersdorf,NoC/SoC,,arcs2019.txt
+32,2019,paper,Application Specific Reconfigurable SoC Interconnection Network Architecture,Gul N. Khan; Masoud Oveis Gharan,NoC/SoC,,arcs2019.txt
+33,2020,paper,Approximate Data Dependence Profiling Based on Abstract Interval and Congruent Domains,Mostafa M. Abbas; Rasha Salah Omar; Ahmed El-Mahdy; Erven Rohou,,,arcs2020.txt
+33,2020,paper,Evaluating Dynamic Task Scheduling with Priorities and Adaptive Aging in a Task-Based Runtime System,Thomas Becker; Tobias Schüle,,,arcs2020.txt
+33,2020,paper,An Architecture for Solving the Eigenvalue Problem on Embedded FPGAs,Alwyn Burger; Patrick Urban; Jayson Boubin; Gregor Schiele,,,arcs2020.txt
+33,2020,paper,ECC Memory for Fault Tolerant RISC-V Processors,Alexander Dörflinger; Yejun Guan; Sören Michalik; Sönke Michalik; Jamin Naghmouchi; Harald Michalik,,,arcs2020.txt
+33,2020,paper,3D Optimisation of Software Application Mappings on Heterogeneous MPSoCs,Gereon Führ; Ahmed Hallawa; Rainer Leupers; Gerd Ascheid; Juan Fernando Eusse,,,arcs2020.txt
+33,2020,paper,Towards a Priority-Based Task Distribution Strategy for an Artificial Hormone System,Eric Hutter; Uwe Brinkschulte,,,arcs2020.txt
+33,2020,paper,He..ro DB: A Concept for Parallel Data Processing on Heterogeneous Hardware,Michael Müller; Thomas Leich; Thilo Pionteck; Gunter Saake; Jens Teubner; Olaf Spinczyk,,,arcs2020.txt
+33,2020,paper,Investigating Transactional Memory for High Performance Embedded Systems,Christian Piatka; Rico Amslinger; Florian Haas; Sebastian Weis; Sebastian Altmeyer; Theo Ungerer,,,arcs2020.txt
+33,2020,paper,X-CEL: A Method to Estimate Near-Memory Acceleration Potential in Tile-Based MPSoCs,Sven Rheindt; Andreas Fried; Oliver Lenke; Lars Nolte; Temur Sabirov; Tim Twardzik; Thomas Wild; Andreas Herkersdorf,,,arcs2020.txt
+33,2020,paper,Engineering an Optimized Instruction Set Architecture for AMIDAR Processors,Alexander Schwarz; Christian Hochberger,,,arcs2020.txt
+33,2020,paper,Scaling Logic Locking Schemes to Multi-module Hardware Designs,Dominik Sisejkovic; Farhad Merchant; Lennart M. Reimann; Rainer Leupers; Sascha Kegreiß,,,arcs2020.txt
+33,2020,paper,Exploration of Power Domain Partitioning with Concurrent Task Mapping and Scheduling for Application-Specific Multi-core SoCs,Bo Wang; Aneek Imtiaz; Joachim Falk; Michael Glaß; Jürgen Teich,,,arcs2020.txt
+34,2021,session,Opening,Christian Hochberger; Thilo Pionteck; Lars Bauer,,,arcs2021.txt
+34,2021,session,Keynotes,,,,arcs2021.txt
+34,2021,keynote,"The Cambrian Explosion in Architecture – Are We ""There"" Yet?",Peter M. Kogge,Keynotes,,arcs2021.txt
+34,2021,keynote,Brain Inspired Computing,Johannes Schemmel,Keynotes,,arcs2021.txt
+34,2021,session,Memory Optimizations,,,,arcs2021.txt
+34,2021,paper,Locality: The 3rd Wall and the Need for Innovation in Parallel Architectures,Peter M. Kogge; Brian A. Page,Memory Optimizations,,arcs2021.txt
+34,2021,paper,Static Extraction of Memory Access Profiles for Multi-core Interference Analysis of Real-Time Tasks,Thomas Carle; Hugues Cassé,Memory Optimizations,,arcs2021.txt
+34,2021,paper,Transparent Resilience for Approximate DRAM,João Fabrício Filho; Isaías B. Felzmann; Lucas Francisco Wanner,Memory Optimizations,,arcs2021.txt
+34,2021,session,Heterogeneous Computing,,,,arcs2021.txt
+34,2021,paper,Automatic Mapping of Parallel Pattern-Based Algorithms on Heterogeneous Architectures,Lukas Trümper; Julian Miller; Christian Terboven; Matthias S. Müller,Heterogeneous Computing,,arcs2021.txt
+34,2021,paper,Assessing and Improving the Suitability of Model-Based Design for GPU-Accelerated Railway Control Systems,Alejandro J. Calderón; Leonidas Kosmidis; Carlos F. Nicolás; Javier de Lasala; Ion Larrañaga,Heterogeneous Computing,,arcs2021.txt
+34,2021,paper,DRT: A Lightweight Runtime for Developing Benchmarks for a Dataflow Execution Model,Roberto Giorgi; Marco Procaccini; Amin Sahebi,Heterogeneous Computing,,arcs2021.txt
+34,2021,session,Instruction Set Transformations,,,,arcs2021.txt
+34,2021,paper,Performance Gain of a Data Flow Oriented ISA as Replacement for Java Bytecode,Alexander Schwarz; Christian Hochberger,Instruction Set Transformations,,arcs2021.txt
+34,2021,paper,Towards Transparent Dynamic Binary Translation from RISC-V to a CGRA,Ramon Wirsch; Christian Hochberger,Instruction Set Transformations,,arcs2021.txt
+34,2021,session,Organic Computing,,,,arcs2021.txt
+34,2021,paper,An Organic Computing System for Automated Testing,Lukas Rosenbauer; David Pätzel; Anthony Stein; Jörg Hähner,Organic Computing,,arcs2021.txt
+34,2021,paper,Evaluating a Priority-Based Task Distribution Strategy for an Artificial Hormone System,Eric Hutter; Uwe Brinkschulte,Organic Computing,,arcs2021.txt
+34,2021,session,Low Power Design,,,,arcs2021.txt
+34,2021,paper,Streamlining the OpenMP Programming Model on Ultra-Low-Power Multi-core MCUs,Fabio Montagna; Giuseppe Tagliavini; Davide Rossi; Angelo Garofalo; Luca Benini,Low Power Design,,arcs2021.txt
+34,2021,paper,Energy Efficient Power-Management for Out-of-Order Processors Using Cyclic Power-Gating,William B. Toms; John Goodacre; Mikel Luján,Low Power Design,,arcs2021.txt
+35,2022,session,Keynotes,,,,arcs2022.txt
+35,2022,keynote,SpMV: An embarrassing kernel for modern compute devices,Georgios I. Goumas,Keynotes,,arcs2022.txt
+35,2022,keynote,Low-level Fun with Parallel Runtime Systems,Michael Klemm,Keynotes,,arcs2022.txt
+35,2022,session,Energy Efficiency,,,,arcs2022.txt
+35,2022,paper,Energy Efficient Frequency Scaling on GPUs in Heterogeneous HPC Systems,Karlo Kraljic; Daniel Kerger; Martin Schulz,Energy Efficiency,,arcs2022.txt
+35,2022,paper,Dual-IS: Instruction Set Modality for Efficient Instruction Level Parallelism,Kari Hepola; Joonas Multanen; Pekka Jääskeläinen,Energy Efficiency,,arcs2022.txt
+35,2022,paper,Pasithea-1: An Energy-Efficient Self-contained CGRA with RISC-Like ISA,Tobias Kaiser; Friedel Gerfers,Energy Efficiency,,arcs2022.txt
+35,2022,session,Applied Machine Learning,,,,arcs2022.txt
+35,2022,paper,"Orchestrated Co-scheduling, Resource Partitioning, and Power Capping on CPU-GPU Heterogeneous Systems via Machine Learning",Issa Saba; Eishi Arima; Dai Liu; Martin Schulz,Applied Machine Learning,,arcs2022.txt
+35,2022,paper,FPGA-Based Dynamic Deep Learning Acceleration for Real-Time Video Analytics,Yufan Lu; Cong Gao; Rappy Saha; Sangeet Saha; Klaus D. McDonald-Maier; Xiaojun Zhai,Applied Machine Learning,,arcs2022.txt
+35,2022,session,Advanced Computing Techniques,,,,arcs2022.txt
+35,2022,paper,Effects of Approximate Computing on Workload Characteristics,Daniel Maier; Stefan Schirmeister; Ben H. H. Juurlink,Advanced Computing Techniques,,arcs2022.txt
+35,2022,paper,QPU-System Co-design for Quantum HPC Accelerators,Karen Wintersperger; Hila Safi; Wolfgang Mauerer,Advanced Computing Techniques,,arcs2022.txt
+35,2022,session,Hardware and Software System Security,,,,arcs2022.txt
+35,2022,paper,Protected Functions: User Space Privileged Function Calls,Nafiseh Moti; Reza Salkhordeh; André Brinkmann,Hardware and Software System Security,,arcs2022.txt
+35,2022,paper,Using Look Up Table Content as Signatures to Identify IP Cores in Modern FPGAs,Ali Asghar; Amanda Katherine Robillard; Ilya Tuzov; Andreas Becher; Daniel Ziener,Hardware and Software System Security,,arcs2022.txt
+35,2022,paper,Hardware Isolation Support for Low-Cost SoC-FPGAs,Daniele Passaretti; Felix Boehm; Martin Wilhelm; Thilo Pionteck,Hardware and Software System Security,,arcs2022.txt
+35,2022,session,Reliable and Fault-tolerant Systems,,,,arcs2022.txt
+35,2022,paper,Memristor Based FPGAs: Understanding the Effect of Configuration Memory Faults,Tobias Schwarz; Christian Hochberger,Reliable and Fault-tolerant Systems,,arcs2022.txt
+35,2022,paper,On the Reliability of Real-Time Operating System on Embedded Soft Processor for Space Applications,Andrea Portaluri; Sarah Azimi; Corrado De Sio; Daniele Rizzieri; Luca Sterpone,Reliable and Fault-tolerant Systems,,arcs2022.txt
+35,2022,session,Organic Computing,,,,arcs2022.txt
+35,2022,paper,NDNET: A Unified Framework for Anomaly and Novelty Detection,Jens Decke; Jörn Schmeißing; Diego Botache; Maarten Bieshaar; Bernhard Sick; Christian Gruhl,Organic Computing,,arcs2022.txt
+35,2022,paper,Organic Computing to Improve the Dependability of an Automotive Environment,Timo Kisselbach; Simon Meckel; Mathias Pacher; Uwe Brinkschulte; Roman Obermaisser,Organic Computing,,arcs2022.txt
+35,2022,paper,A Context Aware and Self-improving Monitoring System for Field Vegetables,Nils Lüling; Jonas Boysen; Henning Kuper; Anthony Stein,Organic Computing,,arcs2022.txt
+35,2022,paper,Semi-model-Based Reinforcement Learning in Organic Computing Systems,Wenzel Pilar von Pilchau; Anthony Stein; Jörg Hähner,Organic Computing,,arcs2022.txt
+35,2022,paper,Deep Reinforcement Learning with a Classifier System - First Steps,Connor Schönberner; Sven Tomforde,Organic Computing,,arcs2022.txt
+35,2022,paper,GAE-LCT: A Run-Time GA-Based Classifier Evolution Method for Hardware LCT Controlled SoC Performance-Power Optimization,Anmol Surhonne; Nguyen Anh Vu Doan; Florian Maurer; Thomas Wild; Andreas Herkersdorf,Organic Computing,,arcs2022.txt
+36,2023,session,Keynotes,,,,arcs2023.txt
+36,2023,keynote,Reconfigurable technologies in HPC and data-centers. Challenges and opportunities,Dionisios N. Pnevmatikatos,Keynotes,,arcs2023.txt
+36,2023,keynote,Optimizing the memory access path across the computing stack,Vasileios Karakostas,Keynotes,,arcs2023.txt
+36,2023,session,Accelerating Neural Networks,,,,arcs2023.txt
+36,2023,paper,Energy Efficient LSTM Accelerators for Embedded FPGAs Through Parameterised Architecture Design,Chao Qian; Tianheng Ling; Gregor Schiele,Accelerating Neural Networks,,arcs2023.txt
+36,2023,paper,A Comparative Study of Neural Network Compilers on ARMv8 Architecture,Theologos Anthimopulos; Georgios Keramidas; Vasilios I. Kelefouras; Iakovos Stamoulis,Accelerating Neural Networks,,arcs2023.txt
+36,2023,session,Organic Computing Methodology (OC1),,,,arcs2023.txt
+36,2023,paper,A Decision-Theoretic Approach for Prioritizing Maintenance Activities in Organic Computing Systems,Markus Görlich-Bucher; Michael Heider; Tobias Ciemala; Jörg Hähner,Organic Computing Methodology (OC1),,arcs2023.txt
+36,2023,paper,Predicting Physical Disturbances in Organic Computing Systems Using Automated Machine Learning,Markus Görlich-Bucher; Michael Heider; Jörg Hähner,Organic Computing Methodology (OC1),,arcs2023.txt
+36,2023,paper,Self-adaptive Diagnosis and Reconfiguration in ADNA-Based Organic Computing,Utkarsh Raj; Simon Meckel; Aleksey Koschowoj; Mathias Pacher; Roman Obermaisser; Uwe Brinkschulte,Organic Computing Methodology (OC1),,arcs2023.txt
+36,2023,session,Computer Architecture Co-Design,,,,arcs2023.txt
+36,2023,paper,COMPESCE: A Co-design Approach for Memory Subsystem Performance Analysis in HPC Many-Cores,Antoni Portero; Carlos Falquez; Nam Ho; Polydoros Petrakis; Stepan Nassyr; Manolis Marazakis; Romain Dolbeau; Jorge Alejandro Nocua Cifuentes; Luis Bertran Alvarez; Dirk Pleiter; Estela Suarez,Computer Architecture Co-Design,,arcs2023.txt
+36,2023,paper,Post-Silicon Customization Using Deep Neural Networks,Kevin Weston; Vahid Janfaza; Abhishek Taur; Dhara Mungra; Arnav Kansal; Mohamed Zahran; Abdullah Muzahid,Computer Architecture Co-Design,,arcs2023.txt
+36,2023,session,Computer Architectures and Operating Systems,,,,arcs2023.txt
+36,2023,paper,TOSTING: Investigating Total Store Ordering on ARM,Lars Wrenger; Dominik Töllner; Daniel Lohmann,Computer Architectures and Operating Systems,,arcs2023.txt
+36,2023,paper,Back to the Core-Memory Age: Running Operating Systems in NVRAM only,Jonas Rabenstein; Dustin T. Nguyen; Oliver Giersch; Christian Eichler; Timo Hönig; Jörg Nolte; Wolfgang Schröder-Preikschat,Computer Architectures and Operating Systems,,arcs2023.txt
+36,2023,paper,Retrofitting AMD x86 Processors with Active Virtual Machine Introspection Capabilities,Thomas Dangl; Stewart Sentanoe; Hans P. Reiser,Computer Architectures and Operating Systems,,arcs2023.txt
+36,2023,session,Organic Computing Applications 1 (OC2),,,,arcs2023.txt
+36,2023,paper,Abstract Artificial DNA's Improved Time Bounds,Aleksey Koschowoj; Uwe Brinkschulte,Organic Computing Applications 1 (OC2),,arcs2023.txt
+36,2023,paper,Evaluating the Comprehensive Adaptive Chameleon Middleware for Mixed-Critical Cyber-Physical Networks,Melanie Feist; Mathias Pacher; Uwe Brinkschulte,Organic Computing Applications 1 (OC2),,arcs2023.txt
+36,2023,paper,CoLeCTs: Cooperative Learning Classifier Tables for Resource Management in MPSoCs,Klajd Zyla; Florian Maurer; Thomas Wild; Andreas Herkersdorf,Organic Computing Applications 1 (OC2),,arcs2023.txt
+36,2023,session,Hardware Acceleration,,,,arcs2023.txt
+36,2023,paper,Improved Condition Handling in CGRAs with Complex Loop Support,Ramon Wirsch; Christian Hochberger,Hardware Acceleration,,arcs2023.txt
+36,2023,paper,FPGA-Based Network-Attached Accelerators - An Environmental Life Cycle Perspective,Fritjof Steinert; Benno Stabernack,Hardware Acceleration,,arcs2023.txt
+36,2023,paper,Optimization of OLAP In-Memory Database Management Systems with Processing-In-Memory Architecture,Shima Hosseinzadeh; Amirhossein Parvaresh; Dietmar Fey,Hardware Acceleration,,arcs2023.txt
+36,2023,session,Organic Computing Applications 2 (OC3),,,,arcs2023.txt
+36,2023,paper,Real-Time Data Transmission Optimization on 5G Remote-Controlled Units Using Deep Reinforcement Learning,Nikita Smirnov; Sven Tomforde,Organic Computing Applications 2 (OC3),,arcs2023.txt
+36,2023,paper,Autonomous Ship Collision Avoidance Trained on Observational Data,Raphael Schwinger; Ghassan Al-Falouji; Sven Tomforde,Organic Computing Applications 2 (OC3),,arcs2023.txt
+36,2023,paper,Towards Dependable Unmanned Aerial Vehicle Swarms Using Organic Computing,Jonas Diegelmann; Philipp Homann; Mathias Pacher; Uwe Brinkschulte,Organic Computing Applications 2 (OC3),,arcs2023.txt
+37,2024,session,Keynote 1,Dietmar Fey,,,arcs2024.txt
+37,2024,keynote,Strategies towards Green HPC – Environmental Analysis and Applied Ecodesign,Lutz Stobbe,Keynote 1,,arcs2024.txt
+37,2024,session,Keynote 2,Benno Stabernack,,,arcs2024.txt
+37,2024,keynote,"Co-Designing Processor Arrays and their Compiler – ""The whole is greater than the sum of the parts""",Frank Hannig,Keynote 2,,arcs2024.txt
+37,2024,session,Progress in Neural Networks,Aleksey Koschowoj,,,arcs2024.txt
+37,2024,paper,nAIxt: A Light-Weight Processor Architecture for Efficient Computation of Neuron Models,Kevin Kauth; Christian Lanius; Tobias Gemmeke,Progress in Neural Networks,,arcs2024.txt
+37,2024,paper,An Approach Towards Distributed DNN Training on FPGA Clusters,Philipp Kreowsky; Justin Knapheide; Benno Stabernack,Progress in Neural Networks,,arcs2024.txt
+37,2024,paper,The Power of Training: How Different Neural Network Setups Influence the Energy Demand,Daniel Geißler; Bo Zhou; Mengxi Liu; Sungho Suh; Paul Lukowicz,Progress in Neural Networks,,arcs2024.txt
+37,2024,session,Organic Computing I,,,,arcs2024.txt
+37,2024,paper,An Efficient Multi Quantile Regression Network with Ad Hoc Prevention of Quantile Crossing,Jens Decke; Arne Jenß; Bernhard Sick; Christian Gruhl,Organic Computing I,,arcs2024.txt
+37,2024,paper,Modifiable Artificial DNA - Change Your System's ADNA at Any Time,Aleksey Koschowoj; Uwe Brinkschulte,Organic Computing I,,arcs2024.txt
+37,2024,paper,From Structured to Unstructured: A Comparative Analysis of Computer Vision and Graph Models in Solving Mesh-Based PDEs,Jens Decke; Olaf Wünsch; Bernhard Sick; Christian Gruhl,Organic Computing I,,arcs2024.txt
+37,2024,session,Organic Computing II,,,,arcs2024.txt
+37,2024,paper,Enhancing Maritime Behaviour Analysis Through Novel Feature Engineering and Digital Shadow Modelling: A Case Study in the Kiel Fjord,Ghassan Al-Falouji; Shang Gao; Lukas Haschke; Dirk Nowotka; Sven Tomforde,Organic Computing II,,arcs2024.txt
+37,2024,paper,Synthesizing Training Data for Intelligent Weed Control Systems Using Generative AI,Sourav Modak; Anthony Stein,Organic Computing II,,arcs2024.txt
+37,2024,paper,Towards the Online Reconfiguration of a Dependable Distributed On-Board Computer,Glen te Hofsté; Andreas Lund; Marco Ottavi; Daniel Lüdtke,Organic Computing II,,arcs2024.txt
+37,2024,paper,An Organic Computing Approach for CARLA Simulator,Timo Kisselbach; Philipp Wörner; Mathias Pacher; Uwe Brinkschulte,Organic Computing II,,arcs2024.txt
+37,2024,session,Computer Architecture Co-Design I,Mathias Pacher,,,arcs2024.txt
+37,2024,paper,Idle is the New Sleep: Configuration-Aware Alternative to Powering Off FPGA-Based DL Accelerators During Inactivity,Chao Qian; Christopher Cichiwskyj; Tianheng Ling; Gregor Schiele,Computer Architecture Co-Design I,,arcs2024.txt
+37,2024,paper,On-the-Fly CT Image Pre-processing on MPSoC-FPGAs,Daniele Passaretti; Thilo Pionteck,Computer Architecture Co-Design I,,arcs2024.txt
+37,2024,paper,AccProf: Increasing the Accuracy of Embedded Application Profiling Using FPGAs,Emmanouil Skordalakis; Andrew Attwood; John Goodacre; Mikel Luján,Computer Architecture Co-Design I,,arcs2024.txt
+37,2024,session,Computer Architecture Co-Design II,Stéphane Vialle,,,arcs2024.txt
+37,2024,paper,Accelerating WebAssembly Interpreters in Embedded Systems Through Hardware-Assisted Dispatching,Matthias Rupp; Jonathan Schröter; Stefan Wallentowitz,Computer Architecture Co-Design II,,arcs2024.txt
+37,2024,paper,Exploring the ARM Coherent Mesh Network Topology,Philipp Friese; Martin Schulz,Computer Architecture Co-Design II,,arcs2024.txt
+37,2024,paper,Comparison of a Binary Signed-Digit Adder with Conventional Binary Adder Circuits on Layout Level,Johannes Kliemt; Markus Fritscher; Dietmar Fey,Computer Architecture Co-Design II,,arcs2024.txt
+37,2024,session,Progress in HPC,Stefan Lankes,,,arcs2024.txt
+37,2024,paper,Case Studies on the Impact and Challenges of Heterogeneous NUMA Architectures for HPC,Lilia Zaourar; Mohamed Benazouz; Ayoub Mouhagir; Carlos Falquez; Antoni Portero; Nam Ho; Estela Suarez; Polydoros Petrakis; Manolis Marazakis; Francesco Sgherzi; Ivan Fernandez; Romain Dolbeau; Dirk Pleiter,Progress in HPC,,arcs2024.txt
+37,2024,paper,A Hierarchical Modeling Approach for Assessing the Reliability and Performability of Burst Buffers,Eric Borba; Reza Salkhordeh; Salim Mimouni; Eduardo Tavares; Paulo Maciel; Hossein Asadi; André Brinkmann,Progress in HPC,,arcs2024.txt
+37,2024,paper,Generative-Based Algorithm for Data Clustering on Hybrid Classical-Quantum NISQ Architecture,Julien Rauch; Damien Rontani; Stéphane Vialle,Progress in HPC,,arcs2024.txt
+37,2024,session,Computer Architectures,Thilo Pionteck,,,arcs2024.txt
+37,2024,paper,Improving Memory Dependence Prediction with Static Analysis,Luke Panayi; Rohan Gandhi; Jim Whittaker; Vassilios Chouliaras; Martin Berger; Paul Kelly,Computer Architectures,,arcs2024.txt
+37,2024,paper,Atalanta: Open-Source RISC-V Microcontroller for Rust-Based Hard Real-Time Systems,Antti Nurmi; Per Lindgren; Abdesattar Kalache; Henri Lunnikivi; Timo D. Hämäläinen,Computer Architectures,,arcs2024.txt
+38,2025,session,Keynote 1,Sven Tomforde,,,arcs2025.txt
+38,2025,keynote,Digital twins for organic computing systems,Lukas Esterle,Keynote 1,,arcs2025.txt
+38,2025,session,Keynote 2,,,,arcs2025.txt
+38,2025,keynote,"Prototyping non-conventional architectures for HPC: some failure, a few successes, and several byproducts",Filippo Mantovani,Keynote 2,,arcs2025.txt
+38,2025,session,Architecture of Computing Systems I,Ghassan Al-Falouji,,,arcs2025.txt
+38,2025,paper,Progressing Non-blocking Two-Sided Communication Using BlueField DPUs,Ehab Saleh; Amir Raoofy; Josef Weidendorfer,Architecture of Computing Systems I,,arcs2025.txt
+38,2025,paper,Efficient Parallel Fuzzy Dilation for Visual Reasoning on Edge: Leveraging ARM SIMD Extensions and Embedded GPUs Accelerators,Laurent Cabaret; Céline Hudelot; Régis Pierrard; Jean-Philippe Poli,Architecture of Computing Systems I,,arcs2025.txt
+38,2025,paper,Ternary Signed Digit Addition on Field Programmable Gate Arrays,Thomas Schlögl; Dietmar Fey,Architecture of Computing Systems I,,arcs2025.txt
+38,2025,paper,FSST Compression of JSON Data on FPGAs,Tobias Hahn; Jan Hofmann; Stefan Wildermann; Jürgen Teich,Architecture of Computing Systems I,,arcs2025.txt
+38,2025,paper,CHaOS: A Persistent Lightweight Cache Hybridization-Aware OS,Nils Wilbert; Matthias Szymanski; Stefan Wildermann; Henriette Herzog; Timo Hönig; Jürgen Teich,Architecture of Computing Systems I,,arcs2025.txt
+38,2025,session,Architecture of Computing Systems II,Stéphane Vialle,,,arcs2025.txt
+38,2025,paper,MxGPU: A Case Study on OS-Controlled GPGPU Multiplexing,Marcel Lütke Dreimann; Olaf Spinczyk,Architecture of Computing Systems II,,arcs2025.txt
+38,2025,paper,Towards Complete Open-Source Environments: FPGA-Based GPU Overlay Controlled by RISC-V,Hector Gerardo Muñoz Hernandez; Muhammad Ali; Keyvan Shahin; Alireza Siyavashi; Diana Göhringer; Marc Reichenbach; Christian Herglotz; Michael Hübner,Architecture of Computing Systems II,,arcs2025.txt
+38,2025,paper,Revisiting Gradient Direction Algorithms in Electrostatic Placers,Meinhard Kissich; Marcel Baunach,Architecture of Computing Systems II,,arcs2025.txt
+38,2025,paper,ZTL: Enabling Zoned Namespace Support for File Systems,Jan Sass; André Brinkmann; Xubin He; Matias Bjørling; Reza Salkhordeh,Architecture of Computing Systems II,,arcs2025.txt
+38,2025,session,Architecture of Computing Systems III,Laurent Cabaret,,,arcs2025.txt
+38,2025,paper,Spend More to Save More (SM2): An Energy and Hardware-Aware Implementation of Successive Halving for Sustainable Hyperparameter Optimization,Daniel Geißler; Mengxi Liu; Bo Zhou; Sungho Suh; Paul Lukowicz,Architecture of Computing Systems III,,arcs2025.txt
+38,2025,paper,OpenVADL: An Open Source Implementation of the Vienna Architecture Description Language,Florian Freitag; Linus Halder; Benedikt Huber; Benjamin Kasper; Michael Nestler; Kevin Per; Matthias Raschhofer; Alexander Ripar; Johannes Zottele; Andreas Krall,Architecture of Computing Systems III,,arcs2025.txt
+38,2025,paper,A SIMD MAC RISC-V Extension with Approximate Multipliers for Accelerating CNN Inference in Tiny Embedded Devices,José Juan Hernández Morales; Frank Hannig; Jürgen Teich,Architecture of Computing Systems III,,arcs2025.txt
+38,2025,paper,Wildcat: Educational RISC-V Microprocessors,Martin Schoeberl,Architecture of Computing Systems III,,arcs2025.txt
+38,2025,session,Organic Computing I,Elia Henrichs,,,arcs2025.txt
+38,2025,paper,Location-Based Probabilistic Load Forecasting of Electric Vehicle Charging Sites: Deep Transfer Learning with Multi-quantile Temporal Convolutional Network,Mohammad Wazed Ali; Mohammad Asif Ibna Mustafa; Md. Aukerul Moin Shuvo; Bernhard Sick,Organic Computing I,,arcs2025.txt
+38,2025,paper,Unsupervised Anomaly Detection in Cellular Modem Metrics Using Deep Autoencoders,Nikita Smirnov; Mika Friesenborg; Sven Tomforde,Organic Computing I,,arcs2025.txt
+38,2025,paper,Hyperparameter Optimization for PSO-Based Energy-Aware Path Planning for AUV Swarms,Wiebke Frenkel; Bernd-Christian Renner,Organic Computing I,,arcs2025.txt
+38,2025,paper,Process-Level Simulation Testbed for Assessing Field Robot Swarms,Jonas Boysen; Anthony Stein,Organic Computing I,,arcs2025.txt
+38,2025,session,Organic Computing II,Anthony Stein,,,arcs2025.txt
+38,2025,paper,Neural Rules for Reinforcement Learning with XCSF as Controller in Organic Computing Systems,Connor Schönberner; Kjell-Matti Rothenburger; Armin Mackensen; Sven Tomforde,Organic Computing II,,arcs2025.txt
+38,2025,paper,Evaluating Adaptive Systems: A Comparative Study of XCS and Established Reinforcement Learning Algorithms in Noisy Multi-step Environments,Marco Steinberger; Roman Küble; Michael Heider; Jörg Hähner,Organic Computing II,,arcs2025.txt
+38,2025,paper,A Measurement Framework at Global and Local Levels for Hybrid Organic Computing Systems,Jonas Lange; Pia Schweizer; Elia Henrichs; Luna Kaendler; Sven Tomforde; Christian Krupitzer,Organic Computing II,,arcs2025.txt
+38,2025,paper,Exploring Model Quantization in GenAI-Based Image Inpainting and Detection of Arable Plants,Sourav Modak; Ahmet Oguz Saltik; Anthony Stein,Organic Computing II,,arcs2025.txt
+38,2025,paper,Unify: Uncertainty Incorporated Federated Learning for Object Detection,Shang Gao; Bernhard Sick; Franz Götz-Hahn,Organic Computing II,,arcs2025.txt
+38,2025,session,Special Track on Dependability and Fault Tolerance (VERFE),Peter Sobe,,,arcs2025.txt
+38,2025,paper,Extension of 2-Bit Error Correcting BCH Codes with Simple Decoding,Alexander Benedict Behrens; Michael Gössel,Special Track on Dependability and Fault Tolerance (VERFE),,arcs2025.txt
+38,2025,paper,Reduction of Average-Performance Degradation and Variance in Faulty CPU Cache Memories,Michail Mavropoulos; Georgios Keramidas; Dimitris Nikolos,Special Track on Dependability and Fault Tolerance (VERFE),,arcs2025.txt
+38,2025,session,PhD Forum,Elia Henrichs; Ghassan Al-Falouji,,,arcs2025.txt
+38,2025,poster,A System Model for Flexible Multi-objective Adaptation Planning in Hybrid Self-Adaptive and Self-Organizing Systems,Pia Schweizer,PhD Forum,,arcs2025.txt
+38,2025,poster,Dynamic Multimodal Cyclist Behaviour Modelling: From Representation Insights to Federated Collaboration,Shang Gao,PhD Forum,,arcs2025.txt
+38,2025,poster,Self-Explanation of System Behaviour in Organic Computing Systems,Svea Wisy,PhD Forum,,arcs2025.txt
+38,2025,poster,Enhancing Dynamic Scene Understanding in Manual Assembly Processes,Chenxi Guo,PhD Forum,,arcs2025.txt
+38,2025,poster,Situational Awareness by Audio Signals in Maritime Application,Paria Vali Zadeh,PhD Forum,,arcs2025.txt
+38,2025,poster,A Vision for Deep Reinforcement Learning with a Classifier System,Connor Schönberner,PhD Forum,,arcs2025.txt
+38,2025,poster,AI-Based Computer Vision Methods to Monitor Emission-Relevant Parameters in Livestock Barns,Simon Mielke,PhD Forum,,arcs2025.txt
+38,2025,poster,Open the Black Box: Self-Explainability of AI in Autonomous Marine Systems,Tom Beyer,PhD Forum,,arcs2025.txt
+38,2025,poster,Leveraging Application-Specific Knowledge for Energy-Efficient Deep Learning Accelerators on Resource-Constrained FPGAs,Chao Qian,PhD Forum,,arcs2025.txt
+38,2025,talk,How to write a good paper?,Elia Henrichs,PhD Forum,,arcs2025.txt
+38,2025,talk,How to have a successful PhD journey?,Ghassan Al-Falouji,PhD Forum,,arcs2025.txt
+38,2025,session,Research Groups,Peter Sobe,,,arcs2025.txt
+38,2025,paper,FORnanoSatellites - Innovations in Nano-satellites - A Bavarian Research Alliance,Dietmar Fey; Klaus Schilling; Jörg Franke; M. Schmidt; C. Fuchs,Research Groups,,arcs2025.txt
+38,2025,paper,Feedback-Guided Dataset Shaping for Automated Downstream Task Optimization,Lukas Nolte; Marten J. Finck; Sören Pirk; Sven Tomforde,Research Groups,,arcs2025.txt
+38,2025,paper,Disruptive Memory Technologies: An Overview of DFG Priority Program 2377,Marcel Köppen; Olaf Spinczyk,Research Groups,,arcs2025.txt
+39,2026,session,Welcome,André Brinkmann; Christian Herglotz,,,arcs2026.txt
+39,2026,session,Keynote 1,Mario Porrmann,,,arcs2026.txt
+39,2026,keynote,Ubitium: From RISC-V to AI Accelerators,Martin Vorbach,Keynote 1,,arcs2026.txt
+39,2026,session,Keynote 2,André Brinkmann,,,arcs2026.txt
+39,2026,keynote,Vector Evolution: With RISC-V from HPC to AI,Erich Focht,Keynote 2,,arcs2026.txt
+39,2026,session,Closing,André Brinkmann; Christian Herglotz; Mario Porrmann,,,arcs2026.txt
+39,2026,session,RISC-V and processor architectures,Christian Herglotz,,,arcs2026.txt
+39,2026,paper,Leszy: A Dynamically Reconfigurable Superscalar Out-of-Order RISC-V Processor,Marco Tassemeier; Mario Porrmann; Julian Lohuis,RISC-V and processor architectures,,arcs2026.txt
+39,2026,paper,Prototyping RISC-V 48-bit Instructions for Improved Code Density,Andreas Hager-Clukas; Frans Skarman; Stefan Wallentowitz,RISC-V and processor architectures,,arcs2026.txt
+39,2026,paper,Benchmarking Highway C++ on RISC-V: Efficiency and Limitations of Portable SIMD Wrappers,Florian Bethge; Marco Vogel; Lena Oden,RISC-V and processor architectures,,arcs2026.txt
+39,2026,paper,XVI-V: A Scalable and Programmable RISC-V based Multi-Cluster Accelerator for Embedded Systems,Chanon Khongprasongsiri; Philippe Tanguy; Kevin Martin; Philippe Coussy,RISC-V and processor architectures,,arcs2026.txt
+39,2026,paper,"LIBERO: A Flexible, Lightweight GDB-based Visualization Tool for RISC-V Vector Extensions",Nima Baradaran Hassanzadeh; Jakob Schäffeler; Kun Qin; Carsten Trinitis; Martin Schulz,RISC-V and processor architectures,,arcs2026.txt
+39,2026,session,Organic Computing: Foundations,Anthony Stein,,,arcs2026.txt
+39,2026,paper,ORCA-Next: A Graph-Based Framework for Controlled Runtime Evolution in Organic Computing,Marco Hüller; Roman Küble; Jörg Hähner,Organic Computing: Foundations,,arcs2026.txt
+39,2026,paper,Evolving Observers for Agnostic Pattern Discovery in Spatiotemporal Fields,Sebastian von Mammen,Organic Computing: Foundations,,arcs2026.txt
+39,2026,paper,Awareness Engine: A Cognitive Middleware for Explicit Self-Awareness between Agent and Environment,Zhixin Huang; Chandana Priya Nivarthi; Bernhard Sick; Christian Gruhl,Organic Computing: Foundations,,arcs2026.txt
+39,2026,paper,ADNA-based Organic Computing for Fail-Safe Systems Providing High Dependability: Formal Verification of ADNA Building Blocks,Timotheus Kisselbach; Aleksey Koschowoj; Thomas Zander; Margareta Scheffer; Melanie Feist; Mathias Pacher,Organic Computing: Foundations,,arcs2026.txt
+39,2026,paper,Trust as a First-Class Citizen: A Research Agenda for Trustworthy Organic Computing Systems,Sven Tomforde; Michael Brand,Organic Computing: Foundations,,arcs2026.txt
+39,2026,session,FPGA and custom hardware accelerators,Thorsten Jungeblut,,,arcs2026.txt
+39,2026,paper,FLICS: FPGA-acceLerated Ingestion of documents into Columnar Storage,Tobias Hahn; Stefan Wildermann; Jürgen Teich,FPGA and custom hardware accelerators,,arcs2026.txt
+39,2026,paper,A Flexible Open-Source Framework for FPGA-based Network-Attached Accelerators using SpinalHDL,Niklas Schelten; Steffen Christgau; Bettina Schnor; Anton Schulte; Hannes Signer; Benno Stabernack,FPGA and custom hardware accelerators,,arcs2026.txt
+39,2026,paper,FPGA-Based Energy-Efficient Decision tree ensemble Accelerator,Unai Fernandez-Urroz; Libe Mori; Unai Garciarena; Javier Navaridas; Jose Antonio Pascual,FPGA and custom hardware accelerators,,arcs2026.txt
+39,2026,paper,OpenEye: A scalable Open-Source Hardware Accelerator for DNNs,Denis Lebold; Hendrik Wöhrle,FPGA and custom hardware accelerators,,arcs2026.txt
+39,2026,paper,Runtime-Adaptive Cross-Level Techniques for Efficient and Reliable Edge AI,Mahdi Taheri; Samira Nazari; Christian Herglotz,FPGA and custom hardware accelerators,,arcs2026.txt
+39,2026,session,"Networking, DPUs and interconnections",Qazi Arbab Ahmed,,,arcs2026.txt
+39,2026,paper,Bringing a L3 Load Balancer Closer to the Network; Experiments on the Nvidia Bluefield-3 SmartNIC,Max Schrötter; Sten Heimbrodt; Bettina Schnor,"Networking, DPUs and interconnections",,arcs2026.txt
+39,2026,paper,Adaptive Task Offloading to BlueField-2 DPU using INTadapt,Mohammad Abdullah Amjad; Wolfgang Karl,"Networking, DPUs and interconnections",,arcs2026.txt
+39,2026,paper,Speeding Up Berstein's Formulas for Permutation Networks,Mahnaz Namazi Rizi; Lejla Batina; Nele Mentens,"Networking, DPUs and interconnections",,arcs2026.txt
+39,2026,paper,Improving NoC traffic with online reconfiguration,Omar Alymlahi; Marc Grau; Sergi Alcaide; Jaume Abella; José Martínez; José Flich; Carles Hernández,"Networking, DPUs and interconnections",,arcs2026.txt
+39,2026,paper,ScalNEXT: Exploring Smart Network Devices for High-Performance Computing,Mohammad Abdullah Amjad; Dennis-Florian Herr; Martin Kröning; Amir Raoofy; Ehab Saleh; Jan Sass; André Brinkmann; Wolfgang Karl; Stefan Lankes; Martin Schulz; Carsten Trinitis; Josef Weidendorfer,"Networking, DPUs and interconnections",,arcs2026.txt
+39,2026,session,PhD Forum,Marc Hesse; Thorsten Jungeblut,,,arcs2026.txt
+39,2026,poster,A Modular Multi-Sensor Fusion Framework for Autonomous Maritime Navigation,Marek Hummel,PhD Forum,,arcs2026.txt
+39,2026,poster,Real-Time System Awareness and Adaptation for Autonomous Systems,Tim Nolte,PhD Forum,,arcs2026.txt
+39,2026,poster,A Comprehensive Study of Communication Bottlenecks and Transmission Strategies in 3D Network-on-Chips for heterogeneous Monolithic 3D SoCs,Max Tzschoppe,PhD Forum,,arcs2026.txt
+39,2026,session,Research Group Forum,Marc Hesse; Thorsten Jungeblut,,,arcs2026.txt
+39,2026,paper,Towards HW/AI Co-design of Resource-efficient Hardware Accelerators,Farjana Jalil; Julien Leuering; Qazi Arbab Ahmed; Wolfram Schenck; Thorsten Jungeblut,Research Group Forum,,arcs2026.txt
+39,2026,session,Dependability in the Era of Hardware-Accelerated AI Systems,Stefan Lankes,,,arcs2026.txt
+39,2026,paper,Error-Correction Encoding for Covert Channel in Bloom Filter,Jörg Keller; Moshe Schwartz,Dependability in the Era of Hardware-Accelerated AI Systems,,arcs2026.txt
+39,2026,paper,SPARQ: Spiking Early-Exit Neural Networks for Energy-Efficient Edge AI,Parth Patne; Mahdi Taheri; Ali Mahani; Maksim Jenihhin; Reza Mahani; Christian Herglotz,Dependability in the Era of Hardware-Accelerated AI Systems,,arcs2026.txt
+39,2026,paper,Are DNA Molecules Fault-Tolerant?,Fevzi Belli,Dependability in the Era of Hardware-Accelerated AI Systems,,arcs2026.txt
+39,2026,session,Organic Computing: Learning and Planning,Stefan Wildermann,,,arcs2026.txt
+39,2026,paper,From Global Objectives to Local Acceptance: Preference-Aware Centralized Planning in Organic Computing Systems,Pia Schweizer; Jonas Lange; Sven Tomforde; Christian Krupitzer,Organic Computing: Learning and Planning,,arcs2026.txt
+39,2026,paper,MARLCoop: A Simulation Environment for Studying Emergent Cooperation in Multi-Agent Systems,Jonas Lange; Pia Schweizer; Luna Kaendler; Christian Krupitzer; Sven Tomforde; Marten Ketelsen,Organic Computing: Learning and Planning,,arcs2026.txt
+39,2026,paper,Modernising Reinforcement Learning–Based Navigation for Embodied Semantic Scene Graph Generation,Roman Küble; Marco Hüller; Mrunmai Phatak; Rainer Lienhart; Jörg Hähner,Organic Computing: Learning and Planning,,arcs2026.txt
+39,2026,paper,A Machine Learning-Centric Approach to Opportunistic Sensor Integration in Organic Computing Systems,Peer Kröger; Sven Tomforde,Organic Computing: Learning and Planning,,arcs2026.txt
+39,2026,session,Organic Computing: Applications and Experiences,Sven Tomforde,,,arcs2026.txt
+39,2026,paper,Self-Organized Charging Infrastructure for VICON-based Crazyflie Drone Swarms,Oliver Kosak; Yannick Nozinsky; Vinzenz Malke; Wolfgang Reif,Organic Computing: Applications and Experiences,,arcs2026.txt
+39,2026,paper,Uncertainty-Aware Transformer-Based Representation Learning for Vibration-Based Motor Speed Estimation,Tim Nolte; Ghassan Al-Falouji; Sven Tomforde; Michel Spils,Organic Computing: Applications and Experiences,,arcs2026.txt
+39,2026,paper,Online Team Formation in a Highly Flexible Multi-Robot Production Cell,Christian Lehner; Oliver Kosak; Hella Seebach; Wolfgang Reif,Organic Computing: Applications and Experiences,,arcs2026.txt
+39,2026,paper,occuFormer: Probabilistic Occupancy Forecasting at Geographically Distributed Electric Vehicle Charging Sites,Mohammad Wazed Ali; Tom Köster; Shang Gao; Bernhard Sick,Organic Computing: Applications and Experiences,,arcs2026.txt
+39,2026,session,AI acceleration and neural networks,Mahdi Taheri,,,arcs2026.txt
+39,2026,paper,High Performance Implementation of Convolutional Neural Networks on Versal AI Engine with STANN-AIEML,Yu Li; Mario Porrmann,AI acceleration and neural networks,,arcs2026.txt
+39,2026,paper,Automated Neural Network Partitioning Across Distributed Heterogeneous Edge Accelerators,Kevin Mika; Jens Hagemeyer; Nils Kucza; Florian Porrmann,AI acceleration and neural networks,,arcs2026.txt
+39,2026,paper,BD-RVE: Block Dictionary Approach for ANN Acceleration Using RISC-V Extension,Ahmad Menbari; Andreas Becher; Daniel Ziener,AI acceleration and neural networks,,arcs2026.txt
+39,2026,paper,ConvLUT: LUT-based FPGA Accelerators for Convolutional Neural Networks,Atousa Jafari; Gehad Dahami; Marco Platzner,AI acceleration and neural networks,,arcs2026.txt
+39,2026,session,Data structures and software engineering,Aleksey Koschowoj,,,arcs2026.txt
+39,2026,paper,HyperionR - Experiences transforming an optimized Trie index data structure from C to Rust,Johannes Ostermann; Frederic Schimmelpfennig; Markus Maesker; André Brinkmann; Reza Salkhordeh,Data structures and software engineering,,arcs2026.txt
+39,2026,paper,CDH: Accelerating Topological Mode-Seeking via Parallel Cell-Based Density Hiking,Jan Schneegans; Tobias Lepper; Franz Götz-Hahn; Bernhard Sick,Data structures and software engineering,,arcs2026.txt
+39,2026,paper,16-Bit Posits as an Alternative to Single-Precision Floats in Embedded Radar FFTs,Thomas Schlögl; Dietmar Fey,Data structures and software engineering,,arcs2026.txt
+39,2026,paper,"Rebooting Microreboot: Architectural Support for Safe, Parallel Recovery in Microservice Systems",Laurent Bindschaedler,Data structures and software engineering,,arcs2026.txt
+39,2026,paper,Extending Contiki-NG with AntHocNet Routing for Mobile Scenarios,Thomas Böhme; Victor Gerling; Michael Seufert; Jörg Hähner,Data structures and software engineering,,arcs2026.txt

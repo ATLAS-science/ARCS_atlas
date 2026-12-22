@@ -1,0 +1,11 @@
+# VERFE 2018 (14th VERFE), held with ARCS 2018
+# source: https://www.vde-verlag.de/books/454559/arcs-2018.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Bernhard Fechner {Bernhard Fechner Dblpeixfcab} [organizer]; Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid} [organizer]
+@session Papers | 
+General Extension of FABAN and a Topology-based Approach to tolerate any Number of Faults | Valentin Fitz {Valentin Fitz Dblpcfixgjad}; Klaus Echtle {Klaus Echtle Dblpcjxdjag}
+Detection of Wrongly Directed Messages by Efficient Fault-Tolerance Signatures | Klaus Echtle {Klaus Echtle Dblpcjxdjag}
+Model-based Security Engineering for Secure Systems Development | Armin Lunkeit {Armin Lunkeit Dblpbeixabgj}; Hartmut Pohl {Hartmut Pohl Dblpgbxfeij}
+Applying the Ideal Testing Framework to HDL Programs | Onur Kilincceker {Onur Kilincceker Dblpbfixbbed}; Ercument Turk {Ercument Turk Dblpcacxhegc}; Moharram Challenger {Moharram Challenger Dblpbjxfaic}; Fevzi Belli {Fevzi Belli Dblphexedcb}
+Compressed Low-rate Codes for Failure-tolerant Distributed Storage | Peter Sobe {Peter Sobe Dblpcixbcej}

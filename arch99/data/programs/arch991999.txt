@@ -1,0 +1,10 @@
+# ARCS'99 Processor Workshop 1999, held with ARCS 1999
+# source: https://dblp.org/db/conf/arcs/arcs1999-2.html; https://dblp.org/rec/conf/arcs/KlauerW99; https://dblp.org/rec/conf/arcs/KollaVG99; https://dblp.org/rec/conf/arcs/SiemersS99; https://dblp.org/rec/conf/arcs/KreuzingerU99; https://dblp.org/rec/conf/arcs/BrinkschulteKKU99; https://dblp.org/rec/conf/arcs/UngerUZ99 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Prozessorarchitekturen für J2K | Bernd Klauer {Bernd Klauer Dblpdexcicj}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Splitting Double Precision FPUs for Single Precision Interval Arithmetic | Reiner Kolla {Reiner Kolla Dblpebxebbi}; A. Vodopivec {A. Vodopivec Dblpbbxebhg}; Jürgen Wolff von Gudenberg {Jürgen Wolff von Gudenberg Dblpdjxbafi}
+Universal Configurable Machine (UCM): Reconfigurable Computing, basierend auf grobkörnigen Blockstrukturen | Christian Siemers {Christian Siemers Dblpbfxdbbh}; Sybille Siemers {Sybille Siemers Dblpbaxghja}
+A Classification of Context-switching Techniques | Jochen Kreuzinger {Jochen Kreuzinger Dblpbdxgcaj}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Ein mehrfädiger Java-Mikrocontroller für eingebettete Systeme | Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; C. Krakowski {C. Krakowski Dblpdgxchdb}; Jochen Kreuzinger {Jochen Kreuzinger Dblpbdxgcaj}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Simultaneous Speculation Scheduling - Dynamische Parallelisierung | Andreas Unger {Andreas Unger Dblpcgxdaef}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}

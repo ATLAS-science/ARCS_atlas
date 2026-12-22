@@ -1,0 +1,120 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,session,Papers,,,,verfe1999.txt
+1,1999,paper,Fehlertolerante Rechnerarchitekturen für Kraftfahrzeuganwendungen,Elmar Dilger,Papers,,verfe1999.txt
+1,1999,paper,An Approach to Fault-Tolerant Clock Synchronization for Wireless Local Area Networks,Michael Mock; Reiner Frings; Edgar Nett,Papers,,verfe1999.txt
+1,1999,paper,Virtual Duplex Systems in Embedded Environments,Andreas Grävinghoff; Jörg Keller,Papers,,verfe1999.txt
+1,1999,paper,"A Common Framework for Transparent Checkpointing, Replication and Migration in Clusters",Stefan Petri,Papers,,verfe1999.txt
+1,1999,paper,Zertifizierung Sicherheitskritischer Softwarebasierter Systeme,Tomislav Lovric,Papers,,verfe1999.txt
+1,1999,paper,Test von formalen Programmspezifikationen und Implikationen für den Test von Programmen,Oliver Jack,Papers,,verfe1999.txt
+1,1999,paper,A New Data Structure for Shannon Decomposition,Jörg Keller; Milan Manasijevic,Papers,,verfe1999.txt
+1,1999,paper,Analyzing Safety-Critical Systems Using Extended Fault Trees,Kerstin Buchacker,Papers,,verfe1999.txt
+1,1999,paper,Testing Safety Techniques by Injection of Systematically Selected Errors,Klaus Echtle; Tashko Nikolov,Papers,,verfe1999.txt
+1,1999,paper,Transformation imperativer Programme in Logistikstrukturen zur Anomalienanalyse,Thomas Illgen,Papers,,verfe1999.txt
+2,2004,session,Organizers,,,,verfe2004.txt
+2,2004,talk,Organizing committee,Karl-Erwin Großpietsch (organizer); Erik Maehle (organizer),Organizers,,verfe2004.txt
+2,2004,session,Papers,,,,verfe2004.txt
+2,2004,paper,High-Availability and Standards - The Wag to Go!,Manfred Reitenspieß,Papers,,verfe2004.txt
+2,2004,paper,"Finite-State Modeling, Analysis and Testing of System Vulnerabilities",Fevzi Belli; Christof J. Budnik; Nimal Nissanke,Papers,,verfe2004.txt
+2,2004,paper,Root Cause Analysis as a Guide to SRE Methods,Timm Grams,Papers,,verfe2004.txt
+2,2004,paper,Fault Tolerance in a DSM Cluster Operating System,Michael Schöttner; Stefan Frenz; Ralph Göckelmann; Peter Schulthess,Papers,,verfe2004.txt
+2,2004,paper,A Flexible Slotting Scheme for TDMA-Based Protocols,Jens Chr. Lisner,Papers,,verfe2004.txt
+2,2004,paper,Utilizing Fault Tolerance for Achieving QoS in Ad-hoc Networks,Spiro Trikaliotis,Papers,,verfe2004.txt
+2,2004,paper,Complementary Circuits for On-Line Detection for 1-out-of-3 Codes,Andrej A. Morosov; Michael Gössel; Valerij V. Saposhnikov; Vladimir V. Saposhnikov,Papers,,verfe2004.txt
+2,2004,paper,Self-checking Carry-selectAdder with Sum-bit Duplication,Egor S. Sogomonyan; Daniel Marienfeld; Vitalij Ocheretnij; Michael Gössel,Papers,,verfe2004.txt
+2,2004,paper,A Framework for Dependability Evaluation of Mechatronic Units,Hans-Dieter Kochs; Jörg Petersen,Papers,,verfe2004.txt
+2,2004,paper,Reliability Considerations forMechatronic Systems on the Basis of a State Model,Talal Arnaout; Peter Göhner; Hans-Joachim Wunderlich; Eduard Zimmer,Papers,,verfe2004.txt
+2,2004,paper,Towards Unified Dependability Modeling and Analysis,András Pataricza; Ferenc Györ,Papers,,verfe2004.txt
+2,2004,paper,Deriving Dependability Measures of Measurements Recorded in a Matrix,Oliver Tschäche,Papers,,verfe2004.txt
+3,2006,session,Papers,,,,verfe2006.txt
+3,2006,paper,Challenges and Trends in the Engineering of Automatic Systems,Thomas Illgen; Stefan Ortmann,Papers,,verfe2006.txt
+3,2006,paper,Predicting Imprecise Failure Rates from Similar Components: A Case Study Using Neural Networks and Gaussian Procedures,Philipp Limbourg; Hans-Dieter Kochs,Papers,,verfe2006.txt
+3,2006,paper,Logic Self Repair,Christian Galke; René Kothe; Heinrich Theodor Vierhaus,Papers,,verfe2006.txt
+3,2006,paper,Microcode with Embedded Timing Constraints,Bernhard Fechner,Papers,,verfe2006.txt
+3,2006,paper,Error-Correcting Codes in Steganography,Jörg Keller; Johannes Magauer,Papers,,verfe2006.txt
+3,2006,paper,"Safety, Liveness, and Information Flow: Dependability Revisited",Zinaida Benenson; Felix C. Freiling; Thorsten Holz; Dogan Kesdogan; Lucia Draque Penso,Papers,,verfe2006.txt
+3,2006,paper,Automated Construction of Dependability Models by Aspect-Oriented Modeling and Model Transformation,Péter Domokos; István Majzik,Papers,,verfe2006.txt
+3,2006,paper,Software Functional Fault Injector for SDDS,Grzegorz Lukawski; Krzysztof Sapiecha,Papers,,verfe2006.txt
+3,2006,paper,Dependability Evaluation of Real-Time Network Interfaces,Dawid Trawczynski; Janusz Sosnowski; Janusz Zalewski,Papers,,verfe2006.txt
+3,2006,paper,Fault-Tolerant Time-Triggered Ethernet Configuration with Star Topology,Astrit Ademaj; Hermann Kopetz; Petr Grillinger; Klaus Steinhammer; Alexander Hanzlik,Papers,,verfe2006.txt
+3,2006,paper,Utilizing a Fault-Tolerance Protocol for Colocating Interfering Cells in a Wireless Network,Spiro Trikaliotis; Jörg Diederich,Papers,,verfe2006.txt
+4,2011,session,Papers,,,,verfe2011.txt
+4,2011,paper,Impact of power management on temperature and reliability evolution for an embedded many-core architecture,M. Alexandre Carbon; Olivier Héron; Karim Ben Chehida; Raphaël David,Papers,,verfe2011.txt
+4,2011,paper,Trading Fault-Masking with Performance Overhead for FPGAs,Kostas Siozios; Dimitrios Soudris,Papers,,verfe2011.txt
+4,2011,paper,Fault tolerant multiplication based on convolution,María Teresa Signes Pont; Higinio Mora Mora; Juan Manuel García Chamizo,Papers,,verfe2011.txt
+4,2011,paper,A Lightweight API for an Adaptive Software Fault Tolerance Using POSIX-Thread Replication,Abdellah Kouadri; Olivier Héron; Romain Montagné,Papers,,verfe2011.txt
+4,2011,paper,Towards Fault Detection Units as an Autonomous Fault Detection Approach for Future Many-Cores,Sebastian Weis; Arne Garbade; Sebastian Schlingmann; Theo Ungerer,Papers,,verfe2011.txt
+4,2011,paper,A Light-Weight Fault Tolerance Framework for Space Computing using COTS Components,Salvatore Campagna; Moazzam Hussain; Massimo Violante,Papers,,verfe2011.txt
+4,2011,paper,Software Fault-Tolerant Techniques for Softcore Processors in Commercial SRAM-Based FPGAs,Nathaniel H. Rollins; Michael J. Wirthlin,Papers,,verfe2011.txt
+4,2011,paper,Reliability Bottlenecks in Integrated Parallel Fault-Tolerant Systems,Bernhard Fechner,Papers,,verfe2011.txt
+4,2011,paper,Simulating fault injection on disk arrays,Henning Klein; Jörg Keller,Papers,,verfe2011.txt
+4,2011,paper,A Concept for the Dependable Operation of Autonomous Robots by Means of Adaptive Fuzzy Rules,Karl-Erwin Großpietsch; Tanya A. Silayeva,Papers,,verfe2011.txt
+4,2011,paper,Fault Tolerant and Adaptive Path Planning for Mobile Robots Based on Health Signals,Raphael Maas; Erik Maehle,Papers,,verfe2011.txt
+4,2011,paper,Simulation of Clock Synchronization in Multi-Cluster FlexRay Systems,Mohamed Soubhi; Klaus Echtle,Papers,,verfe2011.txt
+4,2011,paper,A Parallel Fault-tolerant Routing Algorithm for Real-Time Media Transmission,Roman Messmer; Jörg Keller,Papers,,verfe2011.txt
+4,2011,paper,Qualitative Characterization of Quality of Service Interference between Virtual Machines,Ágnes Salánki; Imre Kocsis; András Pataricza; Zsolt Kocsis,Papers,,verfe2011.txt
+4,2011,paper,Layer-Centric Testing,Fevzi Belli; Nevin Güler; Michael Linschulte,Papers,,verfe2011.txt
+4,2011,paper,Software Reliability Assessment based on Operational Representativeness and Interaction Coverage,Matthias Meitner; Francesca Saglietti,Papers,,verfe2011.txt
+5,2012,session,Organizers,,,,verfe2012.txt
+5,2012,talk,Organizing committee,Jörg Henkel (organizer); Karl-Erwin Großpietsch (organizer),Organizers,,verfe2012.txt
+5,2012,session,Invited talks,,,,verfe2012.txt
+5,2012,invited,Invited talk,Mehdi B. Tahoori,Invited talks,,verfe2012.txt
+5,2012,session,Papers,,,,verfe2012.txt
+5,2012,paper,Fault Localization in NoCs by Timed Heartbeats,Bernhard Fechner; Arne Garbade; Sebastian Weis; Theo Ungerer,Papers,,verfe2012.txt
+5,2012,paper,Fail*: Towards a Versatile Fault Injection Experiment Framework,Horst Schirmeier; Martin Hoffmann; Rüdiger Kapitza; Daniel Lohmann; Olaf Spinczyk,Papers,,verfe2012.txt
+5,2012,paper,Correction of Faulty Signal Transmission for Resilient Designs of Signed-Digit Arithmetic,David Neuhäuser; Eberhard Zehendner,Papers,,verfe2012.txt
+5,2012,paper,Fault Tolerant and Adaptive Path Planning in Crowded Environments for Mobile Robots Based on Hazard Estimation via Health Signals,Raphael Maas; Erik Maehle,Papers,,verfe2012.txt
+5,2012,paper,ART Networks as Flexible Means to Implement Dependability Properties in Autonomous Systems,Karl-Erwin Großpietsch; Tanya A. Silayeva,Papers,,verfe2012.txt
+5,2012,paper,Model-based Testing of Autonomous Systems based on Coloured Petri Nets,Raimar Lill; Francesca Saglietti,Papers,,verfe2012.txt
+5,2012,paper,Hierarchical Self-repair in Heterogeneous Multi-core Systems by Means of a Software-based Reconfiguration,Sebastian Müller; Mario Schölzel; Heinrich Theodor Vierhaus,Papers,,verfe2012.txt
+5,2012,paper,Enhanced Reliability in Tiled Manycore Architectures through Transparent Task Relocation,Holm Rauchfuss; Thomas Wild; Andreas Herkersdorf,Papers,,verfe2012.txt
+5,2012,paper,Two-Way-Compiler: Additional Data Saving for Generating the Original Source Code of a Binary Program,Dennis Obermann; Josef Börcsök,Papers,,verfe2012.txt
+5,2012,paper,Verlässlichkeit bei Wiederverwendung von IT-Komponenten - zum Stand der Normungsaktivitäten,Fevzi Belli,Papers,,verfe2012.txt
+6,2013,session,Papers,,,,verfe2013.txt
+6,2013,paper,Hierarchical Dependability Models Based on Markov Chains,Martin Kohlík; Hana Kubátová,Papers,,verfe2013.txt
+6,2013,paper,Efficient Acknowledgement and Retransmission Techniques for Bus-Systems,Johannes Formann; Klaus Echtle,Papers,,verfe2013.txt
+6,2013,paper,Expressing validity estimates in smart sensor applications,Tino Brade; Jörg Kaiser; Sebastian Zug,Papers,,verfe2013.txt
+6,2013,paper,An Optimized Timing and Control Flow Checker for Hard Real-Time Systems,Julian Wolf; Theo Ungerer,Papers,,verfe2013.txt
+6,2013,paper,Adaptation of Coupling-Based Reliability Testing for Safety-Relevant Software,Matthias Meitner; Francesca Saglietti,Papers,,verfe2013.txt
+6,2013,paper,System for Radiation Testing of FPGAs,Tomas Vanat; Hana Kubátová,Papers,,verfe2013.txt
+6,2013,paper,Reliability Modeling of Fault-tolerant Storage System - Covering MDS-Codes and Regenerating Codes,Peter Sobe,Papers,,verfe2013.txt
+7,2014,session,Papers,,,,verfe2014.txt
+7,2014,paper,Temporal Separation for Hardware-Based I/O Virtualization for Mixed-Criticality Embedded Real-Time Systems Using PCIe SR-IOV,Daniel Münch; Michael Paulitsch; Andreas Herkersdorf,Papers,,verfe2014.txt
+7,2014,paper,Towards a Reliability-aware Design Flow for Kahn Process Networks on NoC-based Multiprocessors,Onur Derin; Leandro Fiorin,Papers,,verfe2014.txt
+7,2014,paper,Unstructured Membership Management for Byzantine Fault Tolerance in Clouds,JongBeom Lim; Daeyong Jung; Taeweon Suh; Heon-Chang Yu,Papers,,verfe2014.txt
+7,2014,paper,A Low-Latency DMR Architecture with Efficient Recovering Scheme Exploiting Simultaneously Copiable SRAM,Go Matsukawa; Yohei Nakata; Yuta Kimi; Yasuo Sugure; Masafumi Shimozawa; Shigeru Oho; Hiroshi Kawaguchi; Masahiko Yoshimoto,Papers,,verfe2014.txt
+8,2015,session,Papers,,,,verfe2015.txt
+8,2015,paper,An Efficient Single Round Signature Protected Message Exchange Agreement Protocol for Wireless Distributed Networks,Omar Bousbiba,Papers,,verfe2015.txt
+8,2015,paper,Cross-Layer Dependency Analysis for Safety-Critical Systems Design,Mischa Möstl; Rolf Ernst,Papers,,verfe2015.txt
+8,2015,paper,Model Checker-Based Delay Fault Testing of Sequential Circuits,Savas Takan; Berkin Guler; Tolga Ayav,Papers,,verfe2015.txt
+8,2015,paper,Error Detection Codes for Arbitrary Errors Modeled by Error Graphs,Günther Nieß; Thomas Kern; Michael Gössel,Papers,,verfe2015.txt
+8,2015,paper,Reliability Impact of Data Deduplication Techniques,Peter Sobe,Papers,,verfe2015.txt
+8,2015,paper,A Framework for Adaptive Software-Based Reliability in COTS Many-Core Processors,Mohammad Shadi Alhakeem; Peter Munk; Raphael Lisicki; Helge Parzyjegla; Gero Mühl,Papers,,verfe2015.txt
+8,2015,paper,Dependable Systems Modeling and Reliability Property Evaluation by Model Checking,Martin Größl,Papers,,verfe2015.txt
+8,2015,paper,Regular Expressions for Fault Handling in Sequential Circuits,Fevzi Belli,Papers,,verfe2015.txt
+9,2016,session,Papers,,,,verfe2016.txt
+9,2016,paper,Using Failure Semantics to Maintain Safety for Dynamic Composed Systems,Georg Jäger; Tino Brade; Sebastian Zug,Papers,,verfe2016.txt
+9,2016,paper,FABAN – Fault-Tolerant Atomic Broadcast and Agreement in Bridge-Connected Networks,Klaus Echtle; Valentin Fitz,Papers,,verfe2016.txt
+9,2016,paper,A Fast Byzantine Fault-Tolerant Diagnostic Agreement Protocol for Synchronous Distributed Systems,Omar Bousbiba; Klaus Echtle,Papers,,verfe2016.txt
+9,2016,paper,Combination of Data Deduplication and Redundancy Techniques in Distributed Systems,Peter Sobe,Papers,,verfe2016.txt
+9,2016,paper,Enhancing Nanosatellite Dependability Through Autonomous Chip-Level Debug Capabilities,Christian M. Fuchs; Nikolaus Dafinger; Martin Langer; Carsten Trinitis,Papers,,verfe2016.txt
+10,2018,session,Organizers,,,,verfe2018.txt
+10,2018,talk,Organizing committee,Bernhard Fechner (organizer); Karl-Erwin Großpietsch (organizer),Organizers,,verfe2018.txt
+10,2018,session,Papers,,,,verfe2018.txt
+10,2018,paper,General Extension of FABAN and a Topology-based Approach to tolerate any Number of Faults,Valentin Fitz; Klaus Echtle,Papers,,verfe2018.txt
+10,2018,paper,Detection of Wrongly Directed Messages by Efficient Fault-Tolerance Signatures,Klaus Echtle,Papers,,verfe2018.txt
+10,2018,paper,Model-based Security Engineering for Secure Systems Development,Armin Lunkeit; Hartmut Pohl,Papers,,verfe2018.txt
+10,2018,paper,Applying the Ideal Testing Framework to HDL Programs,Onur Kilincceker; Ercument Turk; Moharram Challenger; Fevzi Belli,Papers,,verfe2018.txt
+10,2018,paper,Compressed Low-rate Codes for Failure-tolerant Distributed Storage,Peter Sobe,Papers,,verfe2018.txt
+11,2019,session,Papers,,,,verfe2019.txt
+11,2019,paper,Non-Arbitrary Keys of Fault-Tolerance Signatures,Klaus Echtle,Papers,,verfe2019.txt
+11,2019,paper,Dealing with Hardware Faults in Energy-Efficient Static Schedules of Multi-Variant Programs on Heterogeneous Platforms,Jörg Keller; Christoph Kessler,Papers,,verfe2019.txt
+11,2019,paper,Software-Fault Injection in Source Code with Clang,Ulrich Thomas Gabor; Daniel Ferdinand Siegert; Olaf Spinczyk,Papers,,verfe2019.txt
+12,2021,session,Papers,,,,verfe2021.txt
+12,2021,paper,BCH 2-Bit and 3-Bit Error Correction with Fast Multi-Bit Error Detection,Christian Schulz-Hanke,Papers,,verfe2021.txt
+12,2021,paper,Evaluating Soft Error Mitigation Trade-offs During Early Design Stages,Hao Qiu; Bor-Tyng Lin; Semiu A. Olowogemo; William H. Robinson; Daniel B. Limbrick,Papers,,verfe2021.txt
+13,2023,session,Papers,,,,verfe2023.txt
+13,2023,paper,Error Codes in and for Network Steganography,Jörg Keller; Saskia Langsdorf,Papers,,verfe2023.txt
+13,2023,paper,Modified Cross Parity Codes for Adjacent Double Error Correction,Georg Duchrau; Michael Gössel,Papers,,verfe2023.txt
+14,2024,session,Papers,,,,verfe2024.txt
+14,2024,paper,Software-Based Erasure-Tolerant Coding with Buffering and Compression,Peter Sobe,Papers,,verfe2024.txt
+14,2024,paper,Determination of Optimal H-Matrices for 2-Bit Error Correcting Codes,Alexander Benedict Behrens; Michael Gössel,Papers,,verfe2024.txt

@@ -1,0 +1,11 @@
+# FORMUS3IC 2018 (3rd FORMUS3IC), held with ARCS 2018
+# source: https://www.vde-verlag.de/books/454559/arcs-2018.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dietmar Fey {Dietmar Fey Dblpajxehch} [organizer]; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg} [organizer]
+@session Papers | 
+Reverse Engineering the Timing Parameters of the I/O-System in Microcontrollers | Georg Seifert {Georg Seifert Dblpcagxbbhg}; Sebastian Hiergeist {Sebastian Hiergeist Dblpcbhxgjic}
+Work-in-Progress: Real-Time Scheduling of Parallel Applications with Gang Scheduling | Tobias Langer {Tobias Langer Dblpchbxgbbd}; Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Michael Schmid {Michael Schmid Dblpbbixhgeeyc}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Parallel Active Object Pattern | Michael Schmid {Michael Schmid Dblpbbixhgeeyc}; Tobias Langer {Tobias Langer Dblpchbxgbbd}; Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+PyFI - Fault Injection Platform for Real Hardware | Lukas Osinski {Lukas Osinski Dblpceaxhhjb}; Tobias Langer {Tobias Langer Dblpchbxgbbd}; Michael Schmid {Michael Schmid Dblpbbixhgeeyc}; Jürgen Mottok {Jürgen Mottok Dblpbgxgijg}
+Latency Measurements for an Emulation Platform on Autonomous Driving Platform NVIDIA Drive PX2 | Christian Widerspick; Wolfgang Bauer {Wolfgang Bauer Dblpagxdcdf}; Dietmar Fey {Dietmar Fey Dblpajxehch}

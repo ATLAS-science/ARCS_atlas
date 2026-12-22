@@ -1,0 +1,34 @@
+# ARCS 2017
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://lists.mcs.anl.gov/pipermail/hpc-announce/2017-March/003574.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 19 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Exploring New Worlds: The Rosetta/Philae Mission and its Challenges to Computer Architecture | Stephan Ulamec
+@keynote ARM HPC: Supercomputing on a Lower Power Budget | Chris Goodyer
+@keynote Parallel Heterogeneous Node Programming: A Work in Progress | Barbara M. Chapman {Barbara M. Chapman Dblpcxbarbaramchapman}
+@session Resilience | 
+Effectiveness of Software-Based Hardening for Radiation-Induced Soft Errors in Real-Time Operating Systems | Thiago Santini {Thiago Santini Dblpbcjxhgha}; Christoph Borchert {Christoph Borchert Dblpbbgxaged}; Christian Dietrich {Christian Dietrich Dblpdaxfjfgyb}; Horst Schirmeier {Horst Schirmeier Dblpfexggh}; Martin Hoffmann {Martin Hoffmann Dblpjjxehgayb}; Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}; Daniel Lohmann {Daniel Lohmann Dblpfhxigd}; Flávio Rech Wagner {Flávio Rech Wagner Dblprxflaviorechwagner}; Paolo Rech {Paolo Rech Dblpgexfdea}
+Fault-Tolerant Execution on COTS Multi-core Processors with Hardware Transactional Memory Support | Florian Haas {Florian Haas Dblpbfhxjabb}; Sebastian Weis {Sebastian Weis Dblpbhxjdhi}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}; Gilles Pokam {Gilles Pokam Dblphixdbjg}; Youfeng Wu {Youfeng Wu Dblpbexdbi}
+@session Accelerators | 
+OpenCL-Based 6D-Vision on Heterogeneous System on Chips | Michael Bromberger {Michael Bromberger Dblpbdexcjif}; Steffen Ehrle {Steffen Ehrle Dblpbjfxidac}; Michael Scharrer {Michael Scharrer Dblpbjfxicib}; Lukas Erlinghagen {Lukas Erlinghagen Dblpbjfxicji}; Jens Schick {Jens Schick Dblpbjfxidci}
+Hardware-Accelerated Radix-Tree Based String Sorting for Big Data Applications | Christopher Blochwitz {Christopher Blochwitz Dblpbghxfigb}; Julian Wolff {Julian Wolff Dblpbjfxicie}; Jan Moritz Joseph {Jan Moritz Joseph Dblpbejxcffe}; Stefan Werner {Stefan Werner Dblpehxghbyc}; Dennis Heinrich {Dennis Heinrich Dblpbfgxcdjc}; Sven Groppe {Sven Groppe Dblpgxsvengroppe}; Thilo Pionteck {Thilo Pionteck Dblpfcxifb}
+Boosting Java Performance Using GPGPUs | James Clarkson {James Clarkson Dblpbghxedfj}; Christos Kotselidis {Christos Kotselidis Dblpbgxehag}; Gavin Brown {Gavin Brown Dblpjdxcafhyb}; Mikel Luján {Mikel Luján Dblpdcxdbac}
+@session Performance | 
+A Low Noise Unikernel for Extrem-Scale Systems | Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Simon Pickartz {Simon Pickartz Dblpbcbxdjji}; Jens Breitbart {Jens Breitbart Dblpdjxhedg}
+A New Approach to Detecting Execution Phases Using Performance Monitoring Counters | Saman Khoshbakht {Saman Khoshbakht Dblpgfxdaa}; Nikitas Dimopoulos {Nikitas Dimopoulos Dblpjdxcffi}
+@session Memory systems | 
+Adaptive and Scalable Predictive Page Policies for High Core-Count Server CPUs | Tameesh Suri {Tameesh Suri Dblpgixbdhg}; Aneesh Aggarwal {Aneesh Aggarwal Dblphcxebic}
+A Method for Fast Evaluation of Sharing Set Management Strategies in Cache Coherence Protocols | Julie Dumas {Julie Dumas Dblpbjfxicjb}; Eric Guthmuller {Eric Guthmuller Dblpbbjxdhba}; César Fuguet Tortolero {César Fuguet Tortolero Dblpbicxdjie}; Frédéric Pétrot {Frédéric Pétrot Dblpebxbaah}
+HBM-Resident Prefetching for Heterogeneous Memory System | Mahzabeen Islam {Mahzabeen Islam Dblpbffxejea}; Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}; Mitesh R. Meswani {Mitesh R. Meswani Dblphjxjjgj}; Soumik Banerjee {Soumik Banerjee Dblpbihxicje}; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}
+@session Parallelism and many-core | 
+Reduced Complexity Many-Core: Timing Predictability Due to Message-Passing | Jörg Mische {Jörg Mische Dblpaexgff}; Martin Frieb {Martin Frieb Dblpbiexabcd}; Alexander Stegmeier {Alexander Stegmeier Dblpbiexaedd}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Parallel Forwarding for Efficient Bandwidth Utilization in Networks-on-Chip | Elham Momenzadeh {Elham Momenzadeh Dblpbjfxidcb}; Mehdi Modarressi {Mehdi Modarressi Dblpicxfcei}; Abbas Mazloumi {Abbas Mazloumi Dblpbgbxaiie}; Masoud Daneshtalab {Masoud Daneshtalab Dblpfdxhhb}
+PLSS: A Scheduler for Multi-core Embedded Systems | Solomon Abera {Solomon Abera Dblpbjfxidbc}; M. Balakrishnan {M. Balakrishnan Dblpcexeich}; Anshul Kumar {Anshul Kumar Dblpajxfbag}
+Exploring ILP and TLP on a Polymorphic VLIW Processor | Anthony Brandon {Anthony Brandon Dblpeaxjadf}; Joost Hoozemans {Joost Hoozemans Dblpbhdxijge}; Jeroen van Straten {Jeroen van Straten Dblpbhfxegaj}; Stephan Wong {Stephan Wong Dblpbcxebec}
+@session Scheduling | 
+Scheduling of Datacompression on Distributed Systems with Time- and Event-Triggered Messages | Damian Ludwig {Damian Ludwig Dblpbjfxidbb}; Roman Obermaisser {Roman Obermaisser Dblpgexbbac}
+Semi-partitioned Mixed-Criticality Scheduling | Muhammad Ali Awan {Muhammad Ali Awan Dblpbbfxgfaj}; Konstantinos Bletsas {Konstantinos Bletsas Dblpagxchia}; Pedro F. Souto {Pedro F. Souto Dblpehxbhei}; Eduardo Tovar {Eduardo Tovar Dblptxeduardotovar}
+@session Power/energy | 
+DVFS Space Exploration in Power Constrained Processing-in-Memory Systems | Marko Scrbak {Marko Scrbak Dblpbffxejga}; Joseph L. Greathouse {Joseph L. Greathouse Dblpbfxcaab}; Nuwan Jayasena {Nuwan Jayasena Dblpbfxbijc}; Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}
+Reducing Data Center Resource Over-Provisioning Through Dynamic Load Management for Virtualized Network Functions | Andreas Oeldemann {Andreas Oeldemann Dblpbhaxafbb}; Thomas Wild {Thomas Wild Dblpbfxehgg}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Dynamic Power Management in a Heterogeneous Processor Architecture | Frehiwot Melak Arega {Frehiwot Melak Arega Dblpbjfxicjj}; Markus Hähnel {Markus Hähnel Dblpbcfxiacf}; Waltenegus Dargie {Waltenegus Dargie Dblphjxddgd}

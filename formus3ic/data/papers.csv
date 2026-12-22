@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,formus3ic2016.txt
+1,2016,talk,Organizing committee,Dietmar Fey (organizer); Jürgen Mottok (organizer),Organizers,,formus3ic2016.txt
+1,2016,session,Papers,,,,formus3ic2016.txt
+1,2016,paper,Fault-tolerant FCC Architecture for future UAV systems based on COTS SoC,Sebastian Hiergeist; Florian Holzapfel,Papers,,formus3ic2016.txt
+1,2016,paper,Distributed Multi-Core Development in the Automotive Domain – A Practical Comparison of ASAM MDX vs. AUTOSAR vs. AMALTHEA,Andreas Sailer; Stefan Schmidhuber; Maximilian Hempe; Michael Deubzer; Jürgen Mottok,Papers,,formus3ic2016.txt
+1,2016,paper,How to Speed up Embedded Multi-core Systems Using Locality Conscious Array Distribution for Loop Parallelization,Niklas Hehenkamp; Remko van Wagensveld; Dominik Schönwetter; Christian Facchi; Ulrich Margull; Dietmar Fey; Ralph Mader,Papers,,formus3ic2016.txt
+1,2016,paper,Certification of Microcontroller based Safety-Critical Avionics,Andreas Schwierz; Florian Holzapfel,Papers,,formus3ic2016.txt
+1,2016,paper,I/O Subsystem Interference and Possible Mitigation or Avoidance,Georg Seifert,Papers,,formus3ic2016.txt
+1,2016,paper,Models for Dependable Heterogeneous Multi- and Many-Core System Software Design Revisited,Tobias Wägemann; Tobias Langer; Jürgen Mottok; Lukas Osinski; Friedhelm Stappert; Ramin Tavakoli Kolagari,Papers,,formus3ic2016.txt
+2,2017,session,Organizers,,,,formus3ic2017.txt
+2,2017,talk,Organizing committee,Dietmar Fey (organizer); Jürgen Mottok (organizer),Organizers,,formus3ic2017.txt
+2,2017,session,Papers,,,,formus3ic2017.txt
+2,2017,paper,Evaluation of a Processor Simulator Exemplified by a Radar Processing Algorithm,Sebastian Rachuj; Christian Hartmann; Dietmar Fey,Papers,,formus3ic2017.txt
+2,2017,paper,Massive Parallelization of Real-World Automotive Real-Time Software by GPGPU,Christoph Hartmann; Ulrich Margull; Ralph Mader; Lothar Michel; Christos Ebert,Papers,,formus3ic2017.txt
+2,2017,paper,A Survey of Parallel Hard-Real Time Scheduling on Task Models and Scheduling Approaches,Tobias Langer; Lukas Osinski; Jürgen Mottok,Papers,,formus3ic2017.txt
+2,2017,paper,A survey of fault tolerance approaches on different architecture levels,Lukas Osinski; Tobias Langer; Jürgen Mottok,Papers,,formus3ic2017.txt
+2,2017,paper,Performance and Freedom From Interference - a contradiction in embedded automotive multi-core applications?,Andre Goebel; Ralph Mader; Ovidiu Tripon,Papers,,formus3ic2017.txt
+2,2017,paper,A Methodology to Estimate the Energy Consumption and Processing Time for Image Processing Algorithms in Advanced Driver Assistance Systems,Christian Hartmann; Christian Widerspick; Dietmar Fey,Papers,,formus3ic2017.txt
+2,2017,paper,Estimation of Time Behavior of Selected Autonomous Driving Algorithms using GPGPU-Sim,Christian Widerspick; Christian Hartmann; Dietmar Fey,Papers,,formus3ic2017.txt
+3,2018,session,Organizers,,,,formus3ic2018.txt
+3,2018,talk,Organizing committee,Dietmar Fey (organizer); Jürgen Mottok (organizer),Organizers,,formus3ic2018.txt
+3,2018,session,Papers,,,,formus3ic2018.txt
+3,2018,paper,Reverse Engineering the Timing Parameters of the I/O-System in Microcontrollers,Georg Seifert; Sebastian Hiergeist,Papers,,formus3ic2018.txt
+3,2018,paper,Work-in-Progress: Real-Time Scheduling of Parallel Applications with Gang Scheduling,Tobias Langer; Lukas Osinski; Michael Schmid; Jürgen Mottok,Papers,,formus3ic2018.txt
+3,2018,paper,Parallel Active Object Pattern,Michael Schmid; Tobias Langer; Lukas Osinski; Jürgen Mottok,Papers,,formus3ic2018.txt
+3,2018,paper,PyFI - Fault Injection Platform for Real Hardware,Lukas Osinski; Tobias Langer; Michael Schmid; Jürgen Mottok,Papers,,formus3ic2018.txt
+3,2018,paper,Latency Measurements for an Emulation Platform on Autonomous Driving Platform NVIDIA Drive PX2,Christian Widerspick; Wolfgang Bauer; Dietmar Fey,Papers,,formus3ic2018.txt
+4,2019,session,Organizers,,,,formus3ic2019.txt
+4,2019,talk,Organizing committee,Dietmar Fey (organizer); Jürgen Mottok (organizer),Organizers,,formus3ic2019.txt
+4,2019,session,Papers,,,,formus3ic2019.txt
+4,2019,paper,Semantic Synergy Exploration in Interface Description Models of Heterogeneous Vehicle Frameworks: Towards Automotive Meta Interface Description Model,Sangita De; Michael Niklas; Jürgen Mottok; Premek Brada,Papers,,formus3ic2019.txt
+4,2019,paper,Measuring Safety Critical Latency Sources using Linux Kernel eBPF Tracing,Ludwig Thomeczek; Andreas Attenberger; Johannes Kolb; Václav Matoušek; Jürgen Mottok,Papers,,formus3ic2019.txt
+4,2019,paper,On Solving Task Allocation and Schedule Generation for Time-Triggered LET Systems using Constraint Programming,Erjola Lalo; Raphael Weber; Andreas Sailer; Jürgen Mottok; Christian Siemers,Papers,,formus3ic2019.txt
+4,2019,paper,Identification of WCET Analysis Parameters for Asynchronous I/O Processing in MCUs,Georg Seifert; Andreas Schwierz,Papers,,formus3ic2019.txt
+4,2019,paper,Utilizing PYNQ for Accelerating Image Processing Functions in ADAS Applications,Konrad Häublein; Wolfgang Brückner; Steffen Vaas; Sebastian Rachuj; Marc Reichenbach; Dietmar Fey,Papers,,formus3ic2019.txt
+4,2019,paper,Work in Progress: Security Analysis for Safety-critical Systems: Smart Grid and IoT,Katrin Neubauer; Sebastian Fischer; Rudolf Hackenberg,Papers,,formus3ic2019.txt
+4,2019,paper,Towards Key Management Challenges in the Smart Grid,Sebastian Renner; Jürgen Mottok,Papers,,formus3ic2019.txt
+4,2019,paper,Parallel Programming in Real-Time Systems,Michael Schmid; Florian Fritz; Jürgen Mottok,Papers,,formus3ic2019.txt
+4,2019,paper,Control Flow Errors: A Discussion of Different Injection Strategies,Lukas Osinski; Jürgen Mottok,Papers,,formus3ic2019.txt
+4,2019,paper,Evaluating HSA-Compatible Heterogeneous Systems for ADAS Applications,Wolfgang Bauer; Philipp Holzinger; Sebastian Rachuj; Konrad Häublein; Marc Reichenbach; Dietmar Fey,Papers,,formus3ic2019.txt
+4,2019,paper,Synchronization Techniques for Parallel Redundant Execution of Applications,Christian Nagengast; Lukas Osinski; Jürgen Mottok,Papers,,formus3ic2019.txt
+4,2019,paper,Software-Based Triple Modular Redundancy with Fault-Tolerant Replicated Voters,Kerstin Weiherer; Lukas Osinski; Jürgen Mottok,Papers,,formus3ic2019.txt
+4,2019,paper,A Measure of Confidence of Artificial Neural Network Classifiers,Andreas Gschossmann; Simon Jobst; Jürgen Mottok; Rudolf Bierl,Papers,,formus3ic2019.txt
+5,2020,session,Organizers,,,,formus3ic2020.txt
+5,2020,talk,Organizing committee,Dietmar Fey (organizer); Jürgen Mottok (organizer),Organizers,,formus3ic2020.txt
+5,2020,session,Papers,,,,formus3ic2020.txt
+5,2020,paper,"Scalable, Decentralized Battery Management System Based on Self-organizing Nodes",Andrea Reindl; Hans Meier; Michael Niemetz,Papers,,formus3ic2020.txt
+5,2020,paper,Security Improvements by Separating the Cryptographic Protocol from the Network Stack onto a Multi-MCU Architecture,Tobias Frauenschläger; Sebastian Renner; Jürgen Mottok,Papers,,formus3ic2020.txt
+5,2020,paper,Equally Distributed Bus-Communication Access Rights for Inter MCU Communication Using Multimaster SPI,Manuel Dentgen; Sebastian Renner; Jürgen Mottok,Papers,,formus3ic2020.txt
+5,2020,paper,Accelerating Real-Time Applications with Predictable Work-Stealing,Florian Fritz; Michael Schmid; Jürgen Mottok,Papers,,formus3ic2020.txt

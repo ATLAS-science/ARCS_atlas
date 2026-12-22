@@ -1,0 +1,11 @@
+# One row per programme item of Regular Fabrics Workshop. Read by tools/import_items.py.
+year	kind	title	people	source
+2011	session	Papers		http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+2011	paper	SYNAPTIC Project: Regularity Applied to Enhance Manufacturability and Yield at Several Abstraction Levels	Martin Elhøj#129/7574;André Inácio Reis#29/1197;Renato P. Ribas#75/4916;Fabrizio Ferrandi#93/6703;Christian Pilato#28/2305;Francesc Moll#27/5846;Miguel Miranda#99/7646;Petr Dobrovolný#64/2246;Nigel Woolaway#129/7478;Arnaud Grasset#84/6092;Philippe Bonnot#88/2055;Giuseppe Desoli#34/6291;Davide Pandini#70/136	https://dblp.org/rec/conf/arcs/ElhojRRFPMMDWGBDP11
+2011	paper	Compact and Testable Circuits for Regular Functions	Anna Bernasconi#25/929;Valentina Ciriani#c/ValentinaCiriani	https://dblp.org/rec/conf/arcs/BernasconiC11
+2011	paper	Variability Aware Sub-Wavelength Lithography Characterization for Robust SRAM Design	Petr Dobrovolný#64/2246;Miguel Miranda#99/7646;Paul Zuber#04/6344	https://dblp.org/rec/conf/arcs/DobrovolnyMZ11
+2011	paper	Definition of a Regular and Configurable SIMD Architecture for Image Processing Accelerators	Arnaud Grasset#84/6092;Christophe Clienti#67/5140;Philippe Bonnot#88/2055	https://dblp.org/rec/conf/arcs/GrassetCB11
+2011	paper	Design Guidelines towards Compact Litho-Friendly Regular cells	Sergio Gómez#75/6382;Francesc Moll#27/5846;Antonio Rubio#55/6767;Martin Elhøj#129/7574;Guilherme Schlinker#129/7260;Nigel Woolaway#129/7478	https://dblp.org/rec/conf/arcs/GomezMRESW11
+2011	paper	Evaluating Static CMOS Complex Cells in Technology Mapping	Christian Pilato#28/2305;Fabrizio Ferrandi#93/6703;Davide Pandini#70/136	https://dblp.org/rec/conf/arcs/PilatoFP11
+2011	paper	Constructive AIG optimization through functional composition	Thiago Figueiro#76/9611;Renato P. Ribas#75/4916;André Inácio Reis#29/1197	https://dblp.org/rec/conf/arcs/FigueiroRR11
+2011	paper	Transistor Sizing Analysis of Regular Fabrics	Felipe S. Marranghello#47/10504;Vinícius Dal Bem#99/8270;André Inácio Reis#29/1197;Renato P. Ribas#75/4916;Francesc Moll#27/5846	https://dblp.org/rec/conf/arcs/MarranghelloBRRM11

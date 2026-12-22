@@ -1,0 +1,27 @@
+# ARCS 2021
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# shown in the atlas of the workshop VERFE: BCH 2-Bit and 3-Bit Error Correction with Fast Multi-Bit Error Detection
+# shown in the atlas of the workshop VERFE: Evaluating Soft Error Mitigation Trade-offs During Early Design Stages
+# programme: https://arcs-conference.org/history/arcs-2021 (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 12 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Opening | Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}; Thilo Pionteck {Thilo Pionteck Dblpfcxifb}; Lars Bauer {Lars Bauer Dblpffxcbaa}
+@session Keynotes | 
+@keynote The Cambrian Explosion in Architecture – Are We "There" Yet? | Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}
+@keynote Brain Inspired Computing | Johannes Schemmel {Johannes Schemmel Dblpjdxeigg}
+@session Memory Optimizations | 
+Locality: The 3rd Wall and the Need for Innovation in Parallel Architectures | Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}; Brian A. Page {Brian A. Page Dblpccjxcdjf}
+Static Extraction of Memory Access Profiles for Multi-core Interference Analysis of Real-Time Tasks | Thomas Carle {Thomas Carle Dblpbegxcije}; Hugues Cassé {Hugues Cassé Dblpegxffie}
+Transparent Resilience for Approximate DRAM | João Fabrício Filho {João Fabrício Filho Dblpbibxbdia}; Isaías B. Felzmann {Isaías B. Felzmann Dblpcdgxdjcf}; Lucas Francisco Wanner {Lucas Francisco Wanner Dblpwxlucasfranciscowanner}
+@session Heterogeneous Computing | 
+Automatic Mapping of Parallel Pattern-Based Algorithms on Heterogeneous Architectures | Lukas Trümper {Lukas Trümper Dblpcjhxdahc}; Julian Miller {Julian Miller Dblpbihxagib}; Christian Terboven {Christian Terboven Dblpjjxgjbj}; Matthias S. Müller {Matthias S. Müller Dblpbdxbiai}
+Assessing and Improving the Suitability of Model-Based Design for GPU-Accelerated Railway Control Systems | Alejandro J. Calderón {Alejandro J. Calderón Dblpcfixgded}; Leonidas Kosmidis {Leonidas Kosmidis Dblpbbixaibi}; Carlos F. Nicolás {Carlos F. Nicolás Dblpigxjcad}; Javier de Lasala {Javier de Lasala Dblpcjhxdjja}; Ion Larrañaga {Ion Larrañaga Dblpcjhxdbfe}
+DRT: A Lightweight Runtime for Developing Benchmarks for a Dataflow Execution Model | Roberto Giorgi {Roberto Giorgi Dblpdgxchhd}; Marco Procaccini {Marco Procaccini Dblpcdhxicie}; Amin Sahebi {Amin Sahebi Dblpchdxceha}
+@session Instruction Set Transformations | 
+Performance Gain of a Data Flow Oriented ISA as Replacement for Java Bytecode | Alexander Schwarz {Alexander Schwarz Dblphfxhd}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+Towards Transparent Dynamic Binary Translation from RISC-V to a CGRA | Ramon Wirsch {Ramon Wirsch Dblpcjhxeaej}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+@session Organic Computing | 
+An Organic Computing System for Automated Testing | Lukas Rosenbauer {Lukas Rosenbauer Dblpcfixegfe}; David Pätzel {David Pätzel Dblpcccxgbic}; Anthony Stein {Anthony Stein Dblpbegxficf}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Evaluating a Priority-Based Task Distribution Strategy for an Artificial Hormone System | Eric Hutter {Eric Hutter Dblpceexhcge}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+@session Low Power Design | 
+Streamlining the OpenMP Programming Model on Ultra-Low-Power Multi-core MCUs | Fabio Montagna {Fabio Montagna Dblpccbxcieg}; Giuseppe Tagliavini {Giuseppe Tagliavini Dblpaixjjch}; Davide Rossi {Davide Rossi Dblpedxcibfyb}; Angelo Garofalo {Angelo Garofalo Dblpceixcjag}; Luca Benini {Luca Benini Dblpbxlucabenini}
+Energy Efficient Power-Management for Out-of-Order Processors Using Cyclic Power-Gating | William B. Toms {William B. Toms Dblpjgxhda}; John Goodacre {John Goodacre Dblpbixehacyb}; Mikel Luján {Mikel Luján Dblpdcxdbac}

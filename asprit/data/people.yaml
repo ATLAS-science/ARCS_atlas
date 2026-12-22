@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:akira-fukuda-dblpcbxghac, dblp: "21/6702"}
+  - {id: name:anda-ignat-dblpefxbbaae, dblp: "45/11004"}
+  - {id: name:claudia-stockhausen-dblpcexbbaae, dblp: "24/11004"}
+  - {id: name:daniel-schiffner-dblpfhxbbaae, dblp: "57/11004"}
+  - {id: name:dennis-wehrle-dblpibxicjb, dblp: "81/8291"}
+  - {id: name:detlef-kromker-dblpcaxbbag, dblp: "20/1106"}
+  - {id: name:dirk-von-suchodoletz-dblpgjxejjb, dblp: "69/4991"}
+  - {id: name:george-moldovan-dblpgdxbbaae, dblp: "63/11004"}
+  - {id: name:jan-schafer-dblpejxeejf, dblp: "49/4495"}
+  - {id: name:jan-schafer-dblpejxeejfyb, dblp: "49/4495-1"}
+  - {id: name:johannes-luderschmidt-dblpccxbaedd, dblp: "22/10433"}
+  - {id: name:katharina-reitz-dblpfaxbbaae, dblp: "50/11004"}
+  - {id: name:klaus-rechert-dblpiaxded, dblp: "80/343"}
+  - {id: name:konrad-meier-dblpecxdedg, dblp: "42/3436"}
+  - {id: name:matthias-pfeiffer-dblphexbbaae, dblp: "74/11004"}
+  - {id: name:nadia-haubner-dblpigxbbaae, dblp: "86/11004"}
+  - {id: name:norihiko-yoshida-dblpdixgigc, dblp: "38/6862"}
+  - {id: name:noriko-matsumoto-dblphdxeedj, dblp: "73/4439"}
+  - {id: name:ralf-dorner-dblpjfxgfbg, dblp: "95/6516"}
+  - {id: name:reinhold-kroger-dblpfdxcjad, dblp: "53/2903"}
+  - {id: name:richard-m-zahoransky-dblpejxbbaae, dblp: "49/11004"}
+  - {id: name:sebastian-schmitt-dblpcdxbbaae, dblp: "23/11004"}
+  - {id: name:shigeaki-tagashira-dblphhxfggj, dblp: "77/5669"}
+  - {id: name:simon-lehmann-dblpcgxhfhc, dblp: "26/7572"}
+  - {id: name:simone-meixler-dblphgxjhbe, dblp: "76/9714"}
+  - {id: name:tatsuya-abe-dblpgcxgfjeyc, dblp: "62/6594-2"}
+  - {id: name:tomohiro-iwamoto-dblphcxbbaae, dblp: "72/11004"}
+  - {id: name:toshihiko-shimokawa-dblpaixfjic, dblp: "08/5982"}
+  - {id: name:ulrich-schwanecke-dblpjdxeach, dblp: "93/4027"}
+  - {id: name:uwe-brinkschulte-dblpafxddjg, dblp: "05/3396"}
+  - {id: name:yuko-kamiya-dblphcxdbbf, dblp: "72/3115"}
+  - {id: name:yuta-miyauchi-dblpfdxjfce, dblp: "53/9524"}
+  - {id: name:yutaka-arakawa-dblpacxgbdj, dblp: "02/6139"}

@@ -1,0 +1,37 @@
+# ARCS 2012
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: http://arcs2012.tum.de/arcs2012/program.php (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 20 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes | 
+@keynote Computing Systems Research Challenges Ahead: The HiPEAC Vision 2011/2012 | Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+@keynote Learning from experimental silicon like the SCC | Sebastian Steibl {Sebastian Steibl Dblpibxgbef}
+@keynote Restoring Computing's former Glory | David I. August {David I. August Dblpbjxfacf}
+@session Robustness and Fault Tolerance | Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Classification-Based Improvement of Application Robustness and Quality of Service in Probabilistic Computer Systems | Andreas Heinig {Andreas Heinig Dblphdxgeja}; Vincent John Mooney {Vincent John Mooney Dblpmxvincentjohnmooneyiii}; Florian Schmoll {Florian Schmoll Dblpcexjdfa}; Peter Marwedel {Peter Marwedel Dblpmxpetermarwedel}; Krishna V. Palem {Krishna V. Palem Dblpebxeeei}; Michael Engel {Michael Engel Dblpejxiih}
+A Case Study on Error Resilient Architectures for Wireless Communication | Christian Brehm {Christian Brehm Dblpgcxgffb}; Matthias May {Matthias May Dblpjexgbdiyb}; Christina Gimmler {Christina Gimmler Dblpjfxiiga}; Norbert Wehn {Norbert Wehn Dblpeixgjia}
+Using Dynamic Task Level Redundancy for OpenMP Fault Tolerance | Oussama Tahan {Oussama Tahan Dblpjixbajch}; Mohamed Shawky {Mohamed Shawky Dblpfbxfice}
+@session Power Aware Processing | William Fornaciari {William Fornaciari Dblpbgxejej}
+A Very Fast and Quasi-accurate Power-State-Based System-Level Power Modeling Methodology | Yang Xu {Yang Xu Dblpgbxdjagybj}; Rafael Rosales {Rafael Rosales Dblpijxbaefj}; Bo Wang {Bo Wang Dblphcxgibbyba}; Martin Streubühr {Martin Streubühr Dblpifxcgfj}; Ralph Hasholzner {Ralph Hasholzner Dblphgxbaefj}; Christian Haubelt {Christian Haubelt Dblpdhxgifj}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Static Task Mapping for Tiled Chip Multiprocessors with Multiple Voltage Islands | Nikita Nikitin {Nikita Nikitin Dblpchxidfi}; Jordi Cortadella {Jordi Cortadella Dblpjixcja}
+An Architecture for Power Management in Automotive Systems | Andreas Barthels {Andreas Barthels Dblpjixdcga}; Joachim Fröschl {Joachim Fröschl Dblpeexbaaba}; Hans-Ulrich Michel {Hans-Ulrich Michel Dblphhxbaaaj}; Uwe Baumgarten {Uwe Baumgarten Dblpbdxbbjg}
+@session Parallel Processing | Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Invasive MPI on Intel's Single-Chip Cloud Computer | Isaías A. Comprés Ureña {Isaías A. Comprés Ureña Dblpiaxbabaf}; Michael Riepen {Michael Riepen Dblphjxjbde}; Michael Konow {Michael Konow Dblpbbxfde}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+A Low-Overhead Heuristic for Mixed Workload Resource Partitioning in Cluster-Based Architectures | Davide Zoni {Davide Zoni Dblpfdxbajch}; Patrick Bellasi {Patrick Bellasi Dblpbhxhdfg}; William Fornaciari {William Fornaciari Dblpbgxejej}
+Deterministic Execution Model on COTS Hardware | Frédéric Boniol {Frédéric Boniol Dblpdexbdb}; Hugues Cassé {Hugues Cassé Dblpegxffie}; Eric Noulard {Eric Noulard Dblpcbxfebg}; Claire Pagetti {Claire Pagetti Dblpidxgdjb}
+@session Processor Cores | Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Design Principles for Synthesizable Processor Cores | Pascal Schleuniger {Pascal Schleuniger Dblpfcxhjbe}; Sally A. McKee {Sally A. McKee Dblpmxsallyamckee}; Sven Karlsson {Sven Karlsson Dblpbdxgfa}
+HPC Performance Domains on Multi-core Processors with Virtualization | Panayiotis Petrides {Panayiotis Petrides Dblpadxidfe}; George Nicolaides {George Nicolaides Dblpeexbajch}; Pedro Trancoso {Pedro Trancoso Dblpgjxdef}
+A Generic and Non-intrusive Profiling Methodology for SystemC Multi-core Platform Simulation Models | Jens Brandenburg {Jens Brandenburg Dblpaaxjdfa}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
+@session Optimization | Olaf Spinczyk {Olaf Spinczyk Dblpsxolafspinczyk}
+Dynamic Task-Scheduling and Resource Management for GPU Accelerators in Medical Imaging | Richard Membarth {Richard Membarth Dblpeexhbic}; Jan-Hugo Lupp {Jan-Hugo Lupp Dblpccxbaeea}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Mario Körner {Mario Körner Dblphaxjbed}; Wieland Eckert {Wieland Eckert Dblpchxccc}
+An Approach for Performance Estimation of Hybrid Systems with FPGAs and GPUs as Coprocessors | Volker Hampel {Volker Hampel Dblpaexcbgh}; Thilo Pionteck {Thilo Pionteck Dblpfcxifb}; Erik Maehle {Erik Maehle Dblpfhxehef}
+Work Stealing Strategies for Parallel Stream Processing in Soft Real-Time Systems | Sebastian Mattheis {Sebastian Mattheis Dblpefxbajci}; Tobias Schuele {Tobias Schüle Dblpsxtobiasschule}; Andreas Raabe {Andreas Raabe Dblpfixghf}; Thomas Henties {Thomas Henties Dblpbfxgahb}; Urs Gleim {Urs Gleim Dblpfbxcdig}
+Design Space Exploration of Hybrid Ultra Low Power Branch Predictors | Matthew Bielby {Matthew Bielby Dblpbexbajci}; Miles Gould {Miles Gould Dblpcdxbajci}; Nigel P. Topham {Nigel P. Topham Dblpdixeaca}
+@session Communication and Memory | Benno Stabernack {Benno Stabernack Dblpchxchhg}
+New Memory Organizations for 3D DRAM and PCMs | Ademola Fawibe {Ademola Fawibe Dblpigxbadde}; Jared Sherman {Jared Sherman Dblpgexbajch}; Krishna M. Kavi {Krishna M. Kavi Dblpkxkrishnamkavi}; Mike Ignatowski {Mike Ignatowski Dblpadxcjeb}; David Mayhew {David Mayhew Dblpbddxgibd}
+Vertical Link On/Off Control Methods for Wireless 3-D NoCs | Hao Zhang {Hao Zhang Dblpffxcchayca}; Hiroki Matsutani {Hiroki Matsutani Dblpgaxgibe}; Yasuhiro Take {Yasuhiro Take Dblpjbxjjee}; Tadahiro Kuroda {Tadahiro Kuroda Dblpjhxbbac}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
+SADmote: A Robust and Cost-Effective Device for Environmental Monitoring | Atis Elsts {Atis Elsts Dblpahxiifa}; Rihards Balass {Rihards Balass Dblpbixbajci}; Janis Judvaitis {Janis Judvaitis Dblpfjxbajch}; Reinholds Zviedris {Reinholds Zviedris Dblpjgxiiej}; Girts Strazdins {Girts Strazdins Dblpedxhjbf}; Artis Mednis {Artis Mednis Dblpfixiega}; Leo Selavo {Leo Selavo Dblpgbxdhjd}
+Streamlined Network-on-Chip for Multicore Embedded Architectures | Gadi Oxman {Gadi Oxman Dblpdjxbajci}; Shlomo Weiss {Shlomo Weiss Dblpgbxefhh}; Yitzhak (Tsahi) Birk {Yitzhak (Tsahi) Birk Dblpefxgagh}
+@session Tutorials | 
+@talk Tutorial: Organic Computing: Status and Outlook | Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Sanaz Mostaghim {Sanaz Mostaghim Dblpjixghia}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+@talk Tutorial: Partial Reconfiguration of FPGAs in Practice - Tools and Applications | Dirk Koch {Dirk Koch Dblpgaxfjjd}; Jim Tørresen {Jim Tørresen Dblpagxcfha}; Christian Beckhoff {Christian Beckhoff Dblpjexedda}; Daniel Ziener {Daniel Ziener Dblpiixdaag}; Christopher Dennl {Christopher Dennl Dblpbfxbbaae}; Volker Breuer {Volker Breuer Dblpjhxbaief}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Michael Feilen {Michael Feilen Dblpecxbbaae}; Walter Stechele {Walter Stechele Dblpdhxddhe}

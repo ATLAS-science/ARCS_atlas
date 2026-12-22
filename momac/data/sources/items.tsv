@@ -1,0 +1,25 @@
+# One row per programme item of MOMAC. Read by tools/import_items.py.
+year	kind	title	people	source
+2014	session	Organizers		https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+2014	talk	Organizing committee	Stefan Wildermann [organizer]#24/5422;Michael Glaß [organizer]#57/6207	https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+2014	session	Papers		https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+2014	paper	The Invasive Network on Chip - A Multi-Objective Many-Core Communication Infrastructure	Jan Heisswolf#86/10101;Aurang Zaib#86/11061;Andreas Weichslgartner#34/9945;Martin Karle#143/4829;Maximilian Singh#141/5893;Thomas Wild#15/4766;Jürgen Teich#t/JurgenTeich;Andreas Herkersdorf#62/5988;Jürgen Becker#b/JurgenBecker	https://dblp.org/rec/conf/arcs/HeisswolfZWKSWTHB14
+2014	paper	FALP: A Fault Adaptive and Low Power Method for Network on Chip Router	Farhad Mohammadian#143/4854	https://dblp.org/rec/conf/arcs/Mohammadian14
+2014	paper	An Approach to Enhance Loop Performance for Multicluster VLIW DSP Processor	Yangzhao Yang#121/1494;Naijie Gu#61/3467;Kaixin Ren#45/5094;Bingqing Hu#143/4825	https://dblp.org/rec/conf/arcs/YangGRH14
+2014	paper	Improving Efficiency of Embedded Multi-core Platforms with Scratchpad Memories	Johny Paul#22/11061;Walter Stechele#37/3374;Manfred Kröhnert#82/11060;Tamim Asfour#34/6686	https://dblp.org/rec/conf/arcs/PaulSKA14
+2014	paper	Towards Actor-oriented Programming on PGAS-based Multicore Architectures	Sascha Roloff#05/11061;Frank Hannig#94/1143;Jürgen Teich#t/JurgenTeich	https://dblp.org/rec/conf/arcs/RoloffHT14
+2014	paper	Multi-Objective Diagnosis of Non-Permanent Faults in Many-Core Systems	Peter Waszecki#123/8136;Martin Lukasiewycz#74/5364;Samarjit Chakraborty#c/SamarjitChakraborty	https://dblp.org/rec/conf/arcs/WaszeckiLC14
+2014	paper	Towards Tight Interaction of ASP and SMT Solving for System-Level Decision Making	Alexander Biewer#143/4867;Jens Gladigau#62/1614;Christian Haubelt#37/6859	https://dblp.org/rec/conf/arcs/BiewerGH14
+2015	session	Organizers		https://www.vde-verlag.de/proceedings-de/563657005.html
+2015	talk	Organizing committee	Stefan Wildermann [organizer]#24/5422;Michael Glaß [organizer]#57/6207	https://www.vde-verlag.de/proceedings-de/563657005.html
+2015	session	Papers		https://www.vde-verlag.de/proceedings-de/563657005.html
+2015	paper	Multi-Objective Aware Communication Optimization for Resource-Restricted Embedded Systems	Olaf Neugebauer#68/10646;Peter Marwedel#m/PeterMarwedel;Michael Engel#49/887	https://www.vde-verlag.de/proceedings-de/563657005.html
+2015	paper	Position Paper: Real-Time Task Migration on Many-Core Processors	Peter Munk#156/5565;Björn Saballus#08/7076;Jan Richling#26/5912;Hans-Ulrich Heiß#34/173	https://www.vde-verlag.de/proceedings-de/563657005.html
+2015	paper	Position Paper: Towards Hardware-Assisted Decentralized Mapping of Applications for Heterogeneous NoC Architectures	Andreas Weichslgartner#34/9945;Jan Heisswolf#86/10101;Aurang Zaib#86/11061;Thomas Wild#15/4766;Andreas Herkersdorf#62/5988;Jürgen Becker#b/JurgenBecker;Jürgen Teich#t/JurgenTeich	https://www.vde-verlag.de/proceedings-de/563657005.html
+2016	session	Organizers		https://www.vde-verlag.de/proceedings-de/564157007.html
+2016	talk	Organizing committee	Stefan Wildermann [organizer]#24/5422;Michael Glaß [organizer]#57/6207	https://www.vde-verlag.de/proceedings-de/564157007.html
+2016	session	Papers		https://www.vde-verlag.de/proceedings-de/564157007.html
+2016	paper	A Many-Core Solution for the Multi-Objective Challenge in the Field of Dynamic Cycle Accurate Verification	Tobias Strauch#13/9914	https://www.vde-verlag.de/proceedings-de/564157007.html
+2016	paper	A Novel NoC-Architecture for Fault Tolerance and Power Saving	Jan Heisswolf#86/10101;Stephanie Friederich#93/11060;Leonard Masing#84/9991;Andreas Weichslgartner#34/9945;Muhammad Aurang Zaib#216/2042;Carsten Stein#167/5674;Marco Duden#167/5628;Jürgen Teich#t/JurgenTeich;Andreas Herkersdorf#62/5988;Jürgen Becker#b/JurgenBecker	https://www.vde-verlag.de/proceedings-de/564157007.html
+2016	paper	A Time Predictable Heterogeneous Multicore Processor for Hard Real-time GALS Programs	Zoran Salcic#99/3221;Muhammad Nadeem#75/6495-2;Bjoern Striebing#	https://www.vde-verlag.de/proceedings-de/564157007.html
+2016	paper	Position Paper: Towards Redundant Communication through Hybrid Application Mapping	Andreas Weichslgartner#34/9945;Jürgen Teich#t/JurgenTeich	https://www.vde-verlag.de/proceedings-de/564157007.html

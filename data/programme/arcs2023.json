@@ -1,0 +1,169 @@
+{
+ "year": 2023,
+ "source": "https://arcs-conference.org/history/arcs-2023",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Reconfigurable technologies in HPC and data-centers. Challenges and opportunities",
+     "authors": [
+      "Dionisios N. Pnevmatikatos {Dionisios N. Pnevmatikatos Dblpaexdgjg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Optimizing the memory access path across the computing stack",
+     "authors": [
+      "Vasileios Karakostas {Vasileios Karakostas Dblpebxjgjd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Accelerating Neural Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Energy Efficient LSTM Accelerators for Embedded FPGAs Through Parameterised Architecture Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comparative Study of Neural Network Compilers on ARMv8 Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing Methodology (OC1)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Decision-Theoretic Approach for Prioritizing Maintenance Activities in Organic Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Physical Disturbances in Organic Computing Systems Using Automated Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-adaptive Diagnosis and Reconfiguration in ADNA-Based Organic Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Architecture Co-Design",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "COMPESCE: A Co-design Approach for Memory Subsystem Performance Analysis in HPC Many-Cores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Post-Silicon Customization Using Deep Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computer Architectures and Operating Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TOSTING: Investigating Total Store Ordering on ARM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Back to the Core-Memory Age: Running Operating Systems in NVRAM only",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Retrofitting AMD x86 Processors with Active Virtual Machine Introspection Capabilities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing Applications 1 (OC2)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Abstract Artificial DNA's Improved Time Bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the Comprehensive Adaptive Chameleon Middleware for Mixed-Critical Cyber-Physical Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoLeCTs: Cooperative Learning Classifier Tables for Resource Management in MPSoCs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware Acceleration",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved Condition Handling in CGRAs with Complex Loop Support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FPGA-Based Network-Attached Accelerators - An Environmental Life Cycle Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimization of OLAP In-Memory Database Management Systems with Processing-In-Memory Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing Applications 2 (OC3)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Real-Time Data Transmission Optimization on 5G Remote-Controlled Units Using Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous Ship Collision Avoidance Trained on Observational Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Dependable Unmanned Aerial Vehicle Swarms Using Organic Computing",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexdgjg": "04/3696",
+  "Dblpebxjgjd": "41/9693"
+ }
+}

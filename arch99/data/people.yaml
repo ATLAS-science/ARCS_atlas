@@ -1,0 +1,25 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:a-vodopivec-dblpbbxebhg, dblp: "11/4176"}
+  - {id: name:andreas-unger-dblpcgxdaef, dblp: "26/3045"}
+  - {id: name:bernd-klauer-dblpdexcicj, dblp: "34/2829"}
+  - {id: name:c-krakowski-dblpdgxchdb, dblp: "36/2731"}
+  - {id: name:christian-siemers-dblpbfxdbbh, dblp: "15/3117"}
+  - {id: name:eberhard-zehendner-dblpzxezehendner, dblp: "z/EZehendner"}
+  - {id: name:jochen-kreuzinger-dblpbdxgcaj, dblp: "13/6209"}
+  - {id: name:jurgen-wolff-von-gudenberg-dblpdjxbafi, dblp: "39/1058"}
+  - {id: name:klaus-waldschmidt-dblpcixbabg, dblp: "28/1016"}
+  - {id: name:reiner-kolla-dblpebxebbi, dblp: "41/4118"}
+  - {id: name:sybille-siemers-dblpbaxghja, dblp: "10/6790"}
+  - {id: name:theo-ungerer-dblpuxtheoungerer, dblp: "u/TheoUngerer"}
+  - {id: name:uwe-brinkschulte-dblpafxddjg, dblp: "05/3396"}

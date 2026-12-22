@@ -1,0 +1,37 @@
+# ARCS 1999
+# source: https://dblp.org/db/conf/arcs/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+@invited Ist der Parallelrechner tot? | Wolfgang K. Giloi {Wolfgang K. Giloi Dblpcexebhe}
+@invited Quantum Challenges for Computing | Jozef Gruska {Jozef Gruska Dblpgxjozefgruska}
+@invited Error and Flow Control in Terabit Intelligent Optical Backplanes | Ted Symanski {Ted Symanski Dblpgcxdiea}
+Hardware Realisierung einer JAVA Virtual Machine für High Performance Multimedia-Anwendungen | Helge Kloos {Helge Kloos Dblpdhxcahi}; Mladen Berekovic {Mladen Berekovic Dblpbxmladenberekovic}; Peter Pirsch {Peter Pirsch Dblppxpeterpirsch}
+HiPAR-DSP: Ein 1.3 GOPS Multimedia Signalprozessor | Jens Peter Wittenburg {Jens Peter Wittenburg Dblpbfxbf}; Willm Hinrichs {Willm Hinrichs Dblpgdxdaeg}; Martin Ohmacht {Martin Ohmacht Dblphcxgafi}; Hanno Lieske {Hanno Lieske Dblphfxffda}; Helge Kloos {Helge Kloos Dblpdhxcahi}; Peter Pirsch {Peter Pirsch Dblppxpeterpirsch}
+DCMA-DSP: Ein fehlertolerantes Digitales Signalverarbeitung-System | P. Buschhorn {P. Buschhorn Dblpabxfaib}; H. Bähring {H. Bähring Dblpcbxccgi}
+Eine Architektur für Hochleistungs-Datenverarbeitung in Weitverkehrs-Workstation-Netzwerken | Ulrike Kleinau {Ulrike Kleinau Dblpgexbjef}; Jörg Schulz {Jörg Schulz Dblphhxcfii}; Djamshid Tavangarian {Djamshid Tavangarian Dblpdcxgfh}
+Einfluß von Sicherheitsanforderungen auf die Kommunikationsleistung im Metacomputing-System Amica | Torsten Fink {Torsten Fink Dblpfxtorstenfink}; Andreas Krause {Andreas Krause Dblpihxbidb}; Werner Erhard {Werner Erhard Dblpdjxfgfa}
+Automatisiertes Management CORBA-basierter Anwendungen | Markus Debusmann {Markus Debusmann Dblpdaxdaee}; Christoph Weyer {Christoph Weyer Dblpjgxdhfh}; Erik Brossler {Erik Brossler Dblpfixgebc}
+The Impact of Hardware Scheduling Mechanismus on the Performance and Cost of Processor Designs | Silvia M. Müller {Silvia M. Müller Dblpebxggic}; Holger W. Leister {Holger W. Leister Dblpecxffga}; Peter Dell {Peter Dell Dblpbbxciib}; Nikolaus Gerteis {Nikolaus Gerteis Dblpbdxdjea}; Daniel Kroening {Daniel Kroening Dblpkxdanielkroening}
+Simultaneous Speculation Scheduling - A Technique for Speculative Dual Path Execution | Andreas Unger {Andreas Unger Dblpcgxdaef}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Evaluierung mehrfädiger Prozessortechniken zur Weiterentwicklung von Multimediaprozessoren | Heiko Oehring {Heiko Oehring Dblpcbxfhdh}; Ulrich Sigmund {Ulrich Sigmund Dblpjcxeceh}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+CORBA, Java, C++ and ODBMS for Distributed Web Computing - The Taming of the Shrew | Steffen Rothkugel {Steffen Rothkugel Dblprxsteffenrothkugel}; Peter Sturm {Peter Sturm Dblpsxpetersturm}
+Design, Structure and Applications of UniMon in Network Traffic Monitoring | Werner Erhard {Werner Erhard Dblpdjxfgfa}; Michael M. Gutzmann {Michael M. Gutzmann Dblphcxdagg}; Hastings M. Libati {Hastings M. Libati Dblpfhxcibg}
+AEM: Availability Enhancing Middleware - An Approach for Enhancing the Availability of Software Applications | Soufiane Noureddine {Soufiane Noureddine Dblpbaxcijb}; Axel Lehmann {Axel Lehmann Dblpcdxeajg}; Markus E. Lautenbacher {Markus E. Lautenbacher Dblphaxicd}
+Petri-Netz-basierter Entwurf asynchroner rekonfigurierbarer Systeme | Werner Erhard {Werner Erhard Dblpdjxfgfa}; Andreas Reinsch {Andreas Reinsch Dblpjaxgbib}; Torsten Schober {Torsten Schober Dblpjjxcjhe}
+Flexible Hardware Support for Interworking Systems | Till Harbaum {Till Harbaum Dblpcfxfce}; Detlef Meier {Detlef Meier Dblpdjxcaih}; Matthias Prinke {Matthias Prinke Dblpbjxhaeg}; Martina Zitterbart {Martina Zitterbart Dblpzxmzitterbart}
+Parallel Hardware Compilation in Complex Hardware/Software Systems based on High-Level Code Transformations | Marc Theisen {Marc Theisen Dblpgdxdgah}; Jürgen Becker {Jürgen Becker Dblpbxjurgenbecker}; Manfred Glesner {Manfred Glesner Dblpgxmanfredglesner}; Tri Caohuu {Tri Caohuu Dblpgexdbgb}
+Ein Modell zur Erzeugung minimaler applikationsspezifischer Betriebssystemstrukturen durch dynamische Adaption | Jörg Baumgart {Jörg Baumgart Dblpaexgfja}; Bernd Freisleben {Bernd Freisleben Dblpfxberndfreisleben}
+Die ISO/DIN-Methode zur DV-Leistungsmessung: Eine Herausforderung für Rechnerarchitekten | Werner Dirlewanger {Werner Dirlewanger Dblpfdxfagf}
+Leistungsanalyse für lokale dateiorientierte Massenspeicher auf der Basis des linearen Dateisystems | Jens-Peter Akelbein {Jens-Peter Akelbein Dblpajxgjeb}; Hans Christoph Zeidler {Hans Christoph Zeidler Dblpeaxdbbj}
+Massively Parallel Volume Rendering by Exploiting a 3d Optoelectronic Arithmetic Logical Unit | Bernd Kasche {Bernd Kasche Dblpcjxeeed}; Dietmar Fey {Dietmar Fey Dblpajxehch}; T. Höhn {T. Höhn Dblpffxceif}; Werner Erhard {Werner Erhard Dblpdjxfgfa}
+Probabilistische Sensorbewertung für autonome mobile Roboter | Martin Soika {Martin Soika Dblpjaxegcd}
+RUBIN-Lab: Eine Simulationsumgebung für regelbasierte Routing-Algorithmen | Gunther Lustig {Gunther Lustig Dblpdcxdjgb}; Wolfgang Obelöer {Wolfgang Obelöer Dblpiaxeigj}; Andreas C. Döring {Andreas C. Döring Dblpgcxgagc}
+A Platform for Supporting Integrated Human and Agent Based Cooperation | Michael Becht {Michael Becht Dblpgdxciid}; Jürgen Klarmann {Jürgen Klarmann Dblphfxcgbj}; Ottokar Kulendik {Ottokar Kulendik Dblpjcxccij}; Paul Levi {Paul Levi Dblpbfxcjbf}; Matthias Muscholl {Matthias Muscholl Dblpaaxeeh}
+Feingranulare dynamische Migration bei mobilen Agenten | Peter Braun {Peter Braun Dblpjcxcgjf}
+@invited Bluetooth and Short Range Wireless Data Networks - the promise of ubiquitous data access | Petri Mähönen {Petri Mähönen Dblpmxpetrimahonen}
+SAMoA: An experimental platform for Situation-Aware Mobile Assistance | Esteban Chávez {Esteban Chávez Dblpibxbbbd}; Rüdiger Ide {Rüdiger Ide Dblpccxfhec}; Thomas Kirste {Thomas Kirste Dblphdxbbjc}
+Messung der Netzlast und Bewertung der Bildqualität bei Videokommunikation über Paketvermittlungsnetze | Klaus D. Heidtmann {Klaus D. Heidtmann Dblpgcxeef}; Cecil Kohlhaas {Cecil Kohlhaas Dblpcbxbgdf}; Martin Zaddach {Martin Zaddach Dblpfexdbgh}
+Entwurf und Validierung virtueller Prototypen heterogener eingebetteter Systeme in einer Workstation-Umgebung | Jochen Bruns {Jochen Bruns Dblphfxgjbc}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}; Stefan Scherber {Stefan Scherber Dblpgfxgiee}
+Einsatz eines integrierten Visualisierungstools für Ingenieuranwendungen auf der Basis von CORBA | Karlheinz Lehner {Karlheinz Lehner Dblpiixffcc}; Frank Eiffert {Frank Eiffert Dblpijxcidi}
+Das Projekt VIVALDI (VIsualisierung Von Ausgewählten Lehrinhalten Der Informatik) | Rainer Oechsle {Rainer Oechsle Dblpoxraineroechsle}; Ralf Becker {Ralf Becker Dblpdhxbegb}
+"Companion" - eine multimediale, webbasierte Lehr- und Lernumgebung | Sebastian Abeck {Sebastian Abeck Dblpcdxdege}; Jodok Batlogg {Jodok Batlogg Dblpbcxgagj}; Dirk Feuerhelm {Dirk Feuerhelm Dblpaaxdhfa}; D. Pracht {D. Pracht Dblpbcxbbed}
+Effizienzverbesserungen durch schlüssel-optimierte Ver- und Entschlüsselung in Workstations | Ingrid Biehl {Ingrid Biehl Dblpjgxehg}; Jörg Keller {Jörg Keller Dblpkxjorgkellerb}

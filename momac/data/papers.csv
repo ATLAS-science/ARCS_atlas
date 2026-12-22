@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,momac2014.txt
+1,2014,talk,Organizing committee,Stefan Wildermann (organizer); Michael Glaß (organizer),Organizers,,momac2014.txt
+1,2014,session,Papers,,,,momac2014.txt
+1,2014,paper,The Invasive Network on Chip - A Multi-Objective Many-Core Communication Infrastructure,Jan Heisswolf; Aurang Zaib; Andreas Weichslgartner; Martin Karle; Maximilian Singh; Thomas Wild; Jürgen Teich; Andreas Herkersdorf; Jürgen Becker,Papers,,momac2014.txt
+1,2014,paper,FALP: A Fault Adaptive and Low Power Method for Network on Chip Router,Farhad Mohammadian,Papers,,momac2014.txt
+1,2014,paper,An Approach to Enhance Loop Performance for Multicluster VLIW DSP Processor,Yangzhao Yang; Naijie Gu; Kaixin Ren; Bingqing Hu,Papers,,momac2014.txt
+1,2014,paper,Improving Efficiency of Embedded Multi-core Platforms with Scratchpad Memories,Johny Paul; Walter Stechele; Manfred Kröhnert; Tamim Asfour,Papers,,momac2014.txt
+1,2014,paper,Towards Actor-oriented Programming on PGAS-based Multicore Architectures,Sascha Roloff; Frank Hannig; Jürgen Teich,Papers,,momac2014.txt
+1,2014,paper,Multi-Objective Diagnosis of Non-Permanent Faults in Many-Core Systems,Peter Waszecki; Martin Lukasiewycz; Samarjit Chakraborty,Papers,,momac2014.txt
+1,2014,paper,Towards Tight Interaction of ASP and SMT Solving for System-Level Decision Making,Alexander Biewer; Jens Gladigau; Christian Haubelt,Papers,,momac2014.txt
+2,2015,session,Organizers,,,,momac2015.txt
+2,2015,talk,Organizing committee,Stefan Wildermann (organizer); Michael Glaß (organizer),Organizers,,momac2015.txt
+2,2015,session,Papers,,,,momac2015.txt
+2,2015,paper,Multi-Objective Aware Communication Optimization for Resource-Restricted Embedded Systems,Olaf Neugebauer; Peter Marwedel; Michael Engel,Papers,,momac2015.txt
+2,2015,paper,Position Paper: Real-Time Task Migration on Many-Core Processors,Peter Munk; Björn Saballus; Jan Richling; Hans-Ulrich Heiß,Papers,,momac2015.txt
+2,2015,paper,Position Paper: Towards Hardware-Assisted Decentralized Mapping of Applications for Heterogeneous NoC Architectures,Andreas Weichslgartner; Jan Heisswolf; Aurang Zaib; Thomas Wild; Andreas Herkersdorf; Jürgen Becker; Jürgen Teich,Papers,,momac2015.txt
+3,2016,session,Organizers,,,,momac2016.txt
+3,2016,talk,Organizing committee,Stefan Wildermann (organizer); Michael Glaß (organizer),Organizers,,momac2016.txt
+3,2016,session,Papers,,,,momac2016.txt
+3,2016,paper,A Many-Core Solution for the Multi-Objective Challenge in the Field of Dynamic Cycle Accurate Verification,Tobias Strauch,Papers,,momac2016.txt
+3,2016,paper,A Novel NoC-Architecture for Fault Tolerance and Power Saving,Jan Heisswolf; Stephanie Friederich; Leonard Masing; Andreas Weichslgartner; Muhammad Aurang Zaib; Carsten Stein; Marco Duden; Jürgen Teich; Andreas Herkersdorf; Jürgen Becker,Papers,,momac2016.txt
+3,2016,paper,A Time Predictable Heterogeneous Multicore Processor for Hard Real-time GALS Programs,Zoran Salcic; Muhammad Nadeem; Bjoern Striebing,Papers,,momac2016.txt
+3,2016,paper,Position Paper: Towards Redundant Communication through Hybrid Application Mapping,Andreas Weichslgartner; Jürgen Teich,Papers,,momac2016.txt

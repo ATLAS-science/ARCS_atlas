@@ -1,0 +1,11 @@
+# One row per programme item of SOS in Physics and CS. Read by tools/import_items.py.
+year	kind	title	people	source
+2004	session	Papers		https://dl.gi.de/handle/20.500.12116/29355
+2004	paper	Zur Beschreibung grobgranularer Schüttgüter mit zellulären Automaten	Werner Eisenberg#12/980;Uwe Renner#77/1854	https://dblp.org/rec/conf/arcs/EisenbergR04
+2004	paper	An approach to molecular electronics by self organization of molecular units	Wolfgang Fritzsche#78/4839	https://dblp.org/rec/conf/arcs/Fritzsche04
+2004	paper	Ant Colony Optimization for dynamic Traveling Salesman Problems	Carlos A. Silva#36/1049-1;Thomas A. Runkler#76/462	https://dblp.org/rec/conf/arcs/SilvaR04
+2004	paper	DIGORGAO - A Digital Problem Solution Concept	Helmut Kiesewetter#02/1721	https://dblp.org/rec/conf/arcs/Kiesewetter04
+2004	paper	Pulse coupled neural networks with adaptive synapses for image segmentation	Jörg Schreiter#45/4521;Ulrich Ramacher#22/5194;Arne Heittmann#26/6591;Daniel Matolin#55/2660;René Schüffny#13/3855	https://dblp.org/rec/conf/arcs/SchreiterRHMS04
+2004	paper	Towards a Selforganized Control of Wireless Multihop Ad Hoc Communication Networks	Wolfram Krause#75/5868;Ingmar Glauche#75/3769;Rudolf Sollacher#11/2290;Martin Greiner#81/5837	https://dblp.org/rec/conf/arcs/KrauseGSG04
+2004	paper	Kreuzkatalytische Netzwerke als Wirtschaftsprinzip	Karl-Michael Reiß#63/1692	https://dblp.org/rec/conf/arcs/Reiss04
+2004	paper	Reconfigurable OPTO-ASICs as base for future self-organizing CMOS cameras	Dietmar Fey#09/4727;Daniel Schmidt#22/1965-3;Andreas Loos#04/5185	https://dblp.org/rec/conf/arcs/FeySL04

@@ -1,0 +1,13 @@
+# WUPS 2013, held with ARCS 2013
+# source: http://www.vde-verlag.de/buecher/563492/arcs-2013.html; https://dblp.org/rec/conf/arcs/AlamBMS13; https://dblp.org/rec/conf/arcs/BartaBOP13; https://dblp.org/rec/conf/arcs/BroekaertDBS13; https://dblp.org/rec/conf/arcs/ChaabanePAJ13; https://dblp.org/rec/conf/arcs/LeSBPB13; https://dblp.org/rec/conf/arcs/MagnoJMBP13; https://dblp.org/rec/conf/arcs/WenningerH13 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jan Haase {Jan Haase Dblpihxbcbjyb} [organizer]
+@session Papers | 
+On the Energy Savings of Adaptive Transmit Power for Wireless Sensor Networks Radio Transceivers | Muhammad Mahtab Alam {Muhammad Mahtab Alam Dblpddxjbjh}; Olivier Berder {Olivier Berder Dblpcixfhgf}; Daniel Ménard {Daniel Ménard Dblpbexbfbh}; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+Simplified Commissioning and Maintenance for Wireless Sensor Networks: a Novel Software Tool | Levente Barta {Levente Barta Dblpbcjxhehg}; David Boyle {David Boyle Dblpaixbcfe}; Brendan O'Flynn {Brendan O'Flynn Dblpfbxgebi}; Emanuel M. Popovici {Emanuel M. Popovici Dblpadxejh}
+Prototyping an Energy Harvesting Wireless Sensor Network Application Using HarvWSNet | Florian Broekaert {Florian Broekaert Dblpiixbaddh}; Amine Didioui {Amine Didioui Dblpbcbxcffg}; Carolynn Bernier {Carolynn Bernier Dblpfexjeda}; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}
+Mobility Management Approach for IEEE802.15.4/ZigBee Nodes in a Noisy Environment | Chiraz Chaabane {Chiraz Chaabane Dblpfhxjcac}; Alain Pegatoquet {Alain Pegatoquet Dblphcxbiig}; Michel Auguin {Michel Auguin Dblpcgxeggh}; Maher Ben Jemaa {Maher Ben Jemaa Dblpcbxcjee}
+Adaptive Filter for Energy Predictor in Energy Harvesting Wireless Sensor Networks | Trong Nhan Le {Trong Nhan Le Dblpbcdxibei}; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}; Olivier Berder {Olivier Berder Dblpcixfhgf}; Alain Pegatoquet {Alain Pegatoquet Dblphcxbiig}; Cécile Belleudy {Cécile Belleudy Dblpdhxggje}
+Combination of hybrid energy harvesters with MEMS piezoelectric and nano-Watt radio wake up to extend lifetime of system for wireless sensor nodes | Michele Magno {Michele Magno Dblpjdxfjcd}; Nathan Jackson {Nathan Jackson Dblpbcjxhcab}; Alan Mathewson {Alan Mathewson Dblpjixfhbf}; Luca Benini {Luca Benini Dblpbxlucabenini}; Emanuel M. Popovici {Emanuel M. Popovici Dblpadxejh}
+Efficient Building Automation Simulation Using System on Chip Simulation Techniques | Joseph Wenninger {Joseph Wenninger Dblpggxjhie}; Jan Haase {Jan Haase Dblpihxbcbjyb}

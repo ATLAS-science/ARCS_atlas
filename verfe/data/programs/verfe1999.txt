@@ -1,0 +1,14 @@
+# VERFE 1999, held with ARCS 1999
+# source: https://www.pik-potsdam.de/~petri/papers.html; https://dblp.org/rec/conf/arcs/Dilger99; https://dblp.org/rec/conf/arcs/MockFN99; https://dblp.org/rec/conf/arcs/GravinghoffK99; https://dblp.org/rec/conf/arcs/Petri99; https://dblp.org/rec/conf/arcs/Lovric99; https://dblp.org/rec/conf/arcs/Jack99; https://dblp.org/rec/conf/arcs/KellerM99; https://dblp.org/rec/conf/arcs/Buchacker99; https://dblp.org/rec/conf/arcs/EchtleN99; https://dblp.org/rec/conf/arcs/Illgen99 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Fehlertolerante Rechnerarchitekturen für Kraftfahrzeuganwendungen | Elmar Dilger {Elmar Dilger Dblpihxecif}
+An Approach to Fault-Tolerant Clock Synchronization for Wireless Local Area Networks | Michael Mock {Michael Mock Dblpgexffcd}; Reiner Frings {Reiner Frings Dblpfhxfade}; Edgar Nett {Edgar Nett Dblpefxfdii}
+Virtual Duplex Systems in Embedded Environments | Andreas Grävinghoff {Andreas Grävinghoff Dblpafxgdfc}; Jörg Keller {Jörg Keller Dblpkxjorgkellerb}
+A Common Framework for Transparent Checkpointing, Replication and Migration in Clusters | Stefan Petri {Stefan Petri Dblpicxbjf}
+Zertifizierung Sicherheitskritischer Softwarebasierter Systeme | Tomislav Lovric {Tomislav Lovric Dblpgdxgddh}
+Test von formalen Programmspezifikationen und Implikationen für den Test von Programmen | Oliver Jack {Oliver Jack Dblpicxfdjj}
+A New Data Structure for Shannon Decomposition | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Milan Manasijevic {Milan Manasijevic Dblphaxbfjh}
+Analyzing Safety-Critical Systems Using Extended Fault Trees | Kerstin Buchacker {Kerstin Buchacker Dblpgbxdhib}
+Testing Safety Techniques by Injection of Systematically Selected Errors | Klaus Echtle {Klaus Echtle Dblpcjxdjag}; Tashko Nikolov {Tashko Nikolov Dblpehxcfgd}
+Transformation imperativer Programme in Logistikstrukturen zur Anomalienanalyse | Thomas Illgen {Thomas Illgen Dblpiexgbac}

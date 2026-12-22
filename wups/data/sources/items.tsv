@@ -1,0 +1,37 @@
+# One row per programme item of WUPS. Read by tools/import_items.py.
+year	kind	title	people	source
+2010	session	Organizers		https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	talk	Organizing committee	Jan Haase [organizer]#87/1219-1;Christoph Grimm [organizer]#79/6092-1	https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	session	Papers		https://dblp.org/db/conf/arcs/arcs2010w.html
+2010	paper	SystemC-AMS Models for Low-Power Heterogeneous Designs: Application to a WSN for the Detection of Seismic Perturbations	Antoine Lévêque#94/9806;François Pêcheux#19/3852;Marie-Minerve Louërat#06/3604;Hassan Aboushady#28/570;Michel Vasilevski#73/1500	https://dblp.org/rec/conf/arcs/LevequePLAV10
+2010	paper	Multilevel Sensor Node Simulation within a TLM-like Network Simulation Framework	Joseph Wenninger#66/9784;Markus Damm#49/955;Javier Moreno#73/3901-3;Jan Haase#87/1219-1;Christoph Grimm#79/6092-1	https://dblp.org/rec/conf/arcs/WenningerDMHG10
+2010	paper	Analytical Modeling of the Detection Capability in Ultra-Low Power Wireless Sensor Networks	Paolo Medagliani#38/4752;Vincent Gay#24/2689;Jeremie Leguay#33/4545;Mario Lopez-Ramos#93/2814;Gianluigi Ferrari#45/5951	https://dblp.org/rec/conf/arcs/MedaglianiGLLF10
+2010	paper	Optimized Protocol Processing for a Low-Power Wireless Senor Node	Rainer Matischek#12/8646;Markus Dielacher#82/8646;Martin Flatscher#51/8646;Thomas Herndl#05/8647;Josef Prainsack#30/8646	https://dblp.org/rec/conf/arcs/MatischekDFHP10
+2010	paper	PowWow : Power Optimized Hardware/Software Framework for Wireless Motes	Olivier Berder#28/5765;Olivier Sentieys#28/4014	https://dblp.org/rec/conf/arcs/BerderS10
+2010	paper	A BAW based Transceiver used as Wake-Up Receiver	Markus Dielacher#82/8646;Josef Prainsack#30/8646;Martin Flatscher#51/8646;Rainer Matischek#12/8646;Thomas Herndl#05/8647;Wolfgang Pribyl#87/8640	https://dblp.org/rec/conf/arcs/DielacherPFMHP10
+2010	paper	A First Experimental Investigation of the Practical Efficiency of Battery Scheduling	Damien Miliche#95/9806;Maurits de Graaf#78/2812;Gerard Hoekstra#67/1316;Marijn R. Jongerden#84/5765;Boudewijn R. Haverkort#h/BRHaverkort	https://dblp.org/rec/conf/arcs/MilicheGHJH10
+2010	paper	Dynamic Data Dissemination Technique for WSN	Zeeshan Ali Khan#90/7860;Cécile Belleudy#37/6694;Michel Auguin#26/4667	https://dblp.org/rec/conf/arcs/KhanBA10
+2010	paper	Routing versus energy optimization in a linear network	Tom Coenen#63/2533;Jan-Kees C. W. van Ommeren#26/6197;Maurits de Graaf#78/2812	https://dblp.org/rec/conf/arcs/CoenenOG10
+2010	paper	Energy Consumption Estimation and Profiling in Wireless Sensor Networks	Javier Moreno Molina#73/3901-3;Jan Haase#87/1219-1;Christoph Grimm#79/6092-1	https://dblp.org/rec/conf/arcs/MolinaHG10
+2010	paper	Long-duration Reliability Tests of Low Power Wireless Sensing and Control Links in an Office Environment	Koen Holtman#59/4245	https://dblp.org/rec/conf/arcs/Holtman10
+2011	session	Organizers		http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+2011	talk	Organizing committee	Jan Haase [organizer]#87/1219-1;Christoph Grimm [organizer]#79/6092-1	http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+2011	session	Papers		http://www.vde-verlag.de/buecher/563333/arcs-2011.html
+2011	paper	Accurate Energy Consumption Evaluation of Preamble Sampling MAC Protocols for WSN	Muhammad Mahtab Alam#33/9197;Olivier Berder#28/5765;Daniel Ménard#14/1517;Olivier Sentieys#28/4014	https://dblp.org/rec/conf/arcs/AlamBMS11
+2011	paper	Distributed Multi-Level Simulation of Wireless Sensor Networks	Mario Lang#24/7503;Jan Haase#87/1219-1;Joseph Wenninger#66/9784	https://dblp.org/rec/conf/arcs/LangHW11
+2011	paper	Energy Efficient Multi Channel Design for ClusteredWireless Sensor Networks	Zeeshan Ali Khan#90/7860;Cécile Belleudy#37/6694;Michel Auguin#26/4667	https://dblp.org/rec/conf/arcs/KhanBA11
+2011	paper	Real-Time Wireless MAC Protocol for Devices with Low-Power Protocol Processor Support	Rainer Matischek#12/8646;Thomas Herndl#05/8647;Christoph Grimm#79/6092-1;Jan Haase#87/1219-1	https://dblp.org/rec/conf/arcs/MatischekHGH11
+2011	paper	Movement detection: A dynamic power switch for controlling movement dependent features	Damien Miliche#95/9806	https://dblp.org/rec/conf/arcs/Miliche11
+2011	paper	A Video Monitoring Application forWireless Sensor Networks using IEEE 802.15.4	Sébastien Bilavarn#64/6425;Andrea Castagnetti#64/8746;Laurent Rodriguez#84/10071	https://dblp.org/rec/conf/arcs/BilavarnCR11
+2011	paper	Choosing the best wireless protocol for typical applications	Klaus Gravogl#08/2150;Jan Haase#87/1219-1;Christoph Grimm#79/6092-1	https://dblp.org/rec/conf/arcs/GravoglHG11
+2011	paper	Routing recommendations for low-latency 802.15.4 control networks	Koen Holtman#59/4245;Peter van der Stok#34/37	https://dblp.org/rec/conf/arcs/HoltmanS11
+2013	session	Organizers		http://www.vde-verlag.de/buecher/563492/arcs-2013.html
+2013	talk	Organizing committee	Jan Haase [organizer]#87/1219-1	http://www.vde-verlag.de/buecher/563492/arcs-2013.html
+2013	session	Papers		http://www.vde-verlag.de/buecher/563492/arcs-2013.html
+2013	paper	On the Energy Savings of Adaptive Transmit Power for Wireless Sensor Networks Radio Transceivers	Muhammad Mahtab Alam#33/9197;Olivier Berder#28/5765;Daniel Ménard#14/1517;Olivier Sentieys#28/4014	https://dblp.org/rec/conf/arcs/AlamBMS13
+2013	paper	Simplified Commissioning and Maintenance for Wireless Sensor Networks: a Novel Software Tool	Levente Barta#129/7476;David Boyle#08/1254;Brendan O'Flynn#51/6418;Emanuel M. Popovici#03/497	https://dblp.org/rec/conf/arcs/BartaBOP13
+2013	paper	Prototyping an Energy Harvesting Wireless Sensor Network Application Using HarvWSNet	Florian Broekaert#88/10337;Amine Didioui#121/2556;Carolynn Bernier#54/9430;Olivier Sentieys#28/4014	https://dblp.org/rec/conf/arcs/BroekaertDBS13
+2013	paper	Mobility Management Approach for IEEE802.15.4/ZigBee Nodes in a Noisy Environment	Chiraz Chaabane#57/9202;Alain Pegatoquet#72/1886;Michel Auguin#26/4667;Maher Ben Jemaa#21/2944	https://dblp.org/rec/conf/arcs/ChaabanePAJ13
+2013	paper	Adaptive Filter for Energy Predictor in Energy Harvesting Wireless Sensor Networks	Trong Nhan Le#123/8148;Olivier Sentieys#28/4014;Olivier Berder#28/5765;Alain Pegatoquet#72/1886;Cécile Belleudy#37/6694	https://dblp.org/rec/conf/arcs/LeSBPB13
+2013	paper	Combination of hybrid energy harvesters with MEMS piezoelectric and nano-Watt radio wake up to extend lifetime of system for wireless sensor nodes	Michele Magno#93/5923;Nathan Jackson#129/7201;Alan Mathewson#98/5715;Luca Benini#b/LucaBenini;Emanuel M. Popovici#03/497	https://dblp.org/rec/conf/arcs/MagnoJMBP13
+2013	paper	Efficient Building Automation Simulation Using System on Chip Simulation Techniques	Joseph Wenninger#66/9784;Jan Haase#87/1219-1	https://dblp.org/rec/conf/arcs/WenningerH13

@@ -1,0 +1,134 @@
+{
+ "year": 2021,
+ "source": "https://arcs-conference.org/history/arcs-2021",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Opening",
+   "chairs": [
+    "Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}",
+    "Thilo Pionteck {Thilo Pionteck Dblpfcxifb}",
+    "Lars Bauer {Lars Bauer Dblpffxcbaa}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Cambrian Explosion in Architecture – Are We \"There\" Yet?",
+     "authors": [
+      "Peter M. Kogge {Peter M. Kogge Dblpdaxgfea}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Brain Inspired Computing",
+     "authors": [
+      "Johannes Schemmel {Johannes Schemmel Dblpjdxeigg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Memory Optimizations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Locality: The 3rd Wall and the Need for Innovation in Parallel Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static Extraction of Memory Access Profiles for Multi-core Interference Analysis of Real-Time Tasks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent Resilience for Approximate DRAM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Heterogeneous Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Mapping of Parallel Pattern-Based Algorithms on Heterogeneous Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Assessing and Improving the Suitability of Model-Based Design for GPU-Accelerated Railway Control Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DRT: A Lightweight Runtime for Developing Benchmarks for a Dataflow Execution Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Instruction Set Transformations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Gain of a Data Flow Oriented ISA as Replacement for Java Bytecode",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Transparent Dynamic Binary Translation from RISC-V to a CGRA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Organic Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Organic Computing System for Automated Testing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating a Priority-Based Task Distribution Strategy for an Artificial Hormone System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Low Power Design",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Streamlining the OpenMP Programming Model on Ultra-Low-Power Multi-core MCUs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy Efficient Power-Management for Out-of-Order Processors Using Cyclic Power-Gating",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphxchristianhochberger": "h/ChristianHochberger",
+  "Dblpfcxifb": "52/851",
+  "Dblpffxcbaa": "55/2100",
+  "Dblpdaxgfea": "30/6540",
+  "Dblpjdxeigg": "93/4866"
+ }
+}

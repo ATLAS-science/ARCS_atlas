@@ -1,0 +1,31 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:andreas-loos-dblpaexfbif, dblp: "04/5185"}
+  - {id: name:arne-heittmann-dblpcgxgfjb, dblp: "26/6591"}
+  - {id: name:carlos-a-silva-dblpdgxbaejyb, dblp: "36/1049-1"}
+  - {id: name:daniel-matolin-dblpffxcgga, dblp: "55/2660"}
+  - {id: name:daniel-schmidt-dblpccxbjgfyd, dblp: "22/1965-3"}
+  - {id: name:dietmar-fey-dblpajxehch, dblp: "09/4727"}
+  - {id: name:helmut-kiesewetter-dblpacxbhcb, dblp: "02/1721"}
+  - {id: name:ingmar-glauche-dblphfxdhgj, dblp: "75/3769"}
+  - {id: name:jorg-schreiter-dblpefxefcb, dblp: "45/4521"}
+  - {id: name:karl-michael-reiss-dblpgdxbgjc, dblp: "63/1692"}
+  - {id: name:martin-greiner-dblpibxfidh, dblp: "81/5837"}
+  - {id: name:rene-schuffny-dblpbdxdiff, dblp: "13/3855"}
+  - {id: name:rudolf-sollacher-dblpbbxccja, dblp: "11/2290"}
+  - {id: name:thomas-a-runkler-dblphgxegc, dblp: "76/462"}
+  - {id: name:ulrich-ramacher-dblpccxfbje, dblp: "22/5194"}
+  - {id: name:uwe-renner-dblphhxbife, dblp: "77/1854"}
+  - {id: name:werner-eisenberg-dblpbcxjia, dblp: "12/980"}
+  - {id: name:wolfgang-fritzsche-dblphixeidj, dblp: "78/4839"}
+  - {id: name:wolfram-krause-dblphfxfigi, dblp: "75/5868"}

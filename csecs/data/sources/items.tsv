@@ -1,0 +1,6 @@
+# One row per programme item of CSECS. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Papers		https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	paper	Forecasting Technological Innovation	Aimee Gotway Bailey#31/11004;Quan Minh Bui#81/11004;J. Doyne Farmer#42/107;Robert M. Margolis#78/11004;Ramamoorthy Ramesh#91/11004	https://dblp.org/rec/conf/arcs/BaileyBFMR11
+2012	paper	Hot Topic Detection in Local Areas Using Twitter and Wikipedia	Shota Ishikawa#09/10041;Yutaka Arakawa#02/6139;Shigeaki Tagashira#77/5669;Akira Fukuda#21/6702	https://dblp.org/rec/conf/arcs/IshikawaATF11
+2012	paper	A Network Perspective on Software Modularity	Marcelo Serrano Zanetti#41/10827;Frank Schweitzer#67/4271	https://dblp.org/rec/conf/arcs/ZanettiS11

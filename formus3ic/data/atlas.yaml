@@ -1,0 +1,23 @@
+# Settings of the FORMUS3IC atlas. It has no repository of its own: it lives in the folder formus3ic/ of the ARCS atlas,
+# and its page is docs/formus3ic/ (build: ATLAS_SUB=formus3ic).
+id: formus3ic
+short: "FORMUS3IC"
+name: "FORMUS³IC Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ARCS_atlas
+site: https://atlas-science.github.io/ARCS_atlas/formus3ic/
+intro: >-
+  Every circle is a person who took part in FORMUS3IC, the FORMUS³IC Workshop:
+  a workshop on powerful chips with many different processors for cars, aircraft and other machines where a mistake is dangerous. It grew out of a Bavarian research association of the same name.
+  It met with ARCS every year from 2016 to 2020.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/db/conf/arcs/) and the lists of the publisher (VDE Verlag) and the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
